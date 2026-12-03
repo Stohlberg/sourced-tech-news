@@ -26,7 +26,8 @@ line colours, reasoning drawn as a route of stops on a dark band. Tokens are at 
 
 ## Data contract (docs/data/news.json)
 ```
-{ generatedAt, sources: [{ id, name, country, lang, homepage, kind, rating, enabled, health: {ok, items, new} | null }],
+{ generatedAt, schedule: { updatesPerDay, storiesPerRun, intervalHours },
+  sources: [{ id, name, country, lang, homepage, kind, rating, enabled, health: {ok, items, new} | null }],
   items: [{ id, sourceId, url, publishedAt, originalTitle, country, lang, fetchedAt, hidden?,
             analysis?: { topic, title:{en,hu}, lede:{en,hu}, facts:{en:[],hu:[]}, brief:{en:[3],hu:[3]},
                          effects:[{ area:{en,hu}, text:{en,hu}, when: short|months|long,
@@ -34,6 +35,9 @@ line colours, reasoning drawn as a route of stops on a dark band. Tokens are at 
                          basis:{en,hu}, provider, at } }] }
 ```
 Items without `analysis` are new and waiting; show them with the original title and a link.
+
+## Update frequency
+`config.json` (`updatesPerDay` 1-24, `storiesPerRun` 1-25) sets the rhythm. The workflow wakes hourly; `scripts/lib/schedule.mjs` skips scheduled runs that are not due. Manual runs always go. Settings shows the schedule and links to the file (a static page cannot change GitHub cron). Budget: updatesPerDay x storiesPerRun should stay under ~40 on Groq free.
 
 ## Rules
 - Never publish the outlets' article text (the pipeline strips `text` before writing).

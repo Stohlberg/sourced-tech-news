@@ -3,6 +3,7 @@
   'use strict';
 
   // Link for "Add a source": the sources.json file in your GitHub repo. Set by the repo owner.
+  const REPO_CONFIG_URL = 'https://github.com/Stohlberg/sourced-tech-news/edit/main/config.json';
   const REPO_SOURCES_URL = 'https://github.com/Stohlberg/sourced-tech-news/edit/main/sources.json';
   const DATA_URL = 'data/news.json';
   const COUNTRY_COLORS = ['#e6261f', '#0a5cff', '#ffb400', '#00a05a', '#7a8391'];
@@ -234,6 +235,14 @@
         <button type="button" class="switch" role="switch" data-src="${esc(s.id)}" aria-checked="${!state.off.has(s.id)}" aria-label="${esc(s.name)}"></button>
       </div>`).join('')}`).join('');
 
+    const sch = state.data?.schedule;
+    const nextAt = sch && state.data.generatedAt ? new Date(Date.parse(state.data.generatedAt) + sch.intervalHours * 36e5).toISOString() : '';
+    const freq = sch ? `<section class="card"><h2>${esc(t('updateFreq'))}</h2>
+          <p>${esc(t('updateFreqNow', { n: sch.updatesPerDay, h: Math.round(sch.intervalHours * 10) / 10, s: sch.storiesPerRun }))} ${nextAt ? esc(t('updateFreqNext', { time: clock(nextAt) })) : ''}</p>
+          <p>${esc(t('updateFreqHelp'))}</p>
+          <a class="add-link" href="${esc(REPO_CONFIG_URL)}" target="_blank" rel="noopener">${esc(t('updateFreqEdit'))}</a>
+        </section>` : '';
+
     return `<div class="settings"><header class="top" style="justify-content:flex-start">
         <a class="icon-btn" href="#/" aria-label="${esc(t('back'))}">${icon.back}</a><h1>${esc(t('settings'))}</h1></header>
       <div class="cards">
@@ -244,6 +253,7 @@
               <button type="button" data-lang="hu" aria-pressed="${state.lang === 'hu'}">Magyar</button></div></div>
           <div class="line"><label for="region-sel">${esc(t('defaultRegion'))}</label><select id="region-sel">${regionOpts}</select></div>
         </section>
+        ${freq}
         <section class="card"><h2>${esc(t('trustedSources'))}</h2><p>${esc(t('trustedSourcesSub'))}</p>
           ${sourceRows}
           <p style="margin-top:6px">${esc(t('addSourceHelp'))}</p>

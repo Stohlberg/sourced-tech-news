@@ -65,3 +65,8 @@ npm run serve                  # open http://localhost:4173
 | `scripts/lib/` | Feed parser, AI providers, prompt and output checks |
 | `.github/workflows/update-news.yml` | The hourly schedule |
 | `docs/` | The app (plain HTML/CSS/JS, no build step) |
+
+
+## Update frequency
+
+Edit `config.json`: `updatesPerDay` (default 2) and `storiesPerRun` (default 12). The workflow wakes every hour and only does real work when an update is due, so no cron editing is needed. A manual "Run workflow" always runs. Keep updatesPerDay x storiesPerRun under about 40 on Groq's free tier.

@@ -1,15 +1,15 @@
-// Hourly job: read trusted feeds, analyse a few new articles with a free LLM, write docs/data/news.json.
-// Env: GROQ_API_KEY and/or MISTRAL_API_KEY. Optional: MAX_ANALYZE (default 2), MOCK_LLM=1, FIXTURES_DIR.
+// Job (wakes hourly, runs when due per config.json): read trusted feeds, analyse a few new articles with a free LLM, write docs/data/news.json.
+// Env: GROQ_API_KEY and/or MISTRAL_API_KEY. Optional: MAX_ANALYZE (overrides config.json storiesPerRun), MOCK_LLM=1, FIXTURES_DIR.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchFeed, parseFeed } from './lib/feeds.mjs';
 import { providersFromEnv, completeJSON } from './lib/llm.mjs';
 import { buildMessages, normalise } from './lib/analyze.mjs';
+import { loadConfig, intervalHours, isDue } from './lib/schedule.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_FILE || join(ROOT, 'docs/data/news.json');
-const MAX_ANALYZE = Number(process.env.MAX_ANALYZE || 2);
 const MAX_AGE_H = Number(process.env.MAX_AGE_HOURS || 72);
 const KEEP_DAYS = Number(process.env.KEEP_DAYS || 7);
 const MAX_ITEMS = 400;
@@ -70,6 +70,12 @@ async function main() {
   const { sources } = await readJSON(join(ROOT, 'sources.json'), { sources: [] });
   const active = sources.filter((s) => s.enabled !== false);
   const prev = await readJSON(OUT, { items: [] });
+  const cfg = await loadConfig(join(ROOT, 'config.json'));
+  if (process.env.GITHUB_EVENT_NAME === 'schedule' && !isDue(prev.generatedAt, cfg.updatesPerDay)) {
+    log(`Not due yet (${cfg.updatesPerDay} updates/day, last ${prev.generatedAt}). Nothing to do.`);
+    return;
+  }
+  const maxAnalyze = Number(process.env.MAX_ANALYZE) || cfg.storiesPerRun;
   const byId = new Map(prev.items.map((i) => [i.id, i]));
   const health = {};
   const now = Date.now();
@@ -104,7 +110,7 @@ async function main() {
   const useMock = process.env.MOCK_LLM === '1';
   if (!useMock && providers.length === 0) log('! No GROQ_API_KEY, GEMINI_API_KEY or MISTRAL_API_KEY set: skipping analysis.');
   else {
-    const todo = pickForAnalysis(items, MAX_ANALYZE);
+    const todo = pickForAnalysis(items, maxAnalyze);
     for (const [i, it] of todo.entries()) {
       const src = sources.find((s) => s.id === it.sourceId);
       try {
@@ -134,6 +140,7 @@ async function main() {
 
   const out = {
     generatedAt: new Date(now).toISOString(),
+    schedule: { updatesPerDay: cfg.updatesPerDay, storiesPerRun: maxAnalyze, intervalHours: intervalHours(cfg.updatesPerDay) },
     sources: sources.map(({ feed, urlInclude, ...pub }) => ({ ...pub, health: health[pub.id] || null })),
     items,
   };

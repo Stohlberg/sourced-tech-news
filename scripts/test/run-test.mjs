@@ -8,6 +8,7 @@ import { execFileSync } from 'node:child_process';
 import assert from 'node:assert/strict';
 import { normalise } from '../lib/analyze.mjs';
 import { extractJSON } from '../lib/llm.mjs';
+import { isDue, intervalHours } from '../lib/schedule.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const dir = await mkdtemp(join(tmpdir(), 'sourced-'));
@@ -64,5 +65,18 @@ assert.equal(n.effects[0].when, 'months');
 assert.equal(n.effects[0].confidence, 'possible');
 assert.throws(() => normalise({}), /title/);
 assert.deepEqual(extractJSON('Sure! {"a":1} done'), { a: 1 });
+
+// Update frequency: output carries the schedule; scheduled runs skip until due; manual runs always go
+assert.equal(data.schedule.updatesPerDay, 2);
+assert.equal(data.schedule.intervalHours, 12);
+assert.equal(intervalHours(4), 6);
+const t0 = Date.now();
+assert.equal(isDue(new Date(t0 - 12 * 36e5).toISOString(), 2, t0), true);
+assert.equal(isDue(new Date(t0 - 11 * 36e5).toISOString(), 2, t0), false);
+assert.equal(isDue(undefined, 2, t0), true);
+const before = await readFile(out, 'utf8');
+const sched = execFileSync('node', [join(ROOT, 'scripts/update.mjs')], { env: { ...env, GITHUB_EVENT_NAME: 'schedule' }, encoding: 'utf8' });
+assert.match(sched, /Not due yet/);
+assert.equal(await readFile(out, 'utf8'), before, 'file untouched when not due');
 
 console.log(`\nAll tests passed. Sample output: ${out}`);
