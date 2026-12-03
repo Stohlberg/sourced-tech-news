@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:55:43.677Z",
+ "generatedAt": "2026-12-03T21:46:05.642Z",
  "sources": [
   {
    "id": "ars",
@@ -10,7 +10,11 @@
    "kind": "Tech specialist",
    "rating": "Media Bias/Fact Check: Least biased, High factual. Ad Fontes: Reliable.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 20,
+    "new": 20
+   }
   },
   {
    "id": "mittr",
@@ -21,7 +25,11 @@
    "kind": "Tech specialist",
    "rating": "Media Bias/Fact Check: Pro-science, Very high factual.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 10,
+    "new": 10
+   }
   },
   {
    "id": "ieee",
@@ -32,7 +40,11 @@
    "kind": "Engineering society",
    "rating": "Media Bias/Fact Check (IEEE): Pro-science, Very high factual.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 30,
+    "new": 4
+   }
   },
   {
    "id": "wired",
@@ -43,7 +55,11 @@
    "kind": "Tech magazine",
    "rating": "Media Bias/Fact Check: Left-center, High factual.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 50,
+    "new": 50
+   }
   },
   {
    "id": "verge",
@@ -54,7 +70,11 @@
    "kind": "Consumer tech",
    "rating": "Media Bias/Fact Check: Left-center, High factual. Ad Fontes: Generally reliable / analysis.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 10,
+    "new": 10
+   }
   },
   {
    "id": "bbc",
@@ -65,7 +85,11 @@
    "kind": "Public broadcaster",
    "rating": "Ad Fontes: Middle, Reliable. Media Bias/Fact Check: Least biased, Mostly factual.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 21,
+    "new": 14
+   }
   },
   {
    "id": "heise",
@@ -76,7 +100,11 @@
    "kind": "IT specialist",
    "rating": "Leading German-language IT news site (eurotopics: 'scientific' orientation). Publisher of c't magazine.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 153,
+    "new": 153
+   }
   },
   {
    "id": "hwsw",
@@ -87,7 +115,11 @@
    "kind": "IT business specialist",
    "rating": "Independent Hungarian IT trade news site, running since 1997.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 22,
+    "new": 15
+   }
   },
   {
    "id": "hvg",
@@ -98,7 +130,11 @@
    "kind": "Independent newsweekly",
    "rating": "Reuters Institute Digital News Report 2026: 2nd most trusted news brand in Hungary (44%).",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 60,
+    "new": 47
+   }
   },
   {
    "id": "telex",
@@ -109,7 +145,11 @@
    "kind": "Independent news site",
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 2,
+    "new": 2
+   }
   },
   {
    "id": "hindu",
@@ -120,8 +160,3465 @@
    "kind": "National newspaper",
    "rating": "Media Bias/Fact Check: Left-center, Mostly factual, High credibility.",
    "enabled": true,
-   "health": null
+   "health": {
+    "ok": true,
+    "items": 60,
+    "new": 20
+   }
   }
  ],
- "items": []
+ "items": [
+  {
+   "id": "179f3baca03445f7",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "publishedAt": "2026-12-03T21:38:30.000Z",
+   "originalTitle": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "attempts": 1
+  },
+  {
+   "id": "4cffe1e2bccb5c81",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+   "publishedAt": "2026-12-03T21:36:56.000Z",
+   "originalTitle": "Congress to Jensen: Seriously?",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "attempts": 1
+  },
+  {
+   "id": "3b2fc507eb13eaf8",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+   "publishedAt": "2026-12-03T21:35:43.000Z",
+   "originalTitle": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "91357d3317b1727c",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T21:35:35.000Z",
+   "originalTitle": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f6b4e4be5f8bb023",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+   "publishedAt": "2026-12-03T21:33:10.000Z",
+   "originalTitle": "Twitch’s new CEO says gaming prepared him to become an executive",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "c66f0b51e1ab7c03",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+   "publishedAt": "2026-12-03T21:28:07.000Z",
+   "originalTitle": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f42f1c333c78c51a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T21:23:00.000Z",
+   "originalTitle": "BKA gelingt „schwerer Schlag gegen Geldwäsche” mit Kryptowährungen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3540b55a16852343",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+   "publishedAt": "2026-12-03T20:35:00.000Z",
+   "originalTitle": "Two intact royal tombs discovered in Guatemalan jungle",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "868471174bd55a9d",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "publishedAt": "2026-12-03T20:22:46.000Z",
+   "originalTitle": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1583cf6bbc8b69ed",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+   "publishedAt": "2026-12-03T20:22:32.000Z",
+   "originalTitle": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7c0d1b722dd711ee",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+   "publishedAt": "2026-12-03T20:13:23.000Z",
+   "originalTitle": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "595c6fa21e7af8dc",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T20:04:00.000Z",
+   "originalTitle": "AOK zwingt Versicherte zu Smartphone-App für Portal-Login",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8f31eebd468bcfa0",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+   "publishedAt": "2026-12-03T20:01:42.000Z",
+   "originalTitle": "Google gives Googlebook OS some much-needed attention in big December update",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ce1c078cff2078d2",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+   "publishedAt": "2026-12-03T19:50:34.000Z",
+   "originalTitle": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8a75a1e1860bbc93",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "publishedAt": "2026-12-03T19:28:02.000Z",
+   "originalTitle": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "bfdb02b27fb76641",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+   "publishedAt": "2026-12-03T19:17:46.000Z",
+   "originalTitle": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "969efdda5b66f4b3",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+   "publishedAt": "2026-12-03T19:07:46.000Z",
+   "originalTitle": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ce0fd763a8235b57",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_elektromos-aram-agyi-stimulacio-tanulas-depresszio",
+   "publishedAt": "2026-12-03T19:03:00.000Z",
+   "originalTitle": "Áramot vezettek a sapkába, gyorsabb lett a tanulás, csökkent a depresszió",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e6baf3b5089905ef",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
+   "publishedAt": "2026-12-03T19:00:01.000Z",
+   "originalTitle": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "dbbb2e900335b006",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-den-mopp-greifarm-fuer-die-socke/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T19:00:00.000Z",
+   "originalTitle": "Die besten Saugroboter im Test: Aufzug für den Mopp, Greifarm für die Socke",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "91ebe589a2fc1dba",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T18:53:03.000Z",
+   "originalTitle": "China seeks to regulate relationships between humans and robots",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "589b2dbfba8baa42",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+   "publishedAt": "2026-12-03T18:42:42.000Z",
+   "originalTitle": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a2402cbd719b3d56",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "publishedAt": "2026-12-03T18:39:06.000Z",
+   "originalTitle": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d75dc26d58f28956",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T18:15:00.000Z",
+   "originalTitle": "Bundeswehr plant Milliarden-Programm für Weltraumwaffen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "bd863e6b696e6e83",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_kina-tankbol-indithato-dron",
+   "publishedAt": "2026-12-03T18:03:00.000Z",
+   "originalTitle": "Tankból kilőhető drónt fejlesztett Kína",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "fedddc22261c7bf3",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "publishedAt": "2026-12-03T18:00:00.000Z",
+   "originalTitle": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "447a917d5d988e04",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
+   "publishedAt": "2026-12-03T17:43:34.000Z",
+   "originalTitle": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "016489a39aedccde",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "publishedAt": "2026-12-03T17:42:52.000Z",
+   "originalTitle": "My AI shopping agent failed me on Black Friday",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "64bfa37792171688",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T17:36:00.000Z",
+   "originalTitle": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0e34189ec68fd1a8",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T17:33:59.000Z",
+   "originalTitle": "What is the threat to online security and how worried should we be?",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "09a2823483dfb1f7",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "publishedAt": "2026-12-03T17:30:05.000Z",
+   "originalTitle": "LinkedIn still has a ton of AI posts",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "25b8ae7c84ea6900",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale",
+   "publishedAt": "2026-12-03T17:30:00.000Z",
+   "originalTitle": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "813092e63c688c63",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T17:19:00.000Z",
+   "originalTitle": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "787d4b0458d39cc1",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T17:17:00.000Z",
+   "originalTitle": "So früh wie seit 15 Jahren nicht: Deutschlands Gasspeicher nur noch halb voll",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "fe5f0705e55d9a44",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/tests/Volvo-XC60-T8-mit-Plug-in-Hybrid-im-Fahrbericht-Grosser-Akku-kleiner-Haken-11544276.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-03T17:15:00.000Z",
+   "originalTitle": "heise+ | Volvo XC60 T8 im Fahrbericht: Plug-in-Hybrid mit riesiger E-Reichweite",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3fe8bf597963e80e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T17:10:00.000Z",
+   "originalTitle": "Technik für Kinder: Makey & Friends geht in die zweite Runde",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8bd408d59fc16e03",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+   "publishedAt": "2026-12-03T17:03:00.000Z",
+   "originalTitle": "Minden telefonhoz: pár ezer forintért már nagyon hasznos kiegészítőket kaphat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "da4f9468eaaf32b2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T16:59:00.000Z",
+   "originalTitle": "„Marvel’s Iron Man“: EA zeigt erstmals sein neues Superheldenspiel",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3cd637de66901fc4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-03T16:50:00.000Z",
+   "originalTitle": "heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3db0e7ab7519f4f8",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T16:44:00.000Z",
+   "originalTitle": "ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "87f74465a4ebbd19",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/tests/Kurztests-Makro-Controller-iPhone-Rucksack-Foto-Huelle-Key-Light-11541433.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-03T16:30:00.000Z",
+   "originalTitle": "heise+ | Kurztests: Makro-Controller, iPhone-Rucksack, Foto-Hülle, Key Light",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d1b5a3ecc5bc59a2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T16:19:00.000Z",
+   "originalTitle": "Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b4b6a0f2a504eed6",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_meterseges-intelligencia-titkositas-feltorese-posztkvantum-titkositas",
+   "publishedAt": "2026-12-03T16:14:37.000Z",
+   "originalTitle": "Miért fújtak riadót a nagy AI-cégek? Veszélyben vannak az adataim? Vagy a pénzem?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5bde57c8e368364d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T16:04:00.000Z",
+   "originalTitle": "Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "76879d2c5194de5f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Baertierchen-ueberleben-auf-dem-Mars-ueber-1000-Jahre-wenn-man-sie-schuetzt-11547440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T15:45:00.000Z",
+   "originalTitle": "Bärtierchen überleben auf dem Mars über 1000 Jahre, wenn man sie schützt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "6c1cf9bd31104b30",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_nagy-britannia-kozintezmenyek-zsarolovirus-ransomware-fizetes-tilalom",
+   "publishedAt": "2026-12-03T15:27:09.000Z",
+   "originalTitle": "A britek büntetni kezdik azokat a kórházakat, ahol engednek a zsarolóknak",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8e3ce1aeb0278932",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fritzboxen-und-Repeater-werden-ab-Januar-teurer-11547896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T15:10:00.000Z",
+   "originalTitle": "Fritzboxen und Repeater werden ab Januar teurer",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "19a7a829743e8066",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+   "publishedAt": "2026-12-03T15:00:02.000Z",
+   "originalTitle": "Ford issues massive recall after exhaust leaks kill two",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "01922644d4aea143",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testbericht/reolink-omvi-2i-ultra-im-test-4k-ueberwachungskamera-mit-akku-und-home-assistant/e8ybk1g?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T15:00:00.000Z",
+   "originalTitle": "Reolink OMVI 2i Ultra im Test: 4K-Überwachungskamera mit Akku & Home Assistant",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e79e1d658c731d7a",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T14:55:41.000Z",
+   "originalTitle": "Tech companies issue urgent call for advanced security over AI threat",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "fea0d78ec0b51ae4",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+   "publishedAt": "2026-12-03T14:50:20.000Z",
+   "originalTitle": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "c740ae72278198da",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T14:47:00.000Z",
+   "originalTitle": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "82dba47a86cb1276",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T14:40:00.000Z",
+   "originalTitle": "Microsoft erleichtert die Spieleentwicklung auf der Xbox",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "21a7960a47c3b241",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/03/campi-flegrei-vulkan-napoly-felszinemelkedes-veszely",
+   "publishedAt": "2026-12-03T14:30:18.000Z",
+   "originalTitle": "Púposodik, és jön a gáz: meddig lehet együtt élni egy nyugtalan vulkánnal?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "402a77ff7db9b884",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261203_ai8-kkv-marketing-plakatok-mesterseges-intelligenciaval-tanacsok",
+   "publishedAt": "2026-12-03T14:05:05.000Z",
+   "originalTitle": "Ki tartja még jó ötletnek a magyar kkv-k borzasztó AI-plakátjait?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "63e7d9098fbc6f5a",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_sony-playstation-5-szoftverfrissites-jailbreak-megelozes",
+   "publishedAt": "2026-12-03T14:03:00.000Z",
+   "originalTitle": "Kritikus frissítés jött a PlayStation-konzolokra, versenyt fut a Sony a hackerekkel",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1ed0ce0ebf9e0aca",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+   "publishedAt": "2026-12-03T14:00:19.000Z",
+   "originalTitle": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "67e1399c1f67df60",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "Rethinking governance for AI at scale",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9f8537e6809ccea1",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "Building for two complementary modes of AI work",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7348eee2ff8a5058",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e9d35d6e6ad34521",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/motorola-signature-27/",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "Motorola Signature 27 Review: Daring and Decadent",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "439b3edf87306217",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "Farts Are Taking Over the Internet",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a4966063dd795180",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Liebesbriefe-in-Zahlencode-Wie-wir-eine-100-Jahre-alte-Chiffre-knackten-11543253.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "heise+ | Liebesbriefe in Zahlencode: Wie wir eine 100 Jahre alte Chiffre knackten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f8f7e380de829f0d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "originalTitle": "Apple kürt beste Apps und Spiele 2026 – drei deutsche Sieger",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4dc9ebbbbbf878f8",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T13:42:00.000Z",
+   "originalTitle": "Milliardenschaden durch Betrug: Brüssel nimmt Facebook und Instagram ins Visier",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5a2c3ec4812c239a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Primaerversorgung-KV-Hamburg-will-E-Ueberweisungen-unabhaengig-von-der-ePA-11538062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T13:31:00.000Z",
+   "originalTitle": "Primärversorgung: KV Hamburg will E-Überweisungen unabhängig von der ePA",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ca8d04a5ddb0917e",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71250/jotekonysagi-adas-kraftie-2026-karrier-tanacsadas.html",
+   "publishedAt": "2026-12-03T13:22:10.000Z",
+   "originalTitle": "December 16-án jótékonysági élő adással jelentkezik a Kraftie",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "68c196859e8fd7ea",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+   "publishedAt": "2026-12-03T13:10:00.000Z",
+   "originalTitle": "The Download: A renewables power couple and encryption alarm bells",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "82d0f03374aedced",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T13:05:00.000Z",
+   "originalTitle": "Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e491d936d15565f3",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/03/mesterseges-intelligencia-biztonsagi-rendszerek-azonnali-javitas-techcegek-microsoft-google-anthropic-openai",
+   "publishedAt": "2026-12-03T13:04:55.000Z",
+   "originalTitle": "Titkosítási fejlesztéseket sürgetnek a legnagyobb techcégek a mesterséges intelligencia fejlődése miatt",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1869e8721bd6760c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Apple-Music-kommt-direkt-in-die-Infotainmentsysteme-von-BMW-und-Mini-11547852.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T13:03:00.000Z",
+   "originalTitle": "BMW und Mini bringen Apple Music ohne Smartphone ins Auto",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8f52b53ddfe3293d",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_google-gemini-task-ai-ugynok-funkcio-ingyenes-megjelenes",
+   "publishedAt": "2026-12-03T13:03:00.000Z",
+   "originalTitle": "Ingyenes lett, és mindenkihez megérkezik a Google Gemini egyik legjobb funkciója",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "84c20f98347b5971",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11533400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T13:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Microsoft 365 Copilot für IT-Administratoren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3ad51f26f8020ccf",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/daralo/71284/franciaorszag-elnok-emmanuel-macron-ai-adopt-keynote-eloadas-megnyito.html",
+   "publishedAt": "2026-12-03T12:56:55.000Z",
+   "originalTitle": "A francia elnök szerint ostobák azok a cégek, melyek az AI miatt nem vesznek fel juniorokat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a2ec2b7af7b91d52",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/JetBrains-TeamCity-Angreifer-koennen-durch-Luecke-Builds-manipulieren-11547802.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T12:52:00.000Z",
+   "originalTitle": "JetBrains TeamCity: Angreifer können durch Lücke Builds manipulieren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "513800824c7c935f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Heretic-Entwickler-Philipp-Emanuel-Weidmann-ist-tot-11547744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T12:48:00.000Z",
+   "originalTitle": "Heretic-Entwickler Philipp Emanuel Weidmann ist tot",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0416c4926cf3f907",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/OpenProject-18-holt-Sprints-Labels-und-Zeiten-aus-Jira-Server-11547675.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T12:42:00.000Z",
+   "originalTitle": "Tschüss, Jira Server: OpenProject 18 übernimmt Sprints, Labels und Zeiten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "994dc1e0fed786fd",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+   "publishedAt": "2026-12-03T12:30:00.000Z",
+   "originalTitle": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "dd2065f094398fb4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Apple-HomeView-bekommt-ein-Update-und-ist-erst-ab-Januar-wieder-erhaeltlich-11547049.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T12:26:00.000Z",
+   "originalTitle": "Apples HomeView: Schwer zu kriegen – und mit neuer Software",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a2cd7eb7419d7b84",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+   "publishedAt": "2026-12-03T12:15:38.000Z",
+   "originalTitle": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "65bef29d490e1f64",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_hvg-ai-talks-mesterseges-intelligencia-ai-transzformacio-vallalatmenedzsment",
+   "publishedAt": "2026-12-03T12:09:41.000Z",
+   "originalTitle": "Káoszba fulladt AI-próbálkozások – mit tanulhatunk azoktól a cégektől, akiknek nem sikerült?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4c865208394f75a6",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_android-kartevo-veszelyes-virus-adatok-tzrat",
+   "publishedAt": "2026-12-03T12:03:00.000Z",
+   "originalTitle": "Berobbant a vírus, ami valós időben mutatja a hackereknek, hogy mit néz épp a mobilján",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d0343cc327184949",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
+   "publishedAt": "2026-12-03T12:02:00.000Z",
+   "originalTitle": "Peloton Tread+ Vision Review: Is It Worth It?",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ad9e8956574ef9c1",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+   "publishedAt": "2026-12-03T12:00:00.000Z",
+   "originalTitle": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e93bdeeff39170f3",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+   "publishedAt": "2026-12-03T12:00:00.000Z",
+   "originalTitle": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1c48c567c7cec70b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Aeltere-Versionen-Auch-Telegram-Chef-warnte-vor-iOS-Malware-11547732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T11:58:00.000Z",
+   "originalTitle": "„Ältere Versionen“: Auch Telegram-Chef warnte vor iOS-Malware",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8b17428f710a7222",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T11:50:00.000Z",
+   "originalTitle": "Tiefster Stand seit über zwei Jahren: Bitcoin fällt in Stunden um 10 Prozent",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4fec965bbf7c4cbd",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71283/kiberbiztonsag-titkositas-kozos-nyilatkozat-hatosag-nsa-amazon-anthropic-apple-cloudflare-microsoft-google-openai-oracle.html",
+   "publishedAt": "2026-12-03T11:46:16.000Z",
+   "originalTitle": "Most a titkosítási eljárások miatt kongatják a vészharangot a techcégek",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "282504b81b3ffe76",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T11:36:00.000Z",
+   "originalTitle": "Fritz: KI liefert 5000 Funde in FritzOS",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0bfe7fe567344eb2",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
+   "publishedAt": "2026-12-03T11:34:00.000Z",
+   "originalTitle": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d3acd48525e5f21c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T11:04:00.000Z",
+   "originalTitle": "AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3c793ed1c03a7e06",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
+   "publishedAt": "2026-12-03T11:00:00.000Z",
+   "originalTitle": "The 8 Best TV Shows to Stream Right Now (December 2026)",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4c368790ef3e83cd",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Apple-MDM-mit-Microsoft-Intune-von-der-Einrichtung-bis-zur-Absicherung-11543117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T11:00:00.000Z",
+   "originalTitle": "heise-Angebot: Apple-MDM mit Microsoft Intune – von der Einrichtung bis zur Absicherung",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "052306342c05c8a1",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_barackmag-fogyasztasa-halal-cian-mergezes",
+   "publishedAt": "2026-12-03T10:47:30.000Z",
+   "originalTitle": "Meghalt egy 26 éves férfi, aki túl sok barackmagot evett",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "790c63bf0f6e3ab1",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fortnite-laeuft-jetzt-unter-Linux-aber-nicht-auf-Steam-Deck-und-Steam-Machine-11547623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T10:47:00.000Z",
+   "originalTitle": "„Fortnite“ läuft jetzt unter Linux – aber nicht auf Steam Deck und Steam Machine",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "bbd3347a21841a56",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Port-ohne-Lizenz-Wie-Modder-GTA-6-von-der-Xbox-auf-den-PC-holen-wollen-11542685.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-03T10:44:00.000Z",
+   "originalTitle": "heise+ | Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b431d24a79c57c80",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T10:35:00.000Z",
+   "originalTitle": "Siri AI: Apple plant offenbar (sehr) strenge Limits für Nichtzahler",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4cf1c28e73e0ad93",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+   "publishedAt": "2026-12-03T10:31:08.000Z",
+   "originalTitle": "Amazon just broke its own record for the largest launch contract in history",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "55d718b30b94ddf2",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+   "publishedAt": "2026-12-03T10:30:00.000Z",
+   "originalTitle": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5be4173414ef1630",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Mastodon-5-0-Soziales-Netzwerk-mit-neuem-Design-und-vereinfachter-Bedienung-11547499.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T10:27:00.000Z",
+   "originalTitle": "Mastodon 5: Umfassendes Redesign des Webinterfaces",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b2590b71b07450f1",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71282/openai-gpt6-astra-sol-spacex-cursor-felvasarlas-grok-build.html",
+   "publishedAt": "2026-12-03T10:23:02.000Z",
+   "originalTitle": "Mégis elérhetők lesznek az OpenAI modellek a Grok Buildben",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e55df21b011f319d",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/chip-age-review-the-hidden-cost-of-the-chip-that-runs-our-world/article71771764.ece",
+   "publishedAt": "2026-12-03T10:16:07.000Z",
+   "originalTitle": "Chip Age Review: The hidden cost of the chip that runs our world",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a8c0d48613a306d6",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Autonomes-Fahren-ausprobiert-Waymo-kommt-nach-Las-Vegas-11539911.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-03T10:07:00.000Z",
+   "originalTitle": "heise+ | Autonomes Fahren ausprobiert: Waymo kommt nach Las Vegas",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8a72acbd817131c1",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/China-hat-kinetische-Weltraumwaffe-im-Orbit-getestet-11547503.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T10:05:00.000Z",
+   "originalTitle": "China hat kinetische Weltraumwaffe im Orbit getestet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "bc422c898cd16c69",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/HPE-setzt-bei-Nonstop-auf-Ethernet-im-Doppelpack-11547394.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T10:03:00.000Z",
+   "originalTitle": "HPE setzt bei Nonstop auf Ethernet im Doppelpack",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "376037a3eed9b92d",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+   "publishedAt": "2026-12-03T10:00:00.000Z",
+   "originalTitle": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "379678132d338023",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_ai-cegek-kozos-nyilatkozat-figyelmeztetes-titkositas-fejlesztesek",
+   "publishedAt": "2026-12-03T09:56:09.000Z",
+   "originalTitle": "Riadót fújtak az AI-cégek: közös levélben sürgetik a titkosítások azonnali fejlesztését",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ad1c1e1c2f9937bc",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T09:48:56.000Z",
+   "originalTitle": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "176b03dcc2d81790",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Datenschutz-Landesbeauftragte-kritisieren-Bundesregierung-scharf-11547350.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:47:00.000Z",
+   "originalTitle": "Datenschutz: Landesbeauftragte kritisieren Bundesregierung scharf",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a8b8e84c50651d85",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:39:00.000Z",
+   "originalTitle": "Windows: Probleme nach Update, alte USB- und FireWire-Treiber fliegen raus",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b119b3baad8a6a36",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/RAI-Autonomer-Fahrradroboter-bewaeltigt-Mountainbike-Trail-fast-11547238.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:32:00.000Z",
+   "originalTitle": "Fahrradroboter des RAI meistert Trail-Abschnitte autonom",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "cb33ea810c19c5dc",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
+   "publishedAt": "2026-12-03T09:28:57.000Z",
+   "originalTitle": "U.S. tech giants release rare joint statement, support call for transition to higher digital security standards",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "171ee3c4454a6ca0",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:25:00.000Z",
+   "originalTitle": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "007dd6622835a1fe",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Cyberangriffe-auf-Kommunen-Wie-Staedte-ihre-IT-schuetzen-11547314.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:22:00.000Z",
+   "originalTitle": "Kommunen im Visier von Cyberattacken – Lage bleibt angespannt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e1d974191d375085",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Nikon-Z70-41-Megapixel-DX-Kamera-vorgestellt-11547187.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:16:00.000Z",
+   "originalTitle": "Nikon Z70 schließt die Lücke der D500 – mit Abstrichen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a7550e74a46d8d6e",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_xerox-nyomtato-qr-kod-beolvasas",
+   "publishedAt": "2026-12-03T09:03:00.000Z",
+   "originalTitle": "Beolvasták a Xerox nyomtatón lévő QR-kódot, nagy meglepetés lett belőle",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "bcd7d0723a5a3035",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11533410.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "46eb97e54dabdad4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Synology-stopft-Luecken-in-Central-Management-System-und-Secure-SignIn-11547178.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T08:38:00.000Z",
+   "originalTitle": "Synology stopft Lücken in Central Management System und Secure SignIn",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8b081257a19eabb5",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71281/apple-iphone-duo-okostelefon-foldable-hajlithato-kijelzo-cserealkatresz.html",
+   "publishedAt": "2026-12-03T08:33:35.000Z",
+   "originalTitle": "Továbbra is göröngyös az iPhone Duo útja",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e7d75af200e24f1c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bugfixes-und-eine-Neuerung-Google-verteilt-Dezemberupdate-fuer-Pixel-Smartphones-11547193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T08:26:00.000Z",
+   "originalTitle": "Bugfixes und eine Neuerung: Google verteilt Dezemberupdate für Pixel-Smartphones",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "854af5742e124520",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Aerztin-ueber-neue-ePA-Funktionen-Wir-brauchen-Testregionen-vor-Rollout-11546973.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T08:11:00.000Z",
+   "originalTitle": "Gematik: „Fast eine Verdreifachung der Störungen innerhalb der letzten Jahre“",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "50b8ed7603c4b95f",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_apple-iphone-duo-kijelzo-zsaner-uj-problemak-potalkatresz-hiany",
+   "publishedAt": "2026-12-03T08:03:12.000Z",
+   "originalTitle": "Újabb gondok vannak az iPhone Duóval, már pótalkatrészekből sincs elég",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f555a07db9805632",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kampf-gegen-KI-Songflut-So-wehren-sich-Spotify-und-Co-11547133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T08:02:00.000Z",
+   "originalTitle": "Kampf gegen KI-Songflut: So wehren sich Spotify und Co.",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "682befbd32af67b2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Pro-Contra-Sind-Apples-neue-Geraete-ein-alter-Hut-11546278.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T08:00:00.000Z",
+   "originalTitle": "Pro & Contra: Sind Apples neue Geräte ein alter Hut?",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3834d1bf449514f9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/GTA-6-Die-Spiele-im-Spiel-11547085.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T07:59:00.000Z",
+   "originalTitle": "„GTA 6“: Die Spiele im Spiel",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7e28ea6bec3c4814",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Rockstar-Gewerkschaft-wurde-aus-Sorge-um-GTA-6-Boni-abgelehnt-11547117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T07:34:00.000Z",
+   "originalTitle": "Rockstar-Gewerkschaft: Angst um Boni und Misstrauen gegenüber Organisatoren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b633d1f43941f41d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/EU-einigt-sich-auf-digitalen-Fahrzeugschein-fuer-alle-Mitgliedstaaten-11547125.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T07:30:00.000Z",
+   "originalTitle": "Fahrzeugschein auf dem Smartphone: EU schafft europaweite Regeln",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f07d79e62615f373",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261203_ujratoltheto-cink-levego-akkumulator-b12-vitaminnal",
+   "publishedAt": "2026-12-03T07:03:00.000Z",
+   "originalTitle": "Áttörés az akkumulátoroknál: ez a telep B12-vitaminnal működik",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "66ef6c849486ccd3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Damit-die-Python-IDE-nicht-mehr-hakt-Typpruefer-ty-1-0-ist-da-11546813.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T07:00:00.000Z",
+   "originalTitle": "Damit die Python-IDE nicht mehr hakt: Typprüfer ty 1.0 ist da",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2c54693b73ca6b63",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Im-neuen-Outfit-Mac-i-1-2027-jetzt-vorab-im-heise-shop-erhaeltlich-11539485.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T07:00:00.000Z",
+   "originalTitle": "heise-Angebot: Im neuen Outfit: Mac & i 1/2027 jetzt vorab im heise shop erhältlich",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1eaeb097d1b0bed2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Wo-sind-Millionen-Tonnen-Batterien-UN-sehen-Risiken-und-Potenzial-11547075.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T06:26:00.000Z",
+   "originalTitle": "15,6 Millionen Tonnen Altbatterien – wo bleiben sie?",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7a647d18a30be384",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/ESA-veroeffentlicht-400-Terabyte-Daten-von-Weltraumteleskop-Gaia-11546917.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T06:07:00.000Z",
+   "originalTitle": "ESA veröffentlicht 400 Terabyte Daten von Weltraumteleskop Gaia",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2340ba4d79ab1c58",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T06:01:00.000Z",
+   "originalTitle": "Dobrindt sieht „Schattenfront“ mitten durch Deutschland und Europa",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a2dc84077167eca7",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/bose-coupon-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "Bose Promo Code: 40% Off for December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0e8fc13d17d75156",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/sephora-promo-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "20% Off Sephora Promo Code | December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ad49d6f24372790d",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/meta-quest-promo-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "Meta Quest Promo Codes and Coupons for December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "56752307a5a26b98",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/bh-photo-coupon/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "B&H Photo Promo Codes and Deals This December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "446945b19047fbe2",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/steelseries-coupon-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "SteelSeries Coupon Codes: 15% Off in December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "647de3701456d857",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/sony-promo-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d7916e13711b28f1",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/hostinger-coupon-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "Hostinger Promo Code: 85% Off for December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "716e53139d5aa876",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/vitamix-promo-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "Vitamix Promo Codes and Deals: $25 Off + Free Shipping",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a5e1a6249f5e388e",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/tuft-and-needle-promo-code/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "Top Tuft & Needle Promo Codes for December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "43218cfe460335a9",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/samsung-promo-codes/",
+   "publishedAt": "2026-12-03T06:00:00.000Z",
+   "originalTitle": "20% Off Samsung Promo Code | December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4ac8c1e34d8ad0a3",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/society/parenting-anxious-age-what-does-good-enough-look-like/article71739514.ece",
+   "publishedAt": "2026-12-03T05:25:58.000Z",
+   "originalTitle": "Parenting in an anxious age: What does ‘good enough’ look like?",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "994dfe75440d93e0",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T05:15:00.000Z",
+   "originalTitle": "Donnerstag: Nvidia-Blamage im US-Parlament, Googles neue Echtzeit-Audiomodelle",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0fe26b1984b025b9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T05:11:00.000Z",
+   "originalTitle": "#heiseshow: KI knackt Verschlüsselung, ePA-Kritik, Agenten im Betriebssystem",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7f643a082bf723de",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece",
+   "publishedAt": "2026-12-03T04:49:58.000Z",
+   "originalTitle": "EU ban on sexualised AI deepfakes kicks in",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f8544d411db73765",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Musikstreaming-Deezer-will-Tantiemen-Ende-2027-fairer-verteilen-11547025.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T04:31:00.000Z",
+   "originalTitle": "Musiktantiemen anders: Deezer will Rechteinhaber in einem Jahr überzeugt haben",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "010c148c13a2b1e7",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece",
+   "publishedAt": "2026-12-03T04:29:22.000Z",
+   "originalTitle": "Apple retail stores face iPhone Duo parts shortages: Report",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3b5c9f930068fdae",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T04:02:00.000Z",
+   "originalTitle": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "de5c34ea27e98e70",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang/article71771740.ece",
+   "publishedAt": "2026-12-03T03:52:34.000Z",
+   "originalTitle": "U.S. lawmaker says Nvidia chief explored job for Alice Huang",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "17c9ed8c521c8a85",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+   "publishedAt": "2026-12-03T00:54:35.000Z",
+   "originalTitle": "Here's what we know about China's recent test of a space weapon",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "211fb53ce0a80a81",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T00:52:38.000Z",
+   "originalTitle": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "80810c7686519c65",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T00:31:07.000Z",
+   "originalTitle": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "96b4c9b087ae939a",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-03T00:08:05.000Z",
+   "originalTitle": "'It used to be against my morals': The young defence entrepreneurs",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a5fd687388c613d0",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "publishedAt": "2026-12-03T00:00:00.000Z",
+   "originalTitle": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "6c4175389599e85e",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+   "publishedAt": "2026-12-02T22:00:00.000Z",
+   "originalTitle": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ece1909f31b8bac6",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+   "publishedAt": "2026-12-02T21:59:12.000Z",
+   "originalTitle": "Our 24 favorite Michael Caine performances",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d3081c6899f0e8ab",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+   "publishedAt": "2026-12-02T21:48:35.000Z",
+   "originalTitle": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5e47e844f4ba196f",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+   "publishedAt": "2026-12-02T21:41:40.000Z",
+   "originalTitle": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e8eef29efb0e4018",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T20:54:00.000Z",
+   "originalTitle": "US-Kongress stellt Nvidia-Chef Huang bloß",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "326b0609125cae7a",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+   "publishedAt": "2026-12-02T20:35:19.000Z",
+   "originalTitle": "Court forces Kalshi to stop offering underage sports gambling in New York",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5587135a0d71e23b",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+   "publishedAt": "2026-12-02T19:38:13.000Z",
+   "originalTitle": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d3d41a0d08e508e7",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T19:38:00.000Z",
+   "originalTitle": "Nudifier-Verbot startet – Kontrolle in vielen EU-Staaten fehlt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8eae8578ea6f16fb",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+   "publishedAt": "2026-12-02T19:33:33.000Z",
+   "originalTitle": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "291160505e8d71b9",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "publishedAt": "2026-12-02T19:21:36.000Z",
+   "originalTitle": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f4ab7965c75a60ec",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_bojtoles-koplalas-fogyokura-egeszseg",
+   "publishedAt": "2026-12-02T19:03:00.000Z",
+   "originalTitle": "3484 ember a bizonyíték rá: tévhit, hogy a böjtöléstől tompább lesz az ember",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a08b8eb7edd28c27",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-gaming-headset-im-test-wireless-und-bluetooth-fuer-pc-und-ps5/fxcd43c?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T19:00:00.000Z",
+   "originalTitle": "Top 10: Das beste Gaming-Headset im Test – Wireless & Bluetooth für PC & PS5",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1a3d18bf97a2c09c",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_chatgpt-adatkozpont-rendelet-kingsland",
+   "publishedAt": "2026-12-02T18:03:00.000Z",
+   "originalTitle": "A ChatGPT-vel íratta meg az adatközpontokra vonatkozó rendeletet egy amerikai városvezető",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "72039950a629a609",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T17:57:00.000Z",
+   "originalTitle": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "62c4e35391b7fdad",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+   "publishedAt": "2026-12-02T17:52:13.000Z",
+   "originalTitle": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e40c4e5ec2e13e9c",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-02T17:43:28.000Z",
+   "originalTitle": "Canada warns some public websites may go offline after AI cyber threats",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "acf80576d144d2bd",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T17:19:00.000Z",
+   "originalTitle": "CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4c04acaa173bba9c",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261202_ai8-munkaeropiac-allaskereses-hr-ai-trukkok-cv-munkaadok",
+   "publishedAt": "2026-12-02T17:15:00.000Z",
+   "originalTitle": "A hagyományos módszerek reneszánsza jöhet az álláskeresésben",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3aa799c8f886ba7c",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+   "publishedAt": "2026-12-02T17:05:18.000Z",
+   "originalTitle": "How new materials can beat copper for internal chip wiring",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "6640ff94667cca67",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+   "publishedAt": "2026-12-02T17:03:00.000Z",
+   "originalTitle": "Hasznos karácsonyi ajándék otthonra: háztartási gépek, amik megkönnyítik a mindennapokat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "052f92aff83058d7",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+   "publishedAt": "2026-12-02T17:01:00.000Z",
+   "originalTitle": "How renewables can work together for cheaper power",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1920ce7423a90bc2",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
+   "publishedAt": "2026-12-02T17:00:00.000Z",
+   "originalTitle": "The Energy Department Wants to Fund the Most Out-There New Ideas for Power It Can Find",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a2e5571b7e523f59",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Patentstreit-Anker-darf-diverse-kabellose-Ladegeraete-nicht-mehr-verkaufen-11546791.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T16:54:00.000Z",
+   "originalTitle": "Philips siegt vor Gericht: Anker-Ladegeräte aus dem Handel",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4c6ba66dbff23b5b",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "publishedAt": "2026-12-02T16:53:30.000Z",
+   "originalTitle": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1cb488291f0b2914",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+   "publishedAt": "2026-12-02T16:32:33.000Z",
+   "originalTitle": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8e26602260b151a3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T16:20:00.000Z",
+   "originalTitle": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "11c5749e6a29858d",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-02T16:12:07.000Z",
+   "originalTitle": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3bc4988bf6325308",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_orosz-kozossegi-oldal-app-store-haziallat-appnak-alcazva",
+   "publishedAt": "2026-12-02T16:03:00.000Z",
+   "originalTitle": "Az orosz gógyi: háziállat-appnak álcázták a kitiltott VK közösségi oldalt az App Store-ban",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "59188629b3705732",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T15:59:00.000Z",
+   "originalTitle": "Intel bestätigt: Core Ultra 4000 „erscheint bald“",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0ab18a9bd65be733",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Signature-27-Motorolas-guenstigere-Variante-kommt-mit-deutlich-kleinerem-Akku-11546515.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T15:33:00.000Z",
+   "originalTitle": "Signature 27: Motorolas günstigere Variante kommt mit deutlich kleinerem Akku",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "39ece487810640f3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T15:13:00.000Z",
+   "originalTitle": "OLED-Monitore: Neue Displays im Jahr 2027",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "db1bc1eeb6f802a4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/HU-Plakette-Fuehrerschein-Euro-7-Das-aendert-sich-2027-fuer-Autofahrer-11546398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T15:07:00.000Z",
+   "originalTitle": "Umtauschfrist für Führerscheine, Batteriepass, Euro 7: Diese Fristen gelten 2027",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ae49fec48bf9346d",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_google-kereso-mesterseges-intelligencia-ugynok-kepessegek",
+   "publishedAt": "2026-12-02T15:03:00.000Z",
+   "originalTitle": "Felejtse el az eddig ismert Google keresőt, valami egészen más jöhet helyette 2027-ben",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "399efb0dda80f316",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testbericht/saugroboter-ecovacs-t90s-pro-omni-im-test-faehrt-leise-redet-viel/g25tbsw?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T15:01:00.000Z",
+   "originalTitle": "Saugroboter Ecovacs T90S Pro Omni im Test: fährt leise, redet viel",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4ca75f437c16cf23",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T14:57:00.000Z",
+   "originalTitle": "ChatGPT: Persönliche KI-Agenten starten in Deutschland",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "90a10015bd1f5ada",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
+   "publishedAt": "2026-12-02T14:45:08.000Z",
+   "originalTitle": "France’s Last Orcas Are Still Waiting to Be Rescued",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d402dad1ca8652de",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Verpackungsverordnung-EU-entbindet-kleine-Versandhaendler-von-Vertreter-Pflicht-11546477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T14:10:00.000Z",
+   "originalTitle": "Verpackungsverordnung: EU entbindet kleine Versandhändler von Vertreter-Pflicht",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f4d77f5c66aa5d74",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Steam-Frame-Valve-optimiert-Bildqualitaet-und-Streaming-Technik-der-VR-Brille-11546423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T14:09:00.000Z",
+   "originalTitle": "Steam Frame wird schärfer: Valve verbessert das PC-VR-Streaming",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "04eb8c3a1ea8ccce",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_apple-iphone-duo-samsung-galaxy-z-fold8-galaxy-z-fold8-ultra-eladasok",
+   "publishedAt": "2026-12-02T14:03:00.000Z",
+   "originalTitle": "iPhone Duo vagy Samsung Galaxy Z Fold8? Így áll most a két nagy cég versengése",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5b8e808cac335f68",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T14:00:00.000Z",
+   "originalTitle": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "400bafb6dd3f7c8b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/tests/Thief-The-Dark-Project-Urvater-von-BioShock-und-Dishonored-kehrt-zurueck-11544464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T14:00:00.000Z",
+   "originalTitle": "„Thief: The Dark Project“: Urvater von „BioShock“ und „Dishonored“ kehrt zurück",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "aa7de514feede950",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kestra-2-1-Datenpipelines-automatisieren-und-per-KI-Agent-steuern-11546073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T13:53:00.000Z",
+   "originalTitle": "Kestra 2.1: Erst das Okay, dann das automatische Deployment",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "da86056d20644ba3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Tesla-versechsfacht-Zulassungen-in-Frankreich-knapp-E-Autos-bei-47-Prozent-11546015.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T13:46:00.000Z",
+   "originalTitle": "Tesla versechsfacht Zulassungen in Frankreich knapp, E-Autos bei 47 Prozent",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2ed836f05c589523",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Banana-Pi-BPI-M2C-Einplatinenrechner-mit-integriertem-5G-Modem-11546318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T13:38:00.000Z",
+   "originalTitle": "Banana Pi BPI-M2C: Einplatinenrechner mit integriertem 5G-Modem",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "08574236d8fef0e1",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Thales-Alenia-Space-und-Cisco-planen-Rechenzentren-im-All-11546263.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T13:13:00.000Z",
+   "originalTitle": "Thales Alenia Space und Cisco planen Rechenzentren im All",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d748a819b2e5ea70",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-02T13:10:16.000Z",
+   "originalTitle": "Universal Credit back online six days after cyber attack hit DWP",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b3051b6e76305106",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+   "publishedAt": "2026-12-02T13:10:00.000Z",
+   "originalTitle": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "95fef933ec96726c",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/daralo/71280/cursor-spacex-spacexsi-grok-build-desktop-app.html",
+   "publishedAt": "2026-12-02T13:06:50.000Z",
+   "originalTitle": "Már nevében sem létezik tovább a Cursor",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b59931359d5d1abc",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_microsoft-aruhaz-veszelyes-programok-virus",
+   "publishedAt": "2026-12-02T13:03:00.000Z",
+   "originalTitle": "Azonnal törölje ezt a négy programot a gépéről, mert lehet, hogy épp ellopják az adatait",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "cef57bae9394f465",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T13:02:00.000Z",
+   "originalTitle": "BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9e0a2023ea964a8d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11533404.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T13:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "deca7d80c6c9feb6",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T12:59:00.000Z",
+   "originalTitle": "OpenAI vs. Apple: Gegenklage eingereicht, Vorwürfe gegen Apple-Mitarbeiter",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "30997f59ed9f44ae",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T12:53:00.000Z",
+   "originalTitle": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f44bf29cdb8fcdf8",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Nach-vedischer-Goettin-der-Morgenroete-Erster-entdeckter-Erd-Trojaner-heisst-Ushas-11545452.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T12:29:00.000Z",
+   "originalTitle": "Nach vedischer Göttin der Morgenröte: Erster entdeckter Erd-Trojaner heißt Ushas",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ceb49a64a3f77f5a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fujifilm-stellt-X-T6-mit-neuem-40-MP-APS-C-Sensor-vor-11545699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T12:28:00.000Z",
+   "originalTitle": "Fujifilm stellt X-T6 mit neuem 40-MP-APS-C-Sensor vor",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "14584c051b195e23",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Neue-VR-Spiele-und-Mods-im-Dezember-2026-KI-als-Spielleiter-und-Uncharted-VR-11546103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T12:12:00.000Z",
+   "originalTitle": "Neue VR-Spiele und Mods im Dezember 2026: Mit ChatGPT dem VR-Henker entkommen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d63ced4cc9fb885a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T12:10:00.000Z",
+   "originalTitle": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d213a67233335400",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_google-deepmind-cellgemma-daganatos-sejt-gyogyszer",
+   "publishedAt": "2026-12-02T12:03:00.000Z",
+   "originalTitle": "Olyan modellt épített a Google, ami megjósolja, hogyan reagálnak a rákos sejtek a gyógyszerekre",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0453036e9f1e1616",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+   "publishedAt": "2026-12-02T12:00:00.000Z",
+   "originalTitle": "Creeps Are Using Open-Source Intelligence Tools to Stalk and Harass Their Dates",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "dd9e107bb748979d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Siri-AI-kommt-auf-HomePod-mini-2-Betatest-laeuft-11544530.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:58:00.000Z",
+   "originalTitle": "Siri AI kommt auf HomePod mini 2 – Betatest läuft",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "33aba24cca57d310",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Sparkassen-und-Google-starten-Altersverifikation-per-Wallet-11546057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:51:00.000Z",
+   "originalTitle": "Sparkassen und Google starten Altersverifikation per Wallet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1fb21a876a7e6364",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_europai-unio-mesterseges-intelligencia-vetkozteto-appok-betiltasa-birsag-exc",
+   "publishedAt": "2026-12-02T11:48:55.000Z",
+   "originalTitle": "Betiltotta az EU a vetkőztető appokat, súlyos bírságot kaphat, aki ilyet csinál",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ae9ae7914b990fb8",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/review-ember-mug-3/",
+   "publishedAt": "2026-12-02T11:33:00.000Z",
+   "originalTitle": "Ember Mug 3 Review (2026): Bigger Than Ever",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8fb038cafbd988af",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71279/jensen-huang-kongresszusi-meghallgatas-kemugy-nvidia-megaspeed-trump-vizsgalobizottsag.html",
+   "publishedAt": "2026-12-02T11:31:04.000Z",
+   "originalTitle": "Sok aggály maradt Huang első kongresszusi meghallgatását követően",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b16711fa43096200",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-best-movies-to-see-in-theaters-right-now/",
+   "publishedAt": "2026-12-02T11:30:00.000Z",
+   "originalTitle": "The Best Movies to See in Theaters Right Now",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "85dc13492777f444",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
+   "publishedAt": "2026-12-02T11:30:00.000Z",
+   "originalTitle": "9 Great Video Games You Might Have Missed This Year",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "92022530cc808f8f",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
+   "publishedAt": "2026-12-02T11:30:00.000Z",
+   "originalTitle": "The 15 Best Books on Kindle+ Right Now",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e5bc36796062727f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Airbus-beginnt-Flugtests-mit-autonomen-H145-Helikopter-11545889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:24:00.000Z",
+   "originalTitle": "Airbus beginnt Flugtests mit autonomen H145-Helikopter",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "84317a09a13d77b4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Kommentar-Wie-souveraen-kann-amerikanische-Software-sein-11545731.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:22:00.000Z",
+   "originalTitle": "Kommentar: Wie souverän kann amerikanische Software sein?",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5706175a30a01cd1",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/WhatsApp-warnt-vor-iOS-Luecke-nennt-aber-keine-Details-11545927.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:14:00.000Z",
+   "originalTitle": "WhatsApp warnt vor iOS-Lücke, nennt aber keine Details",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ff77454e58967478",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:12:00.000Z",
+   "originalTitle": "Gemini-App steuert Mac, Claude kommt auf die Apple Watch",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2f33ac32c0688ad4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bundesregierung-konkretisiert-Datenschutz-Reformplaene-11545961.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:12:00.000Z",
+   "originalTitle": "Bundesregierung konkretisiert Datenschutz-Reformpläne",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5511b9c7ab3fc4e3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Darknet-Diaries-Deutsch-Dein-Trauma-im-Darknet-Teil-2-11535640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:04:00.000Z",
+   "originalTitle": "Darknet Diaries Deutsch: Dein Trauma im Darknet–Teil 2",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "cd60d8eb61d4958e",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_dronelharito-rendszer-spanyol-specialis-alakulat",
+   "publishedAt": "2026-12-02T11:03:00.000Z",
+   "originalTitle": "Drónelhárító rendszert kapott a spanyol rendőrség speciális alakulata",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "83fd611255bfe4e4",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+   "publishedAt": "2026-12-02T11:00:00.000Z",
+   "originalTitle": "AI Has So Many Problems. Local AI Might Solve Them All",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "08a2c68b2cb9645b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/if-days-until-early-bird-3-register-OOP-2027-zum-Early-Bird-Preis-11543567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:00:00.000Z",
+   "originalTitle": "heise-Angebot: if days_until_early_bird == 3: register() – OOP 2027 zum Early-Bird-Preis",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0162d0993a0b497e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/tests/Rayman-Legends-Retold-angespielt-Spektakulaeres-Comeback-11545353.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T11:00:00.000Z",
+   "originalTitle": "„Rayman Legends Retold“ angespielt: Spektakuläres Comeback",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f7053176078345c3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Lkw-Ladenetzausbau-an-Raststaetten-Neue-Ausschreibung-unter-Verfassungsvorbehalt-11545424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T10:57:00.000Z",
+   "originalTitle": "Lkw-Ladenetzausbau an Raststätten: Neue Ausschreibung unter Verfassungsvorbehalt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e3ff5ad5353dce9a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Kommentar-Ford-und-das-selbst-verursachte-Desaster-11545647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T10:35:00.000Z",
+   "originalTitle": "Kommentar: Ford und das selbst verursachte Desaster",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f964ebe996b9a142",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/London-sanktioniert-russischen-Satelliten-Internetdienst-11545685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T10:12:00.000Z",
+   "originalTitle": "Großbritannien verhängt Sanktionen gegen russisches Satellitenprojekt Rasswet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "89dac16a86b07379",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_google-youtube-recap-videok-eves-osszefoglalo-2026",
+   "publishedAt": "2026-12-02T10:03:00.000Z",
+   "originalTitle": "Milyen videókat nézett 2026-ban? Változott idén az érdeklődése? Itt a YouTube éves összefoglalója, a Recap",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "22c7385d541d3f45",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "publishedAt": "2026-12-02T10:00:00.000Z",
+   "originalTitle": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "28254a79238c5691",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71278/amazon-web-services-aws-ergo-modell-reinvent-konferencia-bejelentes.html",
+   "publishedAt": "2026-12-02T09:59:06.000Z",
+   "originalTitle": "AWS: új modell és gyorsabb chip a terítéken",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a02046343459086c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-Agent-fuer-die-Hosentasche-Metas-KI-Gadget-Muse-Charm-startet-in-den-USA-11545725.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T09:58:00.000Z",
+   "originalTitle": "Muse Charm: Metas KI-Anhänger startet in den USA ab 299 US-Dollar",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8c0c8bfa2923cc60",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/SpaceX-Abkehr-von-der-Falcon-9-Ein-ganzer-Monat-ohne-Starlink-Satelliten-11545503.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T09:41:00.000Z",
+   "originalTitle": "SpaceX-Abkehr von der Falcon 9: Ein ganzer Monat ohne Starlink-Satelliten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "37dcebe6789ecc9d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/DOCX-statt-ODF-Document-Foundation-kritisiert-Euro-Office-11545039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T09:30:00.000Z",
+   "originalTitle": "OOXML ab Werk: Ärger um Euro-Office-Desktop",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "250fe512954e4794",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Google-verteilt-Dezember-Android-Drop-mit-Tap-to-Share-fuer-weitere-Smartphones-11545541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T09:29:00.000Z",
+   "originalTitle": "Android-Drop im Dezember: Neue Funktionen für viele Smartphones",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f770011b71d22e59",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Grosskundenvertrieb-enttaeuscht-TeamViewer-baut-Vorstand-um-11545635.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T09:26:00.000Z",
+   "originalTitle": "Großkundenvertrieb enttäuscht: TeamViewer baut Vorstand um",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "17cf8d40990e4a0a",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_magyar-telekom-korlatlan-internet-kedvezmeny",
+   "publishedAt": "2026-12-02T09:18:05.000Z",
+   "originalTitle": "Három napig korlátlan mobilinternetet ad ügyfeleinek a Telekom",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5b265e5f0d70bc20",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71277/4ig-one-magyarorszag-spacex-starlink-mobile-d2d-halozat-teszt-nmhh-radioengedely-kiserlet.html",
+   "publishedAt": "2026-12-02T09:07:02.000Z",
+   "originalTitle": "Kezdheti a közös hálózati teszteket a One és a SpaceX",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a86b87bcf01be559",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-sued-by-parents-to-bar-gemini-ai-tools-from-classrooms/article71767708.ece",
+   "publishedAt": "2026-12-02T09:05:24.000Z",
+   "originalTitle": "Google sued by parents to bar Gemini AI tools from classrooms",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "fc03d605f9f4433f",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_meta-irl-uj-alkalmazas-elo-programok-esemenyek",
+   "publishedAt": "2026-12-02T09:03:00.000Z",
+   "originalTitle": "Teljesen új appon dolgozik a Meta, ezt tudja majd az IRL",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1bf331d89f35be57",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11533396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9add53a7a57b97cf",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/amazon-cuts-white-collar-jobs-across-units-as-company-hosts-flashy-aws-show/article71767731.ece",
+   "publishedAt": "2026-12-02T08:48:16.000Z",
+   "originalTitle": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "10ca36fb295cd831",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kritische-Codeschmuggel-Luecke-in-WordPress-Plugin-WP-Rocket-wird-attackiert-11545323.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T08:43:00.000Z",
+   "originalTitle": "Kritische Codeschmuggel-Lücke in WordPress-Plugin WP Rocket wird attackiert",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "51711b5b305ac08f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Mercedes-Benz-unterstuetzt-ab-2027-Metas-KI-Brillen-11545391.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T08:13:00.000Z",
+   "originalTitle": "Mercedes-Benz unterstützt ab 2027 Metas KI-Brillen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a8cfe37a82d51165",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/LLM-Architektur-im-Trend-Inkling-2-Mini-nutzt-Looped-Transformer-11542814.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T08:08:00.000Z",
+   "originalTitle": "LLM-Architektur im Trend: Inkling 2 Mini nutzt Looped Transformer",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5c761131cea7523b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Spritpreise-Deckel-kommt-Preise-werden-steigen-11545285.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T08:05:00.000Z",
+   "originalTitle": "Spritpreise: Deckel kommt, Preise werden steigen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a47567480f1ed763",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_apple-openai-per-uzleti-titok-ellopasa",
+   "publishedAt": "2026-12-02T08:03:00.000Z",
+   "originalTitle": "481 üzleti titkot lophatott el az OpenAI az Apple-től",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "31b0061cd3ca0d2e",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
+   "publishedAt": "2026-12-02T08:02:05.000Z",
+   "originalTitle": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d8cc8afb13db67fd",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Cyberangriffe-auf-Kanadas-Regierung-Portal-fuer-Waffenexporte-betroffen-11545275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T07:59:00.000Z",
+   "originalTitle": "Cyberangriffe auf Kanadas Regierung: Portal für Waffenexporte betroffen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "495d8e91d557a7fd",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Schwimmendes-Rechenzentrum-Samsung-Heavy-erwartet-Auftrag-fuer-100-MW-Anlage-11545301.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T07:57:00.000Z",
+   "originalTitle": "Schwimmendes Rechenzentrum: Samsung Heavy erwartet Auftrag für 100-MW-Anlage",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1bec893809630262",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/why-is-amazon-shutting-down-kindle-marketplace-in-india-explained/article71768253.ece",
+   "publishedAt": "2026-12-02T07:50:10.000Z",
+   "originalTitle": "Why is Amazon shutting down Kindle marketplace in India | Explained",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "91f2713c11a6ab3e",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-x500-pro-max-review-takes-photography-to-ambitious-new-heights/article71768200.ece",
+   "publishedAt": "2026-12-02T07:26:01.000Z",
+   "originalTitle": "Vivo X500 Pro Max Review | Takes photography to ambitious new heights",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "581cbf971b59cdfa",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Jetzt-da-Sparkassen-Zahlungskarten-mit-Google-Pay-nutzbar-11545293.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T07:20:00.000Z",
+   "originalTitle": "Sparkassenkarten-Nutzung in Google Pay ab sofort möglich",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "95343be73f4650bd",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-02T07:15:18.000Z",
+   "originalTitle": "Institute unsure AI-assisted mathematician can claim $1m prize",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1509508ad9a13bd7",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece",
+   "publishedAt": "2026-12-02T07:07:26.000Z",
+   "originalTitle": "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2e91cc1917b84dab",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T07:03:00.000Z",
+   "originalTitle": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9eb6fc74c516dd77",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261202_mesterseges-intelligencia-asszisztensek-beallitasa-telefonon-tudas-kepessegek",
+   "publishedAt": "2026-12-02T07:03:00.000Z",
+   "originalTitle": "Milyen AI-asszisztenst állítsak be a telefonomon? Mit fog tudni?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "82d9dc386b1051ca",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/betterCode-Agentic-AI-Summit-Jetzt-noch-Vortrag-fuer-Muenchen-einreichen-11540053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T07:00:00.000Z",
+   "originalTitle": "heise-Angebot: betterCode() Agentic AI Summit: Jetzt noch Vortrag für München einreichen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "01be251ad398db8c",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+   "publishedAt": "2026-12-02T06:51:45.000Z",
+   "originalTitle": "Northeast India gets its first astro tourism observatory in Arunachal Pradesh",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "38015366f5c6c6ad",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/US-Flugchaos-L3Harris-und-HPE-schieben-sich-Schuld-fuer-Startverbot-zu-11545259.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T06:46:00.000Z",
+   "originalTitle": "US-Flugchaos: L3Harris und HPE schieben sich Schuld für Startverbot zu",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f3db9d86d29e7095",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fake-News-und-NS-Recherche-Wer-die-Grimme-Online-Preise-bekommt-11545279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T06:44:00.000Z",
+   "originalTitle": "„Volksverpetzer“ und „Zeit“-Tool: Grimme zeichnet Online-Projekte aus",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "fa7bd899cbd51244",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/turbotax-coupon/",
+   "publishedAt": "2026-12-02T06:00:00.000Z",
+   "originalTitle": "TurboTax Full Service Coupons This December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d3052761b0a4da00",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/office-depot-promo-codes/",
+   "publishedAt": "2026-12-02T06:00:00.000Z",
+   "originalTitle": "Office Depot Coupons: $20 Off December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "004fa0fd9db57cb8",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/brooks-promo-code/",
+   "publishedAt": "2026-12-02T06:00:00.000Z",
+   "originalTitle": "20% Off Brooks Promo Code | December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "81d642c5f65d6f49",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/hostgator-coupon/",
+   "publishedAt": "2026-12-02T06:00:00.000Z",
+   "originalTitle": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "624cd28430fa4f00",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Warum-IT-Projekte-ihr-Ziel-verfehlen-und-wie-man-das-vermeidet-11529402.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-02T06:00:00.000Z",
+   "originalTitle": "heise+ | Warum IT-Projekte ihr Ziel verfehlen – und wie man das vermeidet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b0e17bdb6129d876",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Mittwoch-Boersenlegende-Warren-Buffett-ist-tot-Nvidia-Chef-vor-US-Ausschuessen-11545245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T05:15:00.000Z",
+   "originalTitle": "Mittwoch: Börsenlegende Warren Buffett ist tot, Nvidia-Chef vor US-Ausschüssen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "712a202a7e000c81",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-greifen-Experten-Chip-Hardware-an-11512537.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T05:01:00.000Z",
+   "originalTitle": "Bit-Rauschen, der Prozessor-Podcast: So greifen Experten Chip-Hardware an",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4de7588884bfdd60",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/has-anthropics-ai-cracked-the-foundations-of-cryptographic-systems/article71767797.ece",
+   "publishedAt": "2026-12-02T04:45:09.000Z",
+   "originalTitle": "Has AI cracked the foundations of cryptographic systems?",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5a6d3676b4c60458",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-02T04:40:45.000Z",
+   "originalTitle": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1561e2b455a65389",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T04:02:00.000Z",
+   "originalTitle": "China bremst Export humanoider Roboter sowie einiger Komponenten und Software",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f6d8f85a6d1deac4",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece",
+   "publishedAt": "2026-12-02T03:25:15.000Z",
+   "originalTitle": "Why is DeepSeek, the low-cost AI challenger that shunned outside investors, raising nearly $23 billion? | Explained",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8272e3342168295c",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/amazon-to-shut-india-kindle-store-move-e-book-sales-to-us-site/article71767703.ece",
+   "publishedAt": "2026-12-02T02:52:57.000Z",
+   "originalTitle": "Amazon to shut India Kindle store, move e-book sales to U.S. site",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "330ce7c4f0476e6f",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+   "publishedAt": "2026-12-02T01:15:44.000Z",
+   "originalTitle": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ba6c8e30400d5b31",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Warren-Buffet-gestorben-11545213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T00:36:00.000Z",
+   "originalTitle": "Warren Buffett gestorben",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "17dda2ea1b758359",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Jensen-Huang-Egal-was-die-US-Regierung-entscheidet-Nvidia-muss-gehorchen-11545201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-02T00:08:00.000Z",
+   "originalTitle": "Jensen Huang: „Egal was die US-Regierung entscheidet, Nvidia muss gehorchen‟",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "78b00518c45f234d",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/gallery/best-samsung-phones/",
+   "publishedAt": "2026-12-01T23:00:00.000Z",
+   "originalTitle": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "491ba5b6f75f2a0d",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-google-pixel-phone/",
+   "publishedAt": "2026-12-01T22:30:00.000Z",
+   "originalTitle": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7ae29e34c6589cc2",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/gallery/best-android-phones/",
+   "publishedAt": "2026-12-01T22:00:00.000Z",
+   "originalTitle": "7 Best Android Phones of 2026, Tested and Reviewed",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "cc02e52eeb6b6245",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+   "publishedAt": "2026-12-01T21:05:19.000Z",
+   "originalTitle": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f3352da593e78347",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+   "publishedAt": "2026-12-01T20:42:45.000Z",
+   "originalTitle": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d0dc4308d0a2fa09",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Phantomeintraege-in-der-ePA-Abrechnungsdaten-sind-laut-Studie-oft-fehlerhaft-11545155.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T20:38:00.000Z",
+   "originalTitle": "ePA: Patienten staunen über manche Einträge",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2ba25500e1e82c77",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-01T20:30:00.000Z",
+   "originalTitle": "Tech Life",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "331832a0aae05a85",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
+   "publishedAt": "2026-12-01T20:00:15.000Z",
+   "originalTitle": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "11d56145c6718460",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_glp1-gyogyszerek-mellrak-kiujulasanak-kockzata-kutatas",
+   "publishedAt": "2026-12-01T19:03:00.000Z",
+   "originalTitle": "27%-kal mérsékelhetik a mellrák kiújulását a mindenkit lefogyasztó csodaszerek",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f5a5be7787a2487e",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+   "publishedAt": "2026-12-01T19:00:01.000Z",
+   "originalTitle": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b0b0a63dc1a49a32",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-starthilfe-powerbank-im-test-jeder-sollte-eine-haben/3bers0y?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T19:00:00.000Z",
+   "originalTitle": "Top 10: Die beste Starthilfe-Powerbank im Test – jeder sollte eine haben",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "3cce18c398bd1ed5",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-plans-to-apologise-for-affairs/article71766144.ece",
+   "publishedAt": "2026-12-01T18:23:21.000Z",
+   "originalTitle": "Nvidia’s Jensen Huang tells House panels he did not believe woman with whom he had affair was spy",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0cd4861a5bb841df",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_hajhullas-kopaszodas-fesu-hajnovesztes",
+   "publishedAt": "2026-12-01T18:03:00.000Z",
+   "originalTitle": "Fésűt ajánlanak kopaszodás ellen kínai kutatók",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1606093f3de34f62",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Wine-fuer-Mac-Erste-native-ARM64-Unterstuetzung-unter-macOS-11544999.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T17:04:00.000Z",
+   "originalTitle": "ARM64-Support in Wine: Was die neue Mac-Version bringt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "8035566cfd047676",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece",
+   "publishedAt": "2026-12-01T17:01:44.000Z",
+   "originalTitle": "Anthropic says no immediate threat to online security",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "57b2628bc39c2f57",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kampagne-auf-Kickstarter-Bastler-wollen-Lego-Playstation-spielbar-machen-11498003.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T17:00:00.000Z",
+   "originalTitle": "Kampagne auf Kickstarter: Bastler wollen Lego-Playstation spielbar machen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0db6205c520913de",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T16:51:00.000Z",
+   "originalTitle": "KI-Sicherheit: Anthropic verzögert nächstes Pre-Training",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "e767574c0abdf793",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Neue-Filme-und-Serien-bei-Netflix-Disney-und-Amazon-Prime-im-Dezember-2026-11544929.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T16:42:00.000Z",
+   "originalTitle": "Neue Filme und Serien bei Netflix, Disney+ und Amazon Prime im Dezember 2026",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "ad5b3fe602df4350",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71274/google-adatkopont-datacenter-epites-belgium-botrany.html",
+   "publishedAt": "2026-12-01T16:40:11.000Z",
+   "originalTitle": "Újabb környezetvédelmi és engedélyezési botrányban a Google",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "2e87da0320e5e020",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/EU-einigt-sich-auf-digitale-Reise-App-fuer-den-Reisepass-auf-dem-Smartphone-11545019.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T16:15:00.000Z",
+   "originalTitle": "EU einigt sich auf digitale Reise-App für den Reisepass auf dem Smartphone",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "41fe0ae2d2d14c25",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_adatkozpont-epitese-belgium-google",
+   "publishedAt": "2026-12-01T16:03:00.000Z",
+   "originalTitle": "Illegálisan építkezik a Google a belga adatközpontjánál, leállíttatta a hatóság a munkát",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "64f17fe8f6430215",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71275/videojatek-jatekipar-remake-remaster-retro-gaming-modding-ai-jatekfejlesztes.html",
+   "publishedAt": "2026-12-01T15:59:44.000Z",
+   "originalTitle": "A játékosok életben tartják, a kiadók újra eladnák a régi játékokat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4baf641b4beb49f6",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T15:42:00.000Z",
+   "originalTitle": "Nvidia und SpaceX planen Hardware für KI-Rechenzentren im All",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "adf9f7b9a33c56a8",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_apple-app-store-kemprogram-megfigyeles-adatok-ellopasa",
+   "publishedAt": "2026-12-01T15:33:00.000Z",
+   "originalTitle": "Átcsúszott egy kémprogram az Apple szűrőin, fél éven át rejtőzködött az App Store-ban",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9e0978a7937050b9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Belgien-Baustopp-fuer-neues-Google-Rechenzentrum-verhaengt-11544755.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T15:22:00.000Z",
+   "originalTitle": "Google baut Rechenzentrum ohne passende Genehmigung: Baustopp",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "017ec2b8b7c1dd33",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Speicherhersteller-nehmen-193-Milliarden-US-Dollar-in-nur-drei-Monaten-ein-11544815.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T15:19:00.000Z",
+   "originalTitle": "Speicherhersteller nehmen 193 Milliarden US-Dollar in nur drei Monaten ein",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "493b2a10cae31638",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T15:11:00.000Z",
+   "originalTitle": "Google-Suche soll zum „persönlichen Wissensagenten“ werden",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "6e13eaeaef79ac26",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261201_ai8-ai-ugynokok-kiberbunozes-vedekezes",
+   "publishedAt": "2026-12-01T15:04:33.000Z",
+   "originalTitle": "Hogyan ne veszítsünk 830 ezer eurót azért, mert egy túl ügyes AI-ügynökkel levelezünk?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d30a100dc33ac881",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_apple-iphone-18-iphone-18e-specifikacio",
+   "publishedAt": "2026-12-01T15:03:00.000Z",
+   "originalTitle": "Több ponton is megegyezhet az iPhone 18 és az iPhone 18e",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4593d3438e290229",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/erector-set-inventor",
+   "publishedAt": "2026-12-01T15:00:01.000Z",
+   "originalTitle": "The Inventor of the Erector Set Believed Toys Were Transformative",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a3190c09669c7c83",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "publishedAt": "2026-12-01T15:00:00.000Z",
+   "originalTitle": "Building the next cognitive network",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9022abd637c88687",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testbericht/tapo-c245d-im-test-doppellinse-gegen-tote-winkel/57g9918?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T15:00:00.000Z",
+   "originalTitle": "Tapo C245D im Test: Doppellinse gegen tote Winkel",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f624ab8127619bd5",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Drogen-Fruehwarnsystem-Wer-auf-die-letzte-Gewissheit-wartet-warnt-zu-spaet-11542697.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T14:56:00.000Z",
+   "originalTitle": "Drogen-Frühwarnsystem: „Wer auf die letzte Gewissheit wartet, warnt zu spät“",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "c6d2d981813e7acc",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_meta-whatsapp-tamogatas-iphone-ipad-leallas",
+   "publishedAt": "2026-12-01T14:33:00.000Z",
+   "originalTitle": "Önnél is bármelyik pillanatban leállhat a WhatsApp, ha nem frissít azonnal",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "0293c274b3c4ab67",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_legjobb-okostelefonok-csucskategoria",
+   "publishedAt": "2026-12-01T14:24:45.000Z",
+   "originalTitle": "5 új telefon, amivel nem lehet mellényúlni",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5664c6a2caeffae1",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_openai-mesterseges-intelligencia-szuperintelligencia-fejlesztese",
+   "publishedAt": "2026-12-01T14:03:00.000Z",
+   "originalTitle": "Inkább feladná a munkát az OpenAI, csak ne a mesterséges intelligencia uralja az embert",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "5782c1f21386d327",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+   "publishedAt": "2026-12-01T14:00:01.000Z",
+   "originalTitle": "Glenn Zorpette: The Editor Who Went to See for Himself",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "c8594d5cc5128244",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71272/nvidia-jensen-huang-igazgatotanacs-vezerigazgato-atalakitas-megaspeed.html",
+   "publishedAt": "2026-12-01T13:45:31.000Z",
+   "originalTitle": "A Huang balhé után változások jöhetnek az Nvidia vezetésében",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "cb3b0dab09aaa08f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/CRA-Pflicht-2027-Neuer-Verein-entwickelt-Vorlagen-fuer-Sicherheitsanleitungen-11544488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:23:00.000Z",
+   "originalTitle": "„Cyber Manual Movement“: Handbuchhöllen-Verhinderungsinitiative gegründet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "fb50ea40eacb9724",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Xerox-vergisst-Domain-QR-Code-auf-Druckern-fuehrt-zu-Pornoseite-11544288.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:19:00.000Z",
+   "originalTitle": "Xerox empfiehlt Überkleben: QR-Code auf britischen Druckern weist auf Pornoseite",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "006baaf812772ab6",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/blog/Software-Testing-Gruene-Tests-aus-falschen-Gruenden-sind-schlimmer-als-keine-11542982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:12:00.000Z",
+   "originalTitle": "Software Testing: Grüne Tests aus falschen Gründen sind schlimmer als keine",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "f37a17376cabe298",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Datenleck-bei-dm-Dienstleister-fuer-Produktbewertungen-11544556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:11:00.000Z",
+   "originalTitle": "Drogerie dm: Datenleck gibt Kundendaten bei Dienstleister preis",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7bca0090a3157c8e",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+   "publishedAt": "2026-12-01T13:10:00.000Z",
+   "originalTitle": "The Download: AI’s impacts on cryptography and medicine",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d68b05c54abb0d44",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bei-Volvo-Cars-sollen-humanoide-Roboter-beim-Autobau-helfen-11544598.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:07:00.000Z",
+   "originalTitle": "Bei Volvo Cars sollen humanoide Roboter beim Autobau helfen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "11ae23d52d97a28c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Schweizer-Holz-fuer-Satelliten-soll-sich-an-der-ISS-bewaehren-11544590.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:03:00.000Z",
+   "originalTitle": "Kann verdichtetes Holz Aluminium in Satelliten ersetzen?",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "b243087bd22f185b",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_elte-kutatas-haziallatok-boldogsag-mentalis-jollet-vizsgalat",
+   "publishedAt": "2026-12-01T13:03:00.000Z",
+   "originalTitle": "Tényleg javítják a háziállatok a mentális jóllétet? Magyar kutatók szerint nem ilyen egyszerű a képlet",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a599c67566d2e729",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "publishedAt": "2026-12-01T13:00:00.000Z",
+   "originalTitle": "Securing the enterprise with AI detection and response",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "a1e3494f12267e33",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-GenAI-fuer-Security-Auditierbare-GRC-Assistenten-und-SOC-Reporting-11526154.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T13:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: GenAI für Security – Auditierbare GRC-Assistenten und SOC-Reporting",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "d3001b7b11508d38",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Zeichen-610-Wegweiser-im-Verkehr-um-eine-Gefahrenstelle-11544116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-01T12:37:00.000Z",
+   "originalTitle": "Zahlen, bitte! Zeichen 610: Wegweiser im Verkehr um eine Gefahrenstelle",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "cc0c7b15eda0bf9d",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_adathalasz-tamadas-penz-ellopasa-lebukas-illegalis-szoftver",
+   "publishedAt": "2026-12-01T12:03:00.000Z",
+   "originalTitle": "Kabaré: illegálisan letöltött szoftver buktatta le a hackert, miközben másokat akart megkárosítani",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "9a96ec1d45358487",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "publishedAt": "2026-12-01T12:00:00.000Z",
+   "originalTitle": "Raising the stakes for enterprise networks with AI modernization",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "4dd1e8ab7d6a19f1",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/daralo/71273/nvidia-gigabyte-ai-blackwell-szerver-kina-exportkorlatozas.html",
+   "publishedAt": "2026-12-01T11:53:15.000Z",
+   "originalTitle": "Jelent a Gigabyte: Malajziából kerülhettek Kínába az Nvidia chipjei",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "1dbbc5d432a1c7ed",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71271/ai-titkositas-kvantumszamitogep-kvantumbiztos-kriptografia-anthropic-feltores.html",
+   "publishedAt": "2026-12-01T11:46:40.000Z",
+   "originalTitle": "Az AI már a kvantumbiztos titkosítás határait feszegeti",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7ab8afa526ffc469",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_google-azonosito-hiba-osszeomlas-bejelentkezes-problemak",
+   "publishedAt": "2026-12-01T11:03:00.000Z",
+   "originalTitle": "Kiadta a frissítést a Google, mire összeomlott minden – rengetegen jártak pórul",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "49508375b8dec914",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_oroklodes-genek-nelkul-kemia-kutatas",
+   "publishedAt": "2026-12-01T10:03:00.000Z",
+   "originalTitle": "Magyar kutatók mutatták meg, hogyan működhet az öröklődés a gének nélkül",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7fd3834cb5c7e30f",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_rockstar-games-gta-6-frissites",
+   "publishedAt": "2026-12-01T09:03:00.000Z",
+   "originalTitle": "Itt van, töltheti: befutott a GTA 6 első nagy frissítése",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "efff5963ed3fa280",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_anthropic-mesterseges-intelligencia-titkositas-feltorese-biztonsag",
+   "publishedAt": "2026-12-01T08:04:04.000Z",
+   "originalTitle": "Kezdődik: egy AI-modell feltörte a szuperbiztonságosnak vélt titkosítást",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "941060f1b976e6f1",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261201_kagi-mail-email-szolgaltatas",
+   "publishedAt": "2026-12-01T07:03:00.000Z",
+   "originalTitle": "Gmail helyett: itt az új levelező",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "58468ad06415c77a",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71269/amazon-aws-quick-ai-microsoft-office-ai-agent-asszisztens-automatizacio.html",
+   "publishedAt": "2026-12-01T07:00:00.000Z",
+   "originalTitle": "Nem új Office-t épít az Amazon, hanem agentet fölé",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "7e5bc7831ef439c2",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/samsung-motorola-oneplus-and-poco-hike-smartphone-prices-by-up-to-10000/article71764169.ece",
+   "publishedAt": "2026-12-01T06:39:41.000Z",
+   "originalTitle": "Samsung, Motorola, OnePlus and Poco hike smartphone prices by up to ₹10,000",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  },
+  {
+   "id": "418f0b5ffbd4138f",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+   "publishedAt": "2026-12-01T01:37:18.000Z",
+   "originalTitle": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T21:46:05.642Z"
+  }
+ ]
 }
