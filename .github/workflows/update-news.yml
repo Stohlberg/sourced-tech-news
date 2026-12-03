@@ -34,7 +34,16 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add docs/data/news.json
-          git diff --cached --quiet || git commit -m "Update news $(date -u +'%Y-%m-%d %H:%M')"
-          git pull --rebase --autostash
-          git push
+          # news.json is generated, so never merge it: rebuild the commit on top of the latest main.
+          cp docs/data/news.json "$RUNNER_TEMP/news.json"
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/news.json" docs/data/news.json
+            git add docs/data/news.json
+            git diff --cached --quiet && { echo "No data changes."; exit 0; }
+            git commit -q -m "Update news $(date -u +'%Y-%m-%d %H:%M')"
+            git push -q origin HEAD:main && exit 0
+            echo "Push failed (attempt $i), retrying"; sleep 5
+          done
+          exit 1
