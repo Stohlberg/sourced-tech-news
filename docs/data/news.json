@@ -1,0 +1,127 @@
+{
+ "generatedAt": "2026-12-03T20:55:43.677Z",
+ "sources": [
+  {
+   "id": "ars",
+   "name": "Ars Technica",
+   "country": "US",
+   "lang": "en",
+   "homepage": "https://arstechnica.com",
+   "kind": "Tech specialist",
+   "rating": "Media Bias/Fact Check: Least biased, High factual. Ad Fontes: Reliable.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "mittr",
+   "name": "MIT Technology Review",
+   "country": "US",
+   "lang": "en",
+   "homepage": "https://www.technologyreview.com",
+   "kind": "Tech specialist",
+   "rating": "Media Bias/Fact Check: Pro-science, Very high factual.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "ieee",
+   "name": "IEEE Spectrum",
+   "country": "US",
+   "lang": "en",
+   "homepage": "https://spectrum.ieee.org",
+   "kind": "Engineering society",
+   "rating": "Media Bias/Fact Check (IEEE): Pro-science, Very high factual.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "wired",
+   "name": "Wired",
+   "country": "US",
+   "lang": "en",
+   "homepage": "https://www.wired.com",
+   "kind": "Tech magazine",
+   "rating": "Media Bias/Fact Check: Left-center, High factual.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "verge",
+   "name": "The Verge",
+   "country": "US",
+   "lang": "en",
+   "homepage": "https://www.theverge.com",
+   "kind": "Consumer tech",
+   "rating": "Media Bias/Fact Check: Left-center, High factual. Ad Fontes: Generally reliable / analysis.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "bbc",
+   "name": "BBC News Technology",
+   "country": "GB",
+   "lang": "en",
+   "homepage": "https://www.bbc.com/news/technology",
+   "kind": "Public broadcaster",
+   "rating": "Ad Fontes: Middle, Reliable. Media Bias/Fact Check: Least biased, Mostly factual.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "heise",
+   "name": "heise online",
+   "country": "DE",
+   "lang": "de",
+   "homepage": "https://www.heise.de",
+   "kind": "IT specialist",
+   "rating": "Leading German-language IT news site (eurotopics: 'scientific' orientation). Publisher of c't magazine.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "hwsw",
+   "name": "HWSW",
+   "country": "HU",
+   "lang": "hu",
+   "homepage": "https://www.hwsw.hu",
+   "kind": "IT business specialist",
+   "rating": "Independent Hungarian IT trade news site, running since 1997.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "hvg",
+   "name": "HVG Tech",
+   "country": "HU",
+   "lang": "hu",
+   "homepage": "https://hvg.hu/tudomany",
+   "kind": "Independent newsweekly",
+   "rating": "Reuters Institute Digital News Report 2026: 2nd most trusted news brand in Hungary (44%).",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "telex",
+   "name": "Telex Techtud",
+   "country": "HU",
+   "lang": "hu",
+   "homepage": "https://telex.hu/rovat/techtud",
+   "kind": "Independent news site",
+   "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
+   "enabled": true,
+   "health": null
+  },
+  {
+   "id": "hindu",
+   "name": "The Hindu Technology",
+   "country": "IN",
+   "lang": "en",
+   "homepage": "https://www.thehindu.com/sci-tech/technology/",
+   "kind": "National newspaper",
+   "rating": "Media Bias/Fact Check: Left-center, Mostly factual, High credibility.",
+   "enabled": true,
+   "health": null
+  }
+ ],
+ "items": []
+}

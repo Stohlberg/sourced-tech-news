@@ -1,0 +1,39 @@
+name: Update news
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # every hour at :17 (off the busy :00 slot)
+  workflow_dispatch:        # "Run workflow" button for a manual update
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch feeds and analyse
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MAX_ANALYZE: ${{ vars.MAX_ANALYZE || '2' }}
+        run: node scripts/update.mjs
+      - name: Commit data
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add docs/data/news.json
+          git diff --cached --quiet || git commit -m "Update news $(date -u +'%Y-%m-%d %H:%M')"
+          git pull --rebase --autostash
+          git push

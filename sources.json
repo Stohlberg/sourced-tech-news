@@ -1,0 +1,127 @@
+{
+  "_note": "Trusted tech news sources. Edit this file to add, remove or switch off sources. 'enabled: false' stops fetching. Ratings researched Dec 2026; see 'rating' for where each comes from.",
+  "sources": [
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "country": "US",
+      "lang": "en",
+      "homepage": "https://arstechnica.com",
+      "feed": "https://feeds.arstechnica.com/arstechnica/index",
+      "kind": "Tech specialist",
+      "rating": "Media Bias/Fact Check: Least biased, High factual. Ad Fontes: Reliable.",
+      "enabled": true
+    },
+    {
+      "id": "mittr",
+      "name": "MIT Technology Review",
+      "country": "US",
+      "lang": "en",
+      "homepage": "https://www.technologyreview.com",
+      "feed": "https://www.technologyreview.com/feed/",
+      "kind": "Tech specialist",
+      "rating": "Media Bias/Fact Check: Pro-science, Very high factual.",
+      "enabled": true
+    },
+    {
+      "id": "ieee",
+      "name": "IEEE Spectrum",
+      "country": "US",
+      "lang": "en",
+      "homepage": "https://spectrum.ieee.org",
+      "feed": "https://spectrum.ieee.org/feeds/feed.rss",
+      "kind": "Engineering society",
+      "rating": "Media Bias/Fact Check (IEEE): Pro-science, Very high factual.",
+      "enabled": true
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "country": "US",
+      "lang": "en",
+      "homepage": "https://www.wired.com",
+      "feed": "https://www.wired.com/feed/rss",
+      "kind": "Tech magazine",
+      "rating": "Media Bias/Fact Check: Left-center, High factual.",
+      "enabled": true
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "country": "US",
+      "lang": "en",
+      "homepage": "https://www.theverge.com",
+      "feed": "https://www.theverge.com/rss/index.xml",
+      "kind": "Consumer tech",
+      "rating": "Media Bias/Fact Check: Left-center, High factual. Ad Fontes: Generally reliable / analysis.",
+      "enabled": true
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News Technology",
+      "country": "GB",
+      "lang": "en",
+      "homepage": "https://www.bbc.com/news/technology",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "kind": "Public broadcaster",
+      "rating": "Ad Fontes: Middle, Reliable. Media Bias/Fact Check: Least biased, Mostly factual.",
+      "enabled": true
+    },
+    {
+      "id": "heise",
+      "name": "heise online",
+      "country": "DE",
+      "lang": "de",
+      "homepage": "https://www.heise.de",
+      "feed": "https://www.heise.de/rss/heise-atom.xml",
+      "kind": "IT specialist",
+      "rating": "Leading German-language IT news site (eurotopics: 'scientific' orientation). Publisher of c't magazine.",
+      "enabled": true
+    },
+    {
+      "id": "hwsw",
+      "name": "HWSW",
+      "country": "HU",
+      "lang": "hu",
+      "homepage": "https://www.hwsw.hu",
+      "feed": "https://www.hwsw.hu/xml/latest_news_rss.xml",
+      "kind": "IT business specialist",
+      "rating": "Independent Hungarian IT trade news site, running since 1997.",
+      "enabled": true
+    },
+    {
+      "id": "hvg",
+      "name": "HVG Tech",
+      "country": "HU",
+      "lang": "hu",
+      "homepage": "https://hvg.hu/tudomany",
+      "feed": "https://hvg.hu/rss/tudomany",
+      "kind": "Independent newsweekly",
+      "rating": "Reuters Institute Digital News Report 2026: 2nd most trusted news brand in Hungary (44%).",
+      "enabled": true
+    },
+    {
+      "id": "telex",
+      "name": "Telex Techtud",
+      "country": "HU",
+      "lang": "hu",
+      "homepage": "https://telex.hu/rovat/techtud",
+      "feed": "https://telex.hu/rss",
+      "urlInclude": "/techtud/",
+      "kind": "Independent news site",
+      "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
+      "enabled": true
+    },
+    {
+      "id": "hindu",
+      "name": "The Hindu Technology",
+      "country": "IN",
+      "lang": "en",
+      "homepage": "https://www.thehindu.com/sci-tech/technology/",
+      "feed": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+      "kind": "National newspaper",
+      "rating": "Media Bias/Fact Check: Left-center, Mostly factual, High credibility.",
+      "enabled": true
+    }
+  ]
+}
