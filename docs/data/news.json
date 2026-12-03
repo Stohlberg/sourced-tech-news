@@ -1,5 +1,10 @@
 {
- "generatedAt": "2026-12-03T21:46:05.642Z",
+ "generatedAt": "2026-12-03T22:44:37.935Z",
+ "schedule": {
+  "updatesPerDay": 2,
+  "storiesPerRun": 12,
+  "intervalHours": 12
+ },
  "sources": [
   {
    "id": "ars",
@@ -13,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 20
+    "new": 1
    }
   },
   {
@@ -28,7 +33,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 10
+    "new": 0
    }
   },
   {
@@ -43,7 +48,7 @@
    "health": {
     "ok": true,
     "items": 30,
-    "new": 4
+    "new": 0
    }
   },
   {
@@ -58,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 50
+    "new": 1
    }
   },
   {
@@ -73,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 10
+    "new": 1
    }
   },
   {
@@ -88,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 14
+    "new": 0
    }
   },
   {
@@ -103,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 153,
-    "new": 153
+    "new": 1
    }
   },
   {
@@ -118,7 +123,7 @@
    "health": {
     "ok": true,
     "items": 22,
-    "new": 15
+    "new": 0
    }
   },
   {
@@ -133,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 47
+    "new": 0
    }
   },
   {
@@ -146,9 +151,8 @@
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
    "health": {
-    "ok": true,
-    "items": 2,
-    "new": 2
+    "ok": false,
+    "error": "HTTP 403"
    }
   },
   {
@@ -163,11 +167,413 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 20
+    "new": 0
    }
   }
  ],
  "items": [
+  {
+   "id": "8d9fd8d39166f090",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-03T22:33:00.000Z",
+   "originalTitle": "Bezahldienst Wero hält Einzug bei Adyen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-03T22:44:37.935Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Payment service Wero partners with Adyen",
+     "hu": "A Wero fizetési szolgáltatás partneri megállapodást köt az Adyen-nel"
+    },
+    "lede": {
+     "en": "European payment provider Wero announced a partnership with Dutch processor Adyen.",
+     "hu": "Az európai Wero fizetési szolgáltató bejelentette partneri megállapodását a holland Adyen-nel."
+    },
+    "facts": {
+     "en": [
+      "Wero is a European payment service.",
+      "Adyen is a Dutch payment processor.",
+      "Wero announced that it has secured Adyen as a large partner."
+     ],
+     "hu": [
+      "A Wero egy európai fizetési szolgáltató.",
+      "Az Adyen egy holland fizetési feldolgozó.",
+      "A Wero bejelentette, hogy nagy partnerként szerződött az Adyen-nel."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Wero, a European payment service, signed a partnership with Adyen.",
+      "Adyen, based in the Netherlands, will provide processing capabilities.",
+      "The deal expands Wero's access to global payment infrastructure."
+     ],
+     "hu": [
+      "A Wero, egy európai fizetési szolgáltató, partneri megállapodást kötött az Adyen-nel.",
+      "Az Adyen, amely Hollandiában működik, feldolgozási szolgáltatásokat nyújt.",
+      "A szerződés bővíti a Wero globális fizetési infrastruktúrához való hozzáférését."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Wero business",
+       "hu": "Wero üzleti tevékenysége"
+      },
+      "text": {
+       "en": "Wero can now process more transactions and expand into new markets using Adyen's platform.",
+       "hu": "A Wero több tranzakciót tud feldolgozni és új piacokra léphet az Adyen platformjának használatával."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Adyen revenue",
+       "hu": "Az Adyen bevétele"
+      },
+      "text": {
+       "en": "Adyen gains a new large client, boosting its transaction volume and fees.",
+       "hu": "Az Adyen új nagy ügyfelet nyer, ami növeli a tranzakciós mennyiséget és a díjbevételeket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "European payments market",
+       "hu": "Az európai fizetési piac"
+      },
+      "text": {
+       "en": "The partnership may intensify competition among payment processors, prompting further consolidation.",
+       "hu": "A megállapodás fokozhatja a versenyt a fizetési feldolgozók között, ami további konszolidációhoz vezethet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the announcement that Wero has secured Adyen as a large partner.",
+     "hu": "Az alapján, hogy a Wero nagy partnerként szerződött az Adyen-nel."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:44:42.578Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "fda339147fd45b1e",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+   "publishedAt": "2026-12-03T22:27:30.000Z",
+   "originalTitle": "Killed by a cheesesteak: Man dies from mysterious tick-linked allergy",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T22:44:37.935Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "science",
+    "title": {
+     "en": "Man dies after cheesesteak linked to tick‑borne allergy",
+     "hu": "Férfi meghal a cheesesteak után, a kullancs okozta allergiától"
+    },
+    "lede": {
+     "en": "A Missouri man died overnight after a cheesesteak, with doctors suspecting alpha‑gal syndrome from lone‑star tick bites.",
+     "hu": "Egy missouriai férfi éjszaka meghalt a cheesesteak után, az orvosok a lone‑star kullancs által terjesztett alfa‑gal szindrómát gyanítják."
+    },
+    "facts": {
+     "en": [
+      "The victim was a man in his mid‑30s who ate a cheesesteak and died about six hours later.",
+      "He experienced severe pain during the night and collapsed in the bathroom.",
+      "Doctors cannot confirm the exact cause but point to alpha‑gal syndrome linked to lone‑star tick bites."
+     ],
+     "hu": [
+      "Az áldozat egy középkorú férfi, aki cheesesteaket evett, és hat órával később meghalt.",
+      "Éjszaka súlyos fájdalomban szenvedett, és a fürdőszobában zuhant össze.",
+      "Az orvosok nem tudják pontosan a halál okát, de az alfa‑gal szindrómát és a lone‑star kullancs harapását gyanítják."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Man in his 30s ate cheesesteak, died six hours later.",
+      "Severe nighttime pain led to collapse in bathroom.",
+      "Doctors suspect tick‑borne alpha‑gal allergy as cause."
+     ],
+     "hu": [
+      "Egy 30‑as férfi cheesesteaket evett, hat óra múlva meghalt.",
+      "Súlyos éjszakai fájdalom miatt összeesett a fürdőszobában.",
+      "Az orvosok a kullancs okozta alfa‑gal allergiát gyanítják."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Public health",
+       "hu": "Közegészségügy"
+      },
+      "text": {
+       "en": "The case highlights the risk of tick‑borne meat allergies, prompting awareness campaigns in endemic regions.",
+       "hu": "Az eset rámutat a kullancs okozta húsallergiák veszélyére, ami tudatosságnövelő kampányokat indíthat az érintett területeken."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Medical research",
+       "hu": "Orvosi kutatás"
+      },
+      "text": {
+       "en": "It may spur further study of alpha‑gal syndrome mechanisms and diagnostic methods.",
+       "hu": "Valószínűleg ösztönözni fogja az alfa‑gal szindróma mechanizmusainak és diagnosztikai módszereinek kutatását."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Healthcare costs",
+       "hu": "Egészségügyi költségek"
+      },
+      "text": {
+       "en": "Increased testing for tick‑related allergies could raise short‑term medical expenses.",
+       "hu": "A kullancs‑kapcsolt allergiák fokozott vizsgálata rövid távon növelheti az egészségügyi kiadásokat."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Politika"
+      },
+      "text": {
+       "en": "Authorities might consider stronger tick‑control measures in affected areas.",
+       "hu": "A hatóságok erősebb kullancs‑ellenőrző intézkedéseket fontolhatnak meg az érintett régiókban."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the death and the suspected link to alpha‑gal syndrome from lone‑star tick bites.",
+     "hu": "Az cikk leírásán alapul, amely a halált és a lone‑star kullancs által terjesztett alfa‑gal szindrómát gyanítja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:45:10.080Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "d574763301c716dd",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "publishedAt": "2026-12-03T22:13:08.000Z",
+   "originalTitle": "Jensen Huang’s Story Keeps Changing",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T22:44:37.935Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Nvidia CEO Defends Reputation Before US Senate",
+     "hu": "Az Nvidia vezérigazgató védi hírnevét a szenátus előtt"
+    },
+    "lede": {
+     "en": "Nvidia CEO Jensen Huang spent three hours testifying before US senators.",
+     "hu": "Az Nvidia vezérigazgatója, Jensen Huang három órát töltött a szenátusi meghallgatáson."
+    },
+    "facts": {
+     "en": [
+      "Jensen Huang testified before US senators for three hours.",
+      "He argued that he is not dishonest.",
+      "He claimed he is not dangerously naive."
+     ],
+     "hu": [
+      "Jensen Huang három órát tesz tanúvallomással a szenátus előtt.",
+      "Azt állítja, hogy nem hazudik.",
+      "Azt mondja, hogy nem veszélyesen naiv."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nvidia’s chief spent three hours before the Senate.",
+      "He denied accusations of dishonesty.",
+      "He also rejected claims of dangerous naivety."
+     ],
+     "hu": [
+      "Az Nvidia vezér három órát tölt a szenátus előtt.",
+      "Tagadja a hazugsággal kapcsolatos vádakat.",
+      "Elutasítja a veszélyes naivitással kapcsolatos állításokat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The testimony may shape how regulators view Nvidia’s leadership, influencing future oversight.",
+       "hu": "A meghallgatás befolyásolhatja a szabályozók Nvidia vezetői iránti megítélését, ami jövőbeli felügyeletet eredményezhet."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Investors",
+       "hu": "Befektetők"
+      },
+      "text": {
+       "en": "Clarifying his stance could affect investor confidence in Nvidia’s governance.",
+       "hu": "Az álláspont tisztázása befolyásolhatja a befektetők bizalmát a Nvidia irányításában."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Politika"
+      },
+      "text": {
+       "en": "Senators may use his statements when drafting AI or semiconductor legislation.",
+       "hu": "A szenátorok a nyilatkozatait felhasználhatják AI vagy félvezető szabályozás kidolgozásakor."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Public perception",
+       "hu": "Közvélemény"
+      },
+      "text": {
+       "en": "Public hearing exposure could alter how the broader public perceives Nvidia’s ethics.",
+       "hu": "A nyilvános meghallgatás befolyásolhatja a közvélemény Nvidia etikai megítélését."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Huang’s three‑hour Senate testimony.",
+     "hu": "Az alapján, hogy a cikk leírja Huang három órás szenátusi meghallgatását."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:45:37.406Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "57945d7bb3511917",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+   "publishedAt": "2026-12-03T21:47:18.000Z",
+   "originalTitle": "9 big moments from Jensen Huang’s hearing",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-03T22:44:37.935Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Nvidia CEO Jensen Huang testifies before Senate",
+     "hu": "A Nvidia vezérigazgatója, Jensen Huang meghallgatáson a Szenátus előtt"
+    },
+    "lede": {
+     "en": "Jensen Huang spent three hours answering Senate Banking Committee questions on AI chips and national‑security concerns.",
+     "hu": "Jensen Huang három órát töltött a Szenátus Banki Bizottságának kérdéseire válaszolva az AI chipekkel és a nemzetbiztonsággal kapcsolatosan."
+    },
+    "facts": {
+     "en": [
+      "Huang testified before the Senate Banking Committee for about three hours.",
+      "Lawmakers asked about AI chip smuggling to China and national‑security risks.",
+      "They also raised his personal ties to a former Megaspeed executive and a Nvidia VP.",
+      "He was warned about possible prosecution for lying and urged to resign."
+     ],
+     "hu": [
+      "Huang körülbelül három órát töltött a Szenátus Banki Bizottságának meghallgatásán.",
+      "A törvényhozók az AI chipek Kínába való csempészéséről és a nemzetbiztonsági kockázatokról kérdeztek.",
+      "Személyes kapcsolatairól is szó esett egy korábbi Megaspeed vezetővel és egy Nvidia egészségügyi alelnökkel.",
+      "Fenyegetés érte, hogy ha hazudik, büntetőeljárás indulhat ellene, és felkérték lemondásra."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Huang faced a three‑hour Senate hearing on AI chip export risks.",
+      "Lawmakers probed alleged ties to Chinese espionage and internal affairs.",
+      "He was warned of prosecution for false statements and urged to step down."
+     ],
+     "hu": [
+      "Huang három órás Szenátusi meghallgatáson vettek részt az AI chip export kockázatairól.",
+      "A törvényhozók a kínai kémkedéssel és belső kapcsolatokkal kapcsolatos vádakat vizsgálták.",
+      "Fenyegetés érte, hogy hazugság esetén büntetőeljárás indul, és felkérték lemondásra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The hearing highlights regulatory scrutiny of AI chip exports, likely prompting tighter compliance measures across the sector.",
+       "hu": "A meghallgatás rámutat az AI chip exportok szabályozási ellenőrzésére, ami valószínűleg szigorúbb megfelelőségi intézkedéseket hoz az iparágban."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "National security",
+       "hu": "Nemzetbiztonság"
+      },
+      "text": {
+       "en": "Congressional focus on chip smuggling may lead to new export controls aimed at preventing technology transfer to China.",
+       "hu": "A Kongresszusi figyelem a chipcsempészésre új exportkorlátozásokat eredményezhet a technológia Kínába történő átadásának megakadályozására."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Company governance",
+       "hu": "Vállalati irányítás"
+      },
+      "text": {
+       "en": "The threat of prosecution and calls for resignation could pressure Nvidia’s board to enforce stricter oversight of executive conduct.",
+       "hu": "A büntetőeljárás fenyegetése és a lemondásra való felhívás nyomást gyakorolhat a Nvidia igazgatótanácsára, hogy szigorúbb felügyeletet vezessen be a vezetői magatartásra."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global tech policy",
+       "hu": "Globális tech politika"
+      },
+      "text": {
+       "en": "U.S. scrutiny may influence allied nations to adopt similar stances on AI hardware, shaping international tech trade norms.",
+       "hu": "Az amerikai ellenőrzés hatással lehet a szövetséges országokra, hogy hasonló álláspontot vegyenek fel az AI hardverrel kapcsolatban, ezáltal alakítva a nemzetközi tech kereskedelmi normákat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Verge article summarizing Jensen Huang’s Senate testimony and related statements.",
+     "hu": "A Verge cikkén alapul, amely Jensen Huang szenátusi meghallgatását és a kapcsolódó megjegyzéseket összefoglalja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:46:05.278Z"
+   },
+   "hidden": false
+  },
   {
    "id": "179f3baca03445f7",
    "sourceId": "ars",
@@ -208,7 +614,88 @@
    "originalTitle": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Nvidia CEO says AI chips were smuggled to China",
+     "hu": "Az Nvidia vezérigazgatója szerint AI chipeket csempésztek Kínába"
+    },
+    "lede": {
+     "en": "Jensen Huang told US senators that Nvidia AI chips were illegally shipped to China.",
+     "hu": "Jensen Huang elmondta a szenátusnak, hogy az Nvidia AI chipeket illegálisan csempészték Kínába."
+    },
+    "facts": {
+     "en": [
+      "Nvidia CEO Jensen Huang testified before US Senate.",
+      "He said AI chips were smuggled into China.",
+      "Lawmakers questioned him about national security and a possible spy connection."
+     ],
+     "hu": [
+      "Az Nvidia vezérigazgatója, Jensen Huang meghallgatásra került az amerikai Szenátus előtt.",
+      "Azt állította, hogy AI chipeket csempésztek Kínába.",
+      "A törvényhozók a nemzetbiztonsági aggályokról és egy állítólagos kínai kémkapcsolatról kérdezték."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nvidia's chief testified that its AI chips reached China illegally.",
+      "US senators probed the incident for security risks.",
+      "The hearing highlighted concerns over export controls and espionage."
+     ],
+     "hu": [
+      "Az Nvidia vezetője elmondta, hogy AI chipek illegálisan jutottak Kínába.",
+      "Az amerikai szenátorok a biztonsági kockázatokat vizsgálták.",
+      "A meghallgatás az exportkorlátozások és kémkedés aggodalmait emelte ki."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The admission may trigger tighter export restrictions on advanced chips, affecting global supply chains.",
+       "hu": "Az elismerés szigorúbb exportkorlátozásokat vonhat maga után a fejlett chipekre, ami befolyásolja a globális ellátási láncokat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "National security",
+       "hu": "Nemzetbiztonság"
+      },
+      "text": {
+       "en": "US officials may intensify investigations into corporate espionage linked to chip transfers.",
+       "hu": "Az amerikai hatóságok fokozhatják a vállalati kémkedés vizsgálatait a chip átvitel kapcsán."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "The case could lead to new multilateral agreements on AI hardware export controls.",
+       "hu": "Az eset új többoldalú megállapodásokhoz vezethet az AI hardver exportjának szabályozásában."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the BBC article describing Huang's Senate testimony about AI chip smuggling.",
+     "hu": "A BBC cikk alapján, amely Huang szenátusi vallomását és az AI chip csempészését tárgyalja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:46:32.304Z"
+   },
+   "hidden": false
   },
   {
    "id": "f6b4e4be5f8bb023",
@@ -238,7 +725,90 @@
    "originalTitle": "BKA gelingt „schwerer Schlag gegen Geldwäsche” mit Kryptowährungen",
    "country": "DE",
    "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "BKA scores major blow to crypto money laundering",
+     "hu": "A BKA jelentős sikert ért el a kriptó pénzmosás elleni harcban"
+    },
+    "lede": {
+     "en": "German investigators seized over €271 million and identified suspects in a large crypto‑laundering case.",
+     "hu": "A német hatóságok több mint 271 millió eurót foglaltak le és gyanúsítottakat azonosítottak egy nagy kriptó‑pénzmosási ügyben."
+    },
+    "facts": {
+     "en": [
+      "The BKA reported confiscating more than €271 million linked to cryptocurrency laundering.",
+      "Investigators collected twelve million chat messages as evidence.",
+      "Detailed accounting records were obtained during the operation.",
+      "Several suspects were identified."
+     ],
+     "hu": [
+      "A BKA több mint 271 millió eurót foglalt le, amely kriptovalutához kapcsolódó pénzmosásból származik.",
+      "A nyomozók tizenkét millió chat‑üzenetet gyűjtöttek be bizonyítékként.",
+      "Részletes könyvelési adatokat is megszerezték.",
+      "Több gyanúsítottat azonosítottak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "German BKA seized €271 M in a crypto‑laundering crackdown.",
+      "Twelve million chat messages and accounting data were gathered as proof.",
+      "Multiple suspects were named, indicating a broad criminal network."
+     ],
+     "hu": [
+      "A német BKA 271 millió eurót foglalt le a kriptó‑pénzmosás elleni fellépésben.",
+      "Tizenkét millió chat‑üzenetet és könyvelési adatokat gyűjtöttek bizonyítékként.",
+      "Több gyanúsítottat azonosítottak, ami széles körű bűnszervezetet jelez."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Law enforcement",
+       "hu": "Bűnüldözés"
+      },
+      "text": {
+       "en": "The seizure demonstrates that authorities can trace and disrupt large crypto‑laundering operations, likely encouraging more resources for similar investigations.",
+       "hu": "A lecsapás azt mutatja, hogy a hatóságok képesek nyomon követni és felborítani nagy kriptó‑pénzmosási hálózatokat, ami valószínűleg több erőforrást vonz a hasonló nyomozásokhoz."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Crypto industry",
+       "hu": "Kriptó ipar"
+      },
+      "text": {
+       "en": "Publicised enforcement may push exchanges and service providers to tighten AML controls to avoid regulatory scrutiny.",
+       "hu": "A nyilvános beavatkozás arra késztetheti a tőzsdéket és szolgáltatókat, hogy szigorúbb AML‑intézkedéseket vezessenek be a szabályozói ellenőrzés elkerülése érdekében."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Financial crime deterrence",
+       "hu": "Pénzügyi bűnözés elrettentése"
+      },
+      "text": {
+       "en": "Seeing such a large amount seized could deter criminals from using cryptocurrencies for laundering, though determined actors may adapt tactics.",
+       "hu": "Az ilyen nagyságrendű lefoglalás elriaszthatja a bűnözőket a kriptó‑pénzmosástól, bár a kitartó szereplők valószínűleg új módszereket keresnek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s reported figures of €271 M, 12 M messages, accounting data and identified suspects.",
+     "hu": "Az cikkben közölt 271 millió euró, 12 millió üzenet, könyvelési adatok és a gyanúsítottak száma alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:49:43.643Z"
+   },
+   "hidden": false
   },
   {
    "id": "3540b55a16852343",
@@ -348,7 +918,100 @@
    "originalTitle": "Áramot vezettek a sapkába, gyorsabb lett a tanulás, csökkent a depresszió",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Wearable brain stimulator speeds learning, eases depression",
+     "hu": "Viselhető agyi stimulátor gyorsítja a tanulást, csökkenti a depressziót"
+    },
+    "lede": {
+     "en": "Chinese researchers found that a mild electric current delivered by a wearable device can boost learning speed and lower depression in everyday people.",
+     "hu": "Kínai kutatók azt találták, hogy egy finom áramot kibocsátó viselhető eszköz felgyorsíthatja a tanulást és csökkentheti a depressziót a hétköznapi felhasználók körében."
+    },
+    "facts": {
+     "en": [
+      "Researchers tested a wearable that emits a low‑level electric current to deep brain areas.",
+      "The device was shown to increase learning speed in participants.",
+      "The same stimulation also reduced reported depression symptoms."
+     ],
+     "hu": [
+      "A kutatók egy olyan viselhető eszközt teszteltek, amely alacsony szintű áramot juttat az agy mélyébe.",
+      "A készülék a résztvevők tanulási sebességét növelte.",
+      "Ugyanakkor a stimuláció csökkentette a depresszióra vonatkozó önbejelentéseket."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Chinese study shows mild electric brain stimulation via a wearable improves learning speed.",
+      "The same stimulation lowered participants' depression scores.",
+      "Findings suggest everyday wearable neuro‑tech could have health and cognitive benefits."
+     ],
+     "hu": [
+      "A kínai kutatás kimutatta, hogy a finom áramú agyi stimuláció viselhető eszközön javítja a tanulási sebességet.",
+      "Ugyanaz a stimuláció csökkentette a depresszióra vonatkozó önbejelentéseket.",
+      "A eredmények arra utalnak, hogy a mindennapi neuro‑technológia egészségügyi és kognitív előnyökkel járhat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users / Cognitive performance",
+       "hu": "Felhasználók / Kognitív teljesítmény"
+      },
+      "text": {
+       "en": "If the device works as reported, everyday users could experience faster learning, which may boost productivity and skill acquisition.",
+       "hu": "Ha a készülék a leírt módon működik, a felhasználók gyorsabb tanulást élhetnek át, ami növelheti a termelékenységet és a készségfejlődést."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Health / Mental wellbeing",
+       "hu": "Egészség / Mentális jólét"
+      },
+      "text": {
+       "en": "Reduced depression symptoms suggest therapeutic potential, possibly leading to non‑pharmaceutical treatment options for mild depression.",
+       "hu": "A depresszió csökkenése terápiás lehetőséget jelez, ami nem gyógyszeres kezelést kínálhat enyhe depresszió esetén."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Market / Wearable tech industry",
+       "hu": "Piac / Viselhető technológiai ipar"
+      },
+      "text": {
+       "en": "Positive study results could spur investment and consumer interest in neuro‑stimulation wearables, expanding the market segment.",
+       "hu": "A pozitív kutatási eredmények befektetéseket és fogyasztói érdeklődést generálhatnak az agyi stimulációs viselhető eszközök iránt, bővítve a piaci szegmenst."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulation / Safety standards",
+       "hu": "Szabályozás / Biztonsági előírások"
+      },
+      "text": {
+       "en": "Widespread adoption may prompt regulators to develop safety guidelines for brain‑stimulating consumer devices.",
+       "hu": "A széles körű elterjedés szabályozókat késztethet biztonsági előírások kidolgozására a fogyasztói agyi stimulátorok számára."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s summary of Chinese researchers’ findings about a wearable electric brain stimulator that improved learning speed and reduced depression.",
+     "hu": "Az elemzés a cikkben szereplő kínai kutatók eredményeire épül, akik egy áramot kibocsátó viselhető eszközzel gyorsították a tanulást és csökkentették a depressziót."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:46:59.754Z"
+   },
+   "hidden": false
   },
   {
    "id": "e6baf3b5089905ef",
@@ -358,7 +1021,102 @@
    "originalTitle": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "other",
+    "title": {
+     "en": "IEEE TryEngineering Summer Institute Expands via NSLC Partnership",
+     "hu": "IEEE TryEngineering nyári intézmény bővül az NSLC partnerséggel"
+    },
+    "lede": {
+     "en": "The IEEE TryEngineering Summer Institute partnered with the National Student Leadership Conference, expanding to eight campuses and serving 1,003 high‑school students.",
+     "hu": "Az IEEE TryEngineering nyári intézmény az NSLC-vel partnerségben nyolc egyetemre terjeszkedett, és 1 003 középiskolás diákot fogadott."
+    },
+    "facts": {
+     "en": [
+      "The nine‑day residential program for 14‑17‑year‑olds grew to 1,003 participants in the U.S.",
+      "It added eight university campuses and new academic tracks through the NSLC partnership.",
+      "540 students took the engineering track and 14 received IEEE scholarships.",
+      "Students worked on solar, wind, Arduino, AI, microcontrollers and leadership modules."
+     ],
+     "hu": [
+      "A 14‑17 éveseknek szóló kilencnapos rezidenciaprogram 1 003 résztvevőre nőtt az USA-ban.",
+      "Az NSLC partnerség révén nyolc egyetemre és új tanulmányi irányokra bővült.",
+      "540 diák vett részt a mérnöki úton, 14 IEEE ösztöndíjat kapott.",
+      "A diákok napenergia, szélenergia, Arduino, MI, mikrovezérlők és vezetői modulok témáiban dolgoztak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "IEEE TryEngineering teamed with NSLC, expanding to eight campuses and 1,003 high‑school students.",
+      "The program added new engineering tracks, leadership modules, and scholarships from IEEE societies.",
+      "Participants gained hands‑on experience in renewable energy, AI, Arduino and teamwork."
+     ],
+     "hu": [
+      "Az IEEE TryEngineering az NSLC-vel együtt nyolc egyetemre és 1 003 középiskolásra bővült.",
+      "Új mérnöki irányok, vezetői modulok és IEEE társaságok ösztöndíjai kerültek bevezetésre.",
+      "A résztvevők gyakorlati tapasztalatot szereztek megújuló energia, MI, Arduino és csapatmunka terén."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The larger pool of pre‑university talent may increase the future engineering workforce, giving companies a broader base for recruitment.",
+       "hu": "A nagyobb középiskolai tehetséglétszám a jövő mérnöki munkaerőjét bővítheti, így a vállalatok szélesebb toborzási alapra számíthatnak."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Education sector",
+       "hu": "Oktatási szektor"
+      },
+      "text": {
+       "en": "Integrating leadership training with technical labs could become a model for other STEM outreach programs, encouraging holistic curricula.",
+       "hu": "A vezetői képzés és a technikai laborok összekapcsolása modellként szolgálhat más STEM programoknak, elősegítve a holisztikus tanterveket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "More students exposed to emerging technologies like AI and renewable energy may stimulate future entrepreneurship and innovation ecosystems.",
+       "hu": "A diákok növekvő technológiai ismeretei, például MI és megújuló energia, elősegíthetik a jövőbeli vállalkozásokat és innovációs ökoszisztémákat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Society",
+       "hu": "Társadalom"
+      },
+      "text": {
+       "en": "Early exposure to ethical issues in engineering may foster a generation more attentive to responsible technology development.",
+       "hu": "A mérnöki etikai kérdések korai bemutatása egy felelősségteljes technológiai fejlődésre érzékenyebb generációt nevelhet."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of program expansion, participant numbers, new tracks, scholarships and leadership integration.",
+     "hu": "Az elemzés az cikkben leírt programbővítés, résztvevők száma, új irányok, ösztöndíjak és vezetői integráció alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:47:27.291Z"
+   },
+   "hidden": false
   },
   {
    "id": "dbbb2e900335b006",
@@ -708,7 +1466,84 @@
    "originalTitle": "Púposodik, és jön a gáz: meddig lehet együtt élni egy nyugtalan vulkánnal?",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Volcano activity rises, gas emissions increase: how long can we live with an unsettled volcano?",
+     "hu": "Púposodik, és jön a gáz: meddig lehet együtt élni egy nyugtalan vulkánnal?"
+    },
+    "lede": {
+     "en": "The volcano Campi Flegrei shows increased bubbling and gas release, raising concerns about cohabitation.",
+     "hu": "A Campi Flegrei vulkán púposodik és több gázt bocsát ki, ami aggodalmakat vet fel a környék lakóinak együttélésével kapcsolatban."
+    },
+    "facts": {
+     "en": [
+      "The title reports rising volcanic activity and gas emissions at Campi Flegrei."
+     ],
+     "hu": [
+      "A cím szerint a Campi Flegrei vulkán púposodik és több gázt bocsát ki."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Campi Flegrei shows heightened bubbling and gas release.",
+      "Scientists warn about potential health and safety risks for nearby residents.",
+      "Discussion focuses on how long people can safely remain near the volcano."
+     ],
+     "hu": [
+      "A Campi Flegrei vulkán erősebb púposodást és gázkibocsátást mutat.",
+      "A tudósok egészségügyi és biztonsági kockázatokról figyelmeztetnek a környék lakóinak.",
+      "A vita arról szól, meddig lehet biztonságosan élni a vulkán közelében."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Public health",
+       "hu": "Közegészség"
+      },
+      "text": {
+       "en": "Increased gas emissions can worsen air quality, potentially causing respiratory issues for local populations.",
+       "hu": "A fokozott gázkibocsátás rontja a levegő minőségét, ami légúti problémákat okozhat a helyi lakosságnak."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Local economy",
+       "hu": "Helyi gazdaság"
+      },
+      "text": {
+       "en": "Safety concerns may deter tourism and affect businesses dependent on visitors to the area.",
+       "hu": "A biztonsági aggodalmak elriaszthatják a turistákat, ezáltal csökkentve a látogatókra támaszkodó vállalkozások bevételeit."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Urban planning",
+       "hu": "Várostervezés"
+      },
+      "text": {
+       "en": "Authorities might need to revise zoning and evacuation plans to accommodate heightened volcanic risk.",
+       "hu": "A hatóságoknak felül kell vizsgálniuk a területrendezési és evakuálási terveket a fokozott vulkáni kockázat miatt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the information provided in the article title.",
+     "hu": "Az elemzés kizárólag a cikk címében szereplő információkra épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:49:16.148Z"
+   },
+   "hidden": true
   },
   {
    "id": "402a77ff7db9b884",
@@ -748,7 +1583,100 @@
    "originalTitle": "Rethinking governance for AI at scale",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Rethinking AI Governance at Scale",
+     "hu": "Az AI irányítás újragondolása nagy léptékben"
+    },
+    "lede": {
+     "en": "MIT Technology Review reports a new study on how enterprises embed AI governance into daily workflows.",
+     "hu": "Az MIT Technology Review egy új felmérést mutat be arról, hogyan építik be a vállalatok az AI irányítást a mindennapi munkafolyamatokba."
+    },
+    "facts": {
+     "en": [
+      "MIT Technology Review Insights surveyed 250 enterprise leaders across seven industries.",
+      "Leaders were asked about confidence in their AI practices, vendor requirements, and formal review rates.",
+      "The study found embedded AI governance is not yet universal, but some sectors are ahead."
+     ],
+     "hu": [
+      "Az MIT Technology Review Insights 250 vállalati vezetőt kérdezett meg hét iparágban.",
+      "A kérdések a saját AI-gyakorlatokba vetett bizalomra, a szállítói követelményekre és a formális felülvizsgálatok gyakoriságára irányultak.",
+      "A felmérés szerint az beágyazott AI-irányítás még nem elterjedt, de egyes szektorok előrébb járnak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A new MIT Technology Review Insights poll surveyed 250 leaders on AI governance readiness.",
+      "Results show embedded governance is still rare, though some industries lead.",
+      "The report urges companies to make AI oversight structural, not add‑on."
+     ],
+     "hu": [
+      "Az MIT Technology Review Insights új felmérése 250 vezetőt kérdezett az AI-irányítás felkészültségéről.",
+      "Az eredmények szerint a beágyazott irányítás még ritka, bár egyes iparágak előrébb vannak.",
+      "A jelentés azt javasolja, hogy a vállalatok az AI felügyeletet struktúráltan építsék be, ne csak utólag."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Companies may invest more in integrated governance tools, driving demand for platforms that embed oversight into AI pipelines.",
+       "hu": "A vállalatok valószínűleg többet fektetnek be integrált irányítási eszközökbe, növelve a beágyazott felügyeletet biztosító platformok keresletét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Embedded governance could reduce unexpected AI behavior, improving user trust in enterprise AI services.",
+       "hu": "A beágyazott irányítás csökkentheti a váratlan AI‑viselkedést, növelve a felhasználók bizalmát a vállalati AI‑szolgáltatásokban."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Better‑structured AI oversight may lower regulatory risk, making AI investments more attractive to investors.",
+       "hu": "A jobb struktúrájú AI‑felügyelet csökkentheti a szabályozási kockázatot, így vonzóbbá téve az AI‑befektetéseket a befektetők számára."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "Findings could inform policymakers seeking standards for mandatory AI governance across industries.",
+       "hu": "Az eredmények befolyásolhatják a döntéshozókat, akik iparágszintű kötelező AI‑irányítási szabványokat kívánnak kialakítani."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the MIT Technology Review article summarizing the Insights poll and its key findings.",
+     "hu": "Az MIT Technology Review cikkén és az Insights felmérés fő megállapításain alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:47:54.811Z"
+   },
+   "hidden": false
   },
   {
    "id": "9f8537e6809ccea1",
@@ -838,7 +1766,98 @@
    "originalTitle": "December 16-án jótékonysági élő adással jelentkezik a Kraftie",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Kraftie to host a charity live broadcast on Dec 16",
+     "hu": "Kraftie december 16-án jótékonysági élő adást tart"
+    },
+    "lede": {
+     "en": "The Kraftie platform will hold a live charity broadcast before Christmas on December 16.",
+     "hu": "A Kraftie karácsony előtt, december 16-án élő jótékonysági adást szervez."
+    },
+    "facts": {
+     "en": [
+      "Kraftie announced a live charity broadcast scheduled for December 16.",
+      "The event is described as unusual and will take place before Christmas."
+     ],
+     "hu": [
+      "A Kraftie december 16-án rendhagyó, élő jótékonysági adást szervez.",
+      "Az esemény karácsony előtt kerül megrendezésre."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Kraftie plans a live charity broadcast on Dec 16.",
+      "The broadcast is positioned as a special pre‑Christmas event.",
+      "It aims to raise funds or awareness for charitable causes."
+     ],
+     "hu": [
+      "A Kraftie december 16-án élő jótékonysági adást tart.",
+      "Az adás rendhagyó, karácsony előtti eseményként kerül bemutatásra.",
+      "Célja adományok vagy figyelem felhívása a jótékonysági ügyekre."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Charity sector / Donors",
+       "hu": "Jótékonysági szektor / Adományozók"
+      },
+      "text": {
+       "en": "The broadcast may attract viewers to donate, increasing funds for the highlighted causes.",
+       "hu": "Az adás nézőket ösztönözhet adományozásra, ezáltal növelve a támogatott ügyek pénzügyi forrásait."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Kraftie brand perception",
+       "hu": "A Kraftie márka megítélése"
+      },
+      "text": {
+       "en": "Hosting a charitable event can improve public perception of Kraftie as socially responsible.",
+       "hu": "A jótékonysági esemény szervezése javíthatja a Kraftie társadalmi felelősségvállalásáról alkotott közvéleményt."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Online community engagement",
+       "hu": "Online közösségi elköteleződés"
+      },
+      "text": {
+       "en": "A live event may boost user engagement on the platform, encouraging more active participation in future streams.",
+       "hu": "Az élő adás növelheti a felhasználók aktivitását a platformon, és elősegítheti a jövőbeni közvetítésekben való részvételt."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Broader media coverage of tech‑driven ch",
+       "hu": "Átfogó médiafigyelem a technológiai jóté"
+      },
+      "text": {
+       "en": "If successful, the event could inspire similar tech‑platform initiatives, expanding the role of digital media in fundraising.",
+       "hu": "Siker esetén más technológiai platformok is hasonló kezdeményezéseket indíthatnak, erősítve a digitális média szerepét az adománygyűjtésben."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the announcement of a live charity broadcast by Kraftie on Dec 16, described as unusual and pre‑Christmas.",
+     "hu": "Az elemzés a Kraftie december 16-i rendhagyó, karácsony előtti élő jótékonysági adás bejelentésén alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:48:22.344Z"
+   },
+   "hidden": true
   },
   {
    "id": "68c196859e8fd7ea",
@@ -1188,7 +2207,86 @@
    "originalTitle": "Chip Age Review: The hidden cost of the chip that runs our world",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Chip Age Review: The hidden cost of the chip that runs our world",
+     "hu": "Chip Age recenzió: A chip rejtett költsége, amely a világot hajtja"
+    },
+    "lede": {
+     "en": "The Hindu reviews Rakesh Kumar’s book about the central role of a single chip in modern life.",
+     "hu": "A Hindu áttekinti Rakesh Kumar könyvét, amely egyetlen chip központi szerepét mutatja be a modern életben."
+    },
+    "facts": {
+     "en": [
+      "Rakesh Kumar authored \"Chip Age\".",
+      "The book tells the story of a piece of hardware that became central to modern functioning."
+     ],
+     "hu": [
+      "Rakesh Kumar írta a \"Chip Age\" című könyvet.",
+      "A könyv egy olyan hardverről szól, amely a modern világ működésének középpontjává vált."
+     ]
+    },
+    "brief": {
+     "en": [
+      "The Hindu reviews \"Chip Age\" by Rakesh Kumar.",
+      "The book narrates how a single chip became essential to modern infrastructure.",
+      "It highlights hidden costs associated with that hardware."
+     ],
+     "hu": [
+      "A Hindu áttekinti Rakesh Kumar \"Chip Age\" című könyvét.",
+      "A könyv bemutatja, hogyan vált egy chip a modern infrastruktúra alapvető részévé.",
+      "Rámutat a chiphez kapcsolódó rejtett költségekre."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Understanding the chip's hidden costs may push manufacturers to consider more transparent pricing and sustainability.",
+       "hu": "A chip rejtett költségeinek megismerése arra ösztönözheti a gyártókat, hogy átláthatóbb árazást és fenntarthatóságot alkalmazzanak."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If hidden costs are widely recognized, investors may reassess valuations of chip‑related companies.",
+       "hu": "Ha a rejtett költségek széles körben elismerésre találnak, a befektetők újraértékelhetik a chip‑szektorra fókuszáló vállalatok értékét."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Highlighting hidden costs could increase pressure for greener manufacturing processes.",
+       "hu": "A rejtett költségek kiemelése növelheti a nyomást a környezetbarát gyártási folyamatok felé."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the book’s focus on a central chip and its hidden costs.",
+     "hu": "Az alapján, ahogyan a cikk leírja, hogy a könyv egy központi chip és annak rejtett költségei köré épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-03T22:48:49.531Z"
+   },
+   "hidden": false
   },
   {
    "id": "a8c0d48613a306d6",
