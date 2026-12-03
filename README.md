@@ -27,7 +27,8 @@ GitHub Pages serves docs/ ──► the app reads news.json
    Optional backup: [Mistral](https://console.mistral.ai) (free Experiment plan).
 2. In this repo on GitHub: **Settings → Secrets and variables → Actions → New repository secret**
    - `GROQ_API_KEY` = your Groq key
-   - `MISTRAL_API_KEY` = your Mistral key (optional)
+   - `GEMINI_API_KEY` = a free Google AI Studio key (aistudio.google.com/apikey)
+   - `MISTRAL_API_KEY` = optional; Mistral's free plan cannot call the API (error 402), it needs a paid plan or credits
 3. **Settings → Pages**: Source = *Deploy from a branch*, Branch = `main`, folder = `/docs`. Save.
 4. **Actions → Update news → Run workflow** to fill the feed right away. After that it runs every hour.
 5. Open `https://<your-username>.github.io/<repo-name>/` on your phone, then *Add to Home screen*.

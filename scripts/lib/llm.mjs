@@ -1,5 +1,5 @@
 // Free LLM providers (OpenAI-compatible chat APIs), tried in order.
-// Groq first (fast, free tier), then a second Groq model, then Mistral's free Experiment plan.
+// Groq first, then Google Gemini (free tier), then Mistral (needs a paid plan or credits: its free plan cannot call the API).
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -22,6 +22,21 @@ export function providersFromEnv(env = process.env) {
       model: env.GROQ_FALLBACK_MODEL || 'qwen/qwen3.8-27b',
       extra: {},
     });
+  }
+  if (env.GEMINI_API_KEY) {
+    // Model IDs change often: GEMINI_MODEL overrides; the rest are tried in order, a 404 skips to the next.
+    const models = env.GEMINI_MODEL
+      ? [env.GEMINI_MODEL]
+      : ['gemini-3.1-flash-lite', 'gemini-3.5-flash', 'gemini-2.5-flash-lite'];
+    for (const model of models) {
+      list.push({
+        name: 'gemini',
+        url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
+        key: env.GEMINI_API_KEY,
+        model,
+        extra: {},
+      });
+    }
   }
   if (env.MISTRAL_API_KEY) {
     list.push({
@@ -79,6 +94,8 @@ export async function completeJSON(providers, messages, log = console.log) {
         return { json, provider: `${p.name}:${p.model}`, usage: out.usage };
       } catch (e) {
         lastErr = e;
+        // Wrong key, no billing, no access or unknown model: retrying will not help.
+        if ([401, 402, 403, 404].includes(e.status)) { log(`  ${p.name} ${p.model} unavailable (HTTP ${e.status}), trying next provider`); break; }
         if (e instanceof RateLimited) { log(`  ${e.message}, trying next provider`); break; }
         log(`  ${p.name} attempt ${attempt + 1} failed: ${e.message}`);
         await sleep(3000);

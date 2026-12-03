@@ -102,7 +102,7 @@ async function main() {
   let items = [...byId.values()];
   const providers = providersFromEnv();
   const useMock = process.env.MOCK_LLM === '1';
-  if (!useMock && providers.length === 0) log('! No GROQ_API_KEY or MISTRAL_API_KEY set: skipping analysis.');
+  if (!useMock && providers.length === 0) log('! No GROQ_API_KEY, GEMINI_API_KEY or MISTRAL_API_KEY set: skipping analysis.');
   else {
     const todo = pickForAnalysis(items, MAX_ANALYZE);
     for (const [i, it] of todo.entries()) {
