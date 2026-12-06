@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T10:59:25.602Z",
+ "generatedAt": "2026-12-06T22:56:06.869Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 0
+    "new": 2
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 2
+    "new": 3
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 0
+    "new": 5
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -107,8 +107,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 150,
-    "new": 5
+    "items": 151,
+    "new": 8
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 3
+    "new": 5
    }
   },
   {
@@ -152,8 +152,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 5,
-    "new": 3
+    "items": 4,
+    "new": 2
    }
   },
   {
@@ -168,11 +168,1042 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 3
+    "new": 0
    }
   }
  ],
  "items": [
+  {
+   "id": "de9e873ad9967df9",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "publishedAt": "2026-12-06T19:11:59.000Z",
+   "originalTitle": "Apple could build an App Store for AI agents",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Apple may add AI agents to the App Store",
+     "hu": "Az Apple AI-ügynököket hozhat az App Store-ba"
+    },
+    "lede": {
+     "en": "Apple is reportedly planning a new App Store section for third‑party AI agents that could integrate with Siri.",
+     "hu": "Az Apple állítólag egy új App Store szekciót készít a harmadik fél AI‑ügynökei számára, amelyek a Siri‑vel integrálódhatnak."
+    },
+    "facts": {
+     "en": [
+      "Apple is working to turn Siri into a fully agentic AI chatbot.",
+      "The company is exploring third‑party extensions for Siri.",
+      "Bloomberg’s Mark Gurman says Apple may bundle apps with their own AI agents in the App Store.",
+      "Gurman calls the approach a “legacy” way to keep the App Store model while updating its AI capabilities."
+     ],
+     "hu": [
+      "Az Apple a Siri-t teljesen ügynöki AI‑csevegővé fejleszti.",
+      "Harmadik fél kiegészítőket vizsgál a Siri-hez.",
+      "A Bloomberg Mark Gurman szerint az Apple az alkalmazásokat saját AI‑ügynökökkel együtt kínálhatja az App Store-ban.",
+      "Gurman a megoldást „örökölt” módnak nevezi az App Store modell frissítésére."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Apple aims to make Siri a full AI chatbot.",
+      "It may create an App Store section for third‑party AI agents.",
+      "The plan keeps the App Store model but may not close the AI gap."
+     ],
+     "hu": [
+      "Az Apple a Siri-t teljes AI‑csevegővé akarja alakítani.",
+      "Egy új App Store szekciót tervez a harmadik fél AI‑ügynökei számára.",
+      "A megoldás megőrzi az App Store modellt, de valószínűleg nem zárja be az AI‑hátrányt."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "If Apple adds AI agents to the App Store, developers will have a new distribution channel, potentially spurring competition in AI‑assistant ecosystems.",
+       "hu": "Ha az Apple AI‑ügynököket helyez az App Store-ba, a fejlesztők új terjesztési csatornára kapnak, ami fokozhatja a versenyt az AI‑asszisztens ökoszisztémákban."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Siri could gain richer third‑party functionalities, giving users more personalized AI experiences within a familiar app marketplace.",
+       "hu": "A Siri gazdagabb harmadik fél funkciókat kaphat, így a felhasználók személyre szabottabb AI‑élményeket kapnak egy ismerős alkalmazáspiacon."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Apple’s new AI‑agent store could generate additional revenue streams and influence the valuation of AI‑focused startups seeking Apple distribution.",
+       "hu": "Az Apple új AI‑ügynök‑áruháza további bevételi forrásokat hozhat, és befolyásolhatja az AI‑központú startupok értékelését, amelyek az Apple terjesztését célozzák."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "A curated AI‑agent marketplace may prompt regulators to examine Apple’s control over AI distribution and data handling practices.",
+       "hu": "Egy kurátori AI‑ügynök piactér felkeltheti a szabályozók figyelmét az Apple AI‑terjesztés és adatkezelés feletti ellenőrzésére."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Verge article summarizing Bloomberg’s Mark Gurman report about Apple’s AI‑agent App Store plans.",
+     "hu": "A Verge cikken és a Bloomberg Mark Gurman jelentésén alapul, amely az Apple AI‑ügynök App Store terveit tárgyalja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:56:13.714Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "ca49ee94177d6c7b",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_mudita-kompakt-eink-papir-telefon-zen-teszt-velemeny",
+   "publishedAt": "2026-12-06T19:03:00.000Z",
+   "originalTitle": "Taofon: kezünkben a mobil, amit nyugodtan használhat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Mudita Kompakt: a calm‑first mobile phone",
+     "hu": "Mudita Kompakt: a nyugalomra épülő telefon"
+    },
+    "lede": {
+     "en": "The Mudita Kompakt phone launches as a minimalist device that bucks current market trends.",
+     "hu": "A Mudita Kompakt egy minimalista telefon, amely szembe megy a jelenlegi piaci trendekkel."
+    },
+    "facts": {
+     "en": [
+      "The Mudita Kompakt is presented as a minimalist smartphone.",
+      "It deliberately opposes mainstream market trends toward ever more features.",
+      "Its design aims to reduce digital noise and promote calm usage."
+     ],
+     "hu": [
+      "A Mudita Kompakt egy minimalista okostelefon.",
+      "Szándékosan szembehelyezkedik a mainstream piaci trendekkel, amelyek egyre több funkciót kínálnak.",
+      "A kialakítása a digitális zaj csökkentését és a nyugodt használatot célozza."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Mudita launches a minimalist phone that rejects feature‑bloat.",
+      "The device focuses on calm, distraction‑free interaction.",
+      "It targets users seeking simplicity over the latest specs."
+     ],
+     "hu": [
+      "A Mudita egy minimalista telefont dob piacra, amely elutasítja a funkciótúlterhelést.",
+      "A készülék a nyugodt, zavaró tényezőktől mentes használatra koncentrál.",
+      "Azoknak szól, akik a egyszerűséget részesítik előnyben a legújabb specifikációkkal szemben."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "People who adopt the Kompakt may experience less screen‑time fatigue, because the phone limits distractions by design.",
+       "hu": "A Kompakt felhasználói kevesebb képernyő‑fáradtságot élhetnek át, mivel a telefon a tervezésével korlátozza a zavaró tényezőket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The launch could encourage other makers to explore niche minimalist lines, showing a market for low‑distraction devices.",
+       "hu": "A bevezetés arra ösztönözheti a többi gyártót, hogy niche minimalista termékekkel kísérletezzen, jelezve a kevés zavaró tényezővel rendelkező eszközök iránti keresletet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If demand grows, supply chains for high‑spec components may see a modest shift toward simpler parts, affecting component pricing.",
+       "hu": "Ha a kereslet nő, a magas specifikációjú alkatrészek ellátási lánca kisebb mértékben egyszerűbb komponensek felé mozdulhat, ami befolyásolhatja az árakat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Society",
+       "hu": "Társadalom"
+      },
+      "text": {
+       "en": "Wider adoption of low‑distraction phones could contribute to reduced digital stress at a population level.",
+       "hu": "A kevés zavaró tényezővel rendelkező telefonok szélesebb körű elterjedése hozzájárulhat a digitális stressz csökkenéséhez a társadalomban."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Mudita Kompakt as a minimalist, anti‑trend phone promoting calm use.",
+     "hu": "Az elemzés a cikkben leírt Mudita Kompakt minimalista, a trendekkel szemben álló, nyugalmat elősegítő telefon alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:56:41.197Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "4572498655ac5c6a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-ueberwachungskamera-mit-akku-und-solar-neuer-testsieger-hat-zwei-augen/0spn5e4?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T19:00:00.000Z",
+   "originalTitle": "Top 10: Überwachungskamera mit Akku & Solar – neuer Testsieger hat zwei Augen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Top 10 battery‑powered solar surveillance cameras",
+     "hu": "Top 10 akkumulátoros napelemes megfigyelőkamera"
+    },
+    "lede": {
+     "en": "Heise presents a list of the best wireless cameras with battery and solar charging.",
+     "hu": "A Heise bemutatja a legjobb akkumulátoros, napelemes, vezeték nélküli megfigyelőkamerákat."
+    },
+    "facts": {
+     "en": [
+      "The list features cameras with 4K resolution and dual lenses.",
+      "All models are wireless, include a battery and support Wi‑Fi.",
+      "Solar panels can be used to recharge the cameras."
+     ],
+     "hu": [
+      "A listában 4K felbontású, dupla objektíves kamerák szerepelnek.",
+      "Minden modell vezeték nélküli, akkumulátorral és Wi‑Fivel rendelkezik.",
+      "A napelemekkel tölthetőek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Heise compiled a top‑10 ranking of battery‑operated, solar‑rechargeable cameras.",
+      "Selected models offer 4K video, dual lenses and Wi‑Fi connectivity.",
+      "Wireless operation and solar charging expand placement options for users."
+     ],
+     "hu": [
+      "A Heise összeállította a legjobb 10 akkumulátoros, napelemes kamerát.",
+      "A kiválasztott modellek 4K felbontást, dupla objektívet és Wi‑Fi‑t biztosítanak.",
+      "A vezeték nélküli működés és a napelemes töltés több elhelyezési lehetőséget ad."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Battery and solar power let users install cameras without mains, increasing flexibility for home and remote monitoring.",
+       "hu": "Az akkumulátor és a napelem lehetővé teszi a kamerák áramforrás nélküli telepítését, így rugalmasabb otthoni és távoli megfigyelést biztosít."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Demand for wireless, solar‑charged security devices may drive further integration of low‑power sensors and energy‑harvesting tech.",
+       "hu": "A vezeték nélküli, napelemes biztonsági eszközök iránti kereslet ösztönözheti az alacsony fogyasztású érzékelők és energia‑gyűjtő technológiák további integrálását."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Using solar energy reduces reliance on grid electricity, potentially lowering the carbon footprint of surveillance setups.",
+       "hu": "A napenergia használata csökkenti a hálózati áram igényét, így mérsékelheti a megfigyelő rendszerek szénlábnyomát."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of camera features and the test‑winner list.",
+     "hu": "Az cikkben leírt kamera‑jellemzők és a tesztgyőztes lista alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:57:08.145Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "356d99c3a25bd288",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+   "publishedAt": "2026-12-06T18:25:27.000Z",
+   "originalTitle": "The uncredited father of the CD has died",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "James T. Russell, uncredited CD pioneer, dies",
+     "hu": "James T. Russell, a CD úttörője, elhunyt"
+    },
+    "lede": {
+     "en": "Inventor James T. Russell, who patented an early optical music storage system in 1970, has died.",
+     "hu": "James T. Russell, a 1970‑ban szabadalmaztatott optikai zenei tárolási rendszer feltalálója, elhunyt."
+    },
+    "facts": {
+     "en": [
+      "Russell conceived a light‑based, digital music storage method as early as 1964.",
+      "He patented his optical storage technology in 1970.",
+      "His design used a transparent card instead of a spinning disc.",
+      "Companies such as Sony and Philips visited him but did not license the technology."
+     ],
+     "hu": [
+      "Russell 1964‑től gondolta a fény‑alapú digitális zenei tárolást.",
+      "1970‑ben szabadalmaztatta az optikai tárolási technológiát.",
+      "A tervezett eszköz átlátszó kártyát használt a forgó lemez helyett.",
+      "A Sony és a Philips is felkereste, de nem licencelték a megoldást."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Russell imagined digital music on light in 1964.",
+      "He patented a transparent‑card optical system in 1970.",
+      "Major firms visited but never commercialized his idea."
+     ],
+     "hu": [
+      "Russell 1964‑ben elképzelte a digitális zenét fényen keresztül.",
+      "1970‑ben szabadalmaztatta az átlátszó kártyás optikai rendszert.",
+      "Nagy cégek meglátogatták, de nem hozták piacra az ötletet."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The story highlights how early innovations can be overlooked, reminding companies to revisit past patents for untapped ideas.",
+       "hu": "A történet rámutat, hogy a korai újításokat gyakran figyelmen kívül hagyják, így a cégeknek érdemes újra átnézniük a régi szabadalmakat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Greater public awareness of Russell’s contribution may increase interest in the history of digital audio formats.",
+       "hu": "A közönség nagyobb tudatossága Russell hozzájárulásáról növelheti az érdeklődést a digitális audio formátumok története iránt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Science & education",
+       "hu": "Tudomány és oktatás"
+      },
+      "text": {
+       "en": "His error‑correction method could be cited as an early example of digital signal processing in curricula.",
+       "hu": "Az általa kifejlesztett hibajavító eljárás korai példaként szolgálhat a digitális jelfeldolgozás tananyagában."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Russell’s inventions, patent date, and interactions with Sony and Philips.",
+     "hu": "Az cikkben leírt Russell találmányairól, a szabadalmi dátumról és a Sonyval, Philips‑szel való kapcsolatról."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T23:00:17.946Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "1f1d106ca9c7643a",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "publishedAt": "2026-12-06T17:29:12.000Z",
+   "originalTitle": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Prime Video unveils Vought Rising trailer at Brazil’s CCXP",
+     "hu": "A Prime Video bemutatta a Vought Rising előzetest a brazil CCXP-n"
+    },
+    "lede": {
+     "en": "Prime Video released the full trailer for the prequel series Vought Rising at CCXP Brazil.",
+     "hu": "A Prime Video a brazil CCXP rendezvényen mutatta be a Vought Rising előzetes teljes változatát."
+    },
+    "facts": {
+     "en": [
+      "The Boys ended after five seasons in May.",
+      "Prime Video posted a teaser for the prequel Vought Rising shortly after.",
+      "The full trailer premiered at CCXP Brazil this weekend.",
+      "Series creator Eric Kripke says the prequel follows Supes from the military to Vought International."
+     ],
+     "hu": [
+      "Az The Boys öt évad után májusban befejeződött.",
+      "A Prime Video rövid előzetest tett közzé a Vought Rising előzősorozatról.",
+      "A teljes előzetes a brazil CCXP rendezvényen debütált hétvégén.",
+      "Eric Kripke szerint a sorozat a szuperek katonai kezdetétől a Vought International felé vezet."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Prime Video launched the Vought Rising trailer at CCXP Brazil.",
+      "The prequel follows the origins of the Supes before Vought International.",
+      "Creator Eric Kripke hints at a possible second season."
+     ],
+     "hu": [
+      "A Prime Video a Vought Rising előzetest a brazil CCXP-n mutatta be.",
+      "Az előzősorozat a szuperek Vought International előtti kezdetét követi.",
+      "Eric Kripke második évadra is gondol."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry / Streaming platforms",
+       "hu": "Tech ipar / Streaming platformok"
+      },
+      "text": {
+       "en": "The high‑profile trailer may boost subscriber interest in Prime Video, encouraging competition among streaming services.",
+       "hu": "A nagyfigyelemű előzetes növelheti a Prime Video előfizetői érdeklődését, fokozva a streaming szolgáltatók közti versenyt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Entertainment market",
+       "hu": "Szórakoztatóipar"
+      },
+      "text": {
+       "en": "A successful launch could strengthen the franchise’s revenue, offsetting the cancellation of Gen V.",
+       "hu": "Sikeres bemutató esetén a franchise bevételei nőhetnek, kompenzálva a Gen V leállítását."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules / Content regulation",
+       "hu": "Globális szabályozás / Tartalomszabályoz"
+      },
+      "text": {
+       "en": "Increased visibility of superhero content may attract scrutiny from regulators concerned about media influence.",
+       "hu": "A szuperhős tartalmak nagyobb láthatósága szabályozói figyelmet vonhat a médiahatás miatt."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the trailer debut and series context",
+     "hu": "Az elemzés az cikkben leírt trailer bemutatásra és a sorozat kontextusára épül"
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:57:35.155Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "32daf0134fecbb45",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T17:20:00.000Z",
+   "originalTitle": "Vodafone: Umbau in der Vorstandsetage",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Vodafone Germany CEO moves to group leadership",
+     "hu": "A Vodafone Németország vezérigazgatója a csoportvezetésbe lép"
+    },
+    "lede": {
+     "en": "Vodafone's Germany head is promoted to the corporate board while another manager loses significant duties.",
+     "hu": "A Vodafone Németország vezetője előléptetésben a vállalati vezetői szintre kerül, egy másik menedzser pedig jelentős felelősséget veszít."
+    },
+    "facts": {
+     "en": [
+      "Vodafone's Germany chief is promoted to the group executive board.",
+      "Another manager's responsibilities are reduced markedly."
+     ],
+     "hu": [
+      "A Vodafone Németország vezetője előléptetésben a csoportvezetői szintre kerül.",
+      "Egy másik menedzser felelősségi köre jelentősen csökken."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Vodafone Germany's CEO joins the corporate board.",
+      "A different manager sees his role shrink.",
+      "The reshuffle signals a leadership consolidation."
+     ],
+     "hu": [
+      "A Vodafone Németország vezérigazgatója csatlakozik a vállalati vezetői szinthez.",
+      "Egy másik menedzser szerepe jelentősen csökken.",
+      "Az átszervezés a vezetői hatalom központosítását jelzi."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Company strategy",
+       "hu": "Cégstratégia"
+      },
+      "text": {
+       "en": "The promotion aligns Germany's operations more closely with group-wide goals, likely streamlining decision‑making.",
+       "hu": "Az előléptetés a német tevékenységet közelebb hozza a csoportcélokhoz, valószínűleg egyszerűsíti a döntéshozatalt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Employees",
+       "hu": "Munkavállalók"
+      },
+      "text": {
+       "en": "Reduced responsibilities for the other manager may trigger internal reassignments or morale impacts.",
+       "hu": "A másik menedzser felelősségének csökkenése belső átszervezéseket vagy morálhatásokat válthat ki."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Market perception",
+       "hu": "Piaci megítélés"
+      },
+      "text": {
+       "en": "Investors may view the reshuffle as a sign of strategic focus, potentially stabilising share sentiment.",
+       "hu": "A befektetők a változtatást stratégiai fókuszként értékelhetik, ami esetleg stabilizálja a részvényérzékelést."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Industry competition",
+       "hu": "Iparági verseny"
+      },
+      "text": {
+       "en": "A tighter leadership could enable faster responses to market changes, affecting competitive dynamics.",
+       "hu": "A szorosabb vezetés gyorsabb reagálást tesz lehetővé a piaci változásokra, befolyásolva a versenyt."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the reported promotion and role reduction in the news item.",
+     "hu": "Az előléptetésről és a felelősségcsökkenésről szóló hír alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T23:01:13.576Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "3eb71585f6f155aa",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T17:06:00.000Z",
+   "originalTitle": "Rätsel um Jensen Huangs Sicherheitsfreigabe und Meldepflichten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "08d0385a32348ff4",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_sony-camera-verify-ai-fotosok",
+   "publishedAt": "2026-12-06T17:03:00.000Z",
+   "originalTitle": "Ez a fotó valódi? Új jelzés bizonyíthatja",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Sony cameras add digital signatures to prove photos are real",
+     "hu": "Sony fényképezőgépek digitális aláírással hitelesítik a képeket"
+    },
+    "lede": {
+     "en": "Sony’s new cameras embed a digital signature in each shot to verify it was taken with a real camera.",
+     "hu": "A Sony új fényképezői digitális aláírást helyeznek a felvételhez, ami igazolja, hogy valódi kamerával készült."
+    },
+    "facts": {
+     "en": [
+      "Sony cameras embed a digital signature at the moment of capture.",
+      "The signature can be verified to confirm the image depicts a real scene taken by a real camera.",
+      "The system is intended to counter claims that a photo was generated by AI."
+     ],
+     "hu": [
+      "A Sony fényképezői digitális aláírást helyeznek a felvétel elkészültekor.",
+      "Az aláírás ellenőrizhető, így bizonyítható, hogy a kép valós témáról és valódi kameráról származik.",
+      "A megoldás az AI‑által generált képek elleni védekezést célozza."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Sony adds a cryptographic tag to every photo at capture.",
+      "The tag can be checked to prove the picture is not AI‑generated.",
+      "This aims to restore trust in visual media and aid verification workflows."
+     ],
+     "hu": [
+      "A Sony kriptográfiai címkét helyez minden fotóra a felvételkor.",
+      "A címke ellenőrizhető, így bizonyítható, hogy a kép nem AI‑generált.",
+      "Célja a vizuális média hitelességének visszaállítása és a hitelesítési folyamatok segítése."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Media & Users",
+       "hu": "Média és felhasználók"
+      },
+      "text": {
+       "en": "Verified signatures let journalists and the public quickly confirm a photo’s authenticity, reducing the spread of fake images.",
+       "hu": "A hitelesített aláírások lehetővé teszik a újságírók és a közönség számára, hogy gyorsan ellenőrizzék a kép hitelességét, így csökken a hamis képek terjedése."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Other camera makers may adopt similar signing schemes, creating a new standard for image provenance.",
+       "hu": "Más fényképezőgép-gyártók is bevezethetnek hasonló aláírási megoldásokat, ami új szabványt hozhat a képek eredetiségének nyomon követésére."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Legal & policy",
+       "hu": "Jogi és szabályozás"
+      },
+      "text": {
+       "en": "Regulators could reference camera signatures when drafting rules against AI‑generated disinformation.",
+       "hu": "A szabályozók a kamera aláírásokra hivatkozhatnak az AI‑által generált dezinformáció elleni jogszabályok kidolgozásakor."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Provenance guarantees may increase demand for premium cameras, benefiting manufacturers that offer built‑in verification.",
+       "hu": "Az eredetiség garanciája növelheti a prémium fényképezőgépek keresletét, ami előnyös a beépített hitelesítést kínáló gyártók számára."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing Sony’s digital‑signature feature for camera images.",
+     "hu": "Az Sony fényképezőgépek digitális aláírási funkciójáról szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T23:00:45.579Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "59c6f2f7c7dfd345",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "publishedAt": "2026-12-06T16:21:15.000Z",
+   "originalTitle": "YouTube is demonetizing AI music",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "668ef3ba0c6ed84a",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/06/volkswagen-id-polo-villanyauto-autoteszt",
+   "publishedAt": "2026-12-06T16:00:05.000Z",
+   "originalTitle": "Érdekes extrák, vezetési élmény és hatótávfélelem a Volkswagen olcsó villanyautójában",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Volkswagen ID. Polo EV test reveals range gap and quirky extras",
+     "hu": "Volkswagen ID. Polo EV teszt: érdekes extrák, de hatótávfélelem"
+    },
+    "lede": {
+     "en": "A test of the low‑cost Volkswagen ID. Polo shows appealing features but a real‑world range far below catalogue claims.",
+     "hu": "Az ID. Polo tesztje érdekes extrákat mutat, de a valós hatótáv jelentősen elmarad a katalógus adataitól."
+    },
+    "facts": {
+     "en": [
+      "The ID. Polo and similar models are popular in Europe.",
+      "Hungarian buyers face a tougher situation.",
+      "The car's actual range is much lower than the official specifications."
+     ],
+     "hu": [
+      "Az ID. Polo és hasonló típusok Európában nagyon népszerűek.",
+      "A magyar vásárlók helyzete nehezebb.",
+      "Az autó valós hatótávja jóval alacsonyabb a katalógusadatoknál."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Volkswagen’s budget EV, the ID. Polo, is well‑received across Europe.",
+      "In Hungary, buyers encounter additional challenges.",
+      "Real‑world driving shows the range is far below the advertised figure."
+     ],
+     "hu": [
+      "A Volkswagen olcsó villanyautója, az ID. Polo, Európában kedvelt.",
+      "Magyar vásárlók számára további nehézségek jelentkeznek.",
+      "A valós vezetés során a hatótáv jóval alacsonyabb a hirdetett értéknél."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers / Buyers",
+       "hu": "Vásárlók"
+      },
+      "text": {
+       "en": "Potential buyers may hesitate or seek alternatives if the real range does not meet expectations, reducing demand.",
+       "hu": "A vásárlók vonakodhatnak, vagy más modelleket kereshetnek, ha a valós hatótáv nem felel meg az elvárásoknak, ez csökkentheti a keresletet."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Volkswagen sales in Hungary",
+       "hu": "Volkswagen értékesítés Magyarországon"
+      },
+      "text": {
+       "en": "Lower consumer confidence could lead to slower sales growth for the ID. Polo in the Hungarian market.",
+       "hu": "A vásárlói bizalom csökkenése lassíthatja az ID. Polo magyarországi értékesítését."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "EV market perception",
+       "hu": "Az EV piac megítélése"
+      },
+      "text": {
+       "en": "Reports of range discrepancies may fuel broader skepticism about electric vehicle specifications.",
+       "hu": "A hatótávkülönbségekről szóló jelentések általános szkepticizmust kelthetnek az elektromos járművek adataival kapcsolatban."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the test article describing popularity, Hungarian market difficulty, and the gap between real and catalog range.",
+     "hu": "Az elemzés a cikkben szereplő népszerűség, a magyar piac nehézségei és a valós‑katalógus hatótáv közti eltérés alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:58:02.172Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "b3c0bac2397dd938",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T15:56:00.000Z",
+   "originalTitle": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "90d145c4838d5b2b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T15:44:00.000Z",
+   "originalTitle": "Musk: „Drittanbieter“ soll an Teslas HW3-Debakel schuld sein",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "8d5a087a5b84725e",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_easy-switch-for-proton-adatmentes-google-sriverol-proton-drivera",
+   "publishedAt": "2026-12-06T15:03:00.000Z",
+   "originalTitle": "Akinek megtelt a Google Drive, vagy elege van belőle, pillanatok alatt áttérhet a Proton Drive-ra",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "9f726660025efae2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-7-der-beste-hemdenbuegler-im-test-nie-wieder-von-hand-buegeln/f3wvxj6?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T15:00:00.000Z",
+   "originalTitle": "Top 7: Der beste Hemdenbügler im Test – nie wieder von Hand bügeln",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "6ef654c7fb79c0b4",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/06/sargabarackmag-kivonat-etrend-kiegeszito-halaleset-cianmergezes",
+   "publishedAt": "2026-12-06T14:47:40.000Z",
+   "originalTitle": "Ciánmérgezésben halt meg egy brit férfi egy sárgabarackmag-kivonatot tartalmazó étrend-kiegészítőtől",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "b68409c2c4968ede",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+   "publishedAt": "2026-12-06T14:00:00.000Z",
+   "originalTitle": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "ca93b44a0ccab79f",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_yoagain-yo-uzenetkuldo-utodja",
+   "publishedAt": "2026-12-06T13:03:00.000Z",
+   "originalTitle": "YoAgain: feltámad hamvaiból az egyszavas hírvivő app",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "43fd9c9978f8ee5a",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+   "publishedAt": "2026-12-06T13:00:00.000Z",
+   "originalTitle": "There are too many yearly app recaps",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "76ddfbd04e1f047a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Cyber-Risiko-Lieferkette-Pflichten-und-Absicherung-im-Ueberblick-11504503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-06T13:00:00.000Z",
+   "originalTitle": "heise+ | Cyber-Risiko Lieferkette: Pflichten und Absicherung im Überblick",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "6d041027dda679f2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Neue-Mac-i-iOS-Freeware-Mac-sichern-CarPlay-Finder-Tipps-und-Touch-MacBook-11542744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T13:00:00.000Z",
+   "originalTitle": "heise-Angebot: Neue Mac & i: iOS-Freeware, Mac sichern, CarPlay, Finder-Tipps und Touch-MacBook",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "35b2ebacda12725b",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+   "publishedAt": "2026-12-06T12:15:42.000Z",
+   "originalTitle": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "339b219491656057",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "publishedAt": "2026-12-06T12:00:00.000Z",
+   "originalTitle": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Tidal to Remove 29 Million AI‑Generated Songs",
+     "hu": "A Tidal 29 millió AI‑generált dalt töröl"
+    },
+    "lede": {
+     "en": "Tidal will delete 29 million AI‑created tracks and block future AI uploads.",
+     "hu": "A Tidal 29 millió AI‑generált számot töröl és megtiltja a további AI feltöltéseket."
+    },
+    "facts": {
+     "en": [
+      "Tidal plans to scrub 29 million AI‑generated songs from its catalog.",
+      "The service will ban any future uploads of AI‑created music.",
+      "The move aims to satisfy both artists and listeners."
+     ],
+     "hu": [
+      "A Tidal 29 millió AI‑generált dalt fog eltávolítani a könyvtárából.",
+      "A platform megtiltja a jövőbeni AI‑zene feltöltéseket.",
+      "A lépés az előadók és a hallgatók igényeinek kielégítését célozza."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Tidal will delete 29 million AI‑generated tracks.",
+      "Future AI music uploads will be prohibited on the platform.",
+      "The policy is intended to keep artists and listeners happy."
+     ],
+     "hu": [
+      "A Tidal 29 millió AI‑generált számot töröl.",
+      "A jövőben az AI‑zene feltöltése tiltott lesz a szolgáltatásban.",
+      "A szabályozás az előadók és hallgatók elégedettségét célozza."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Artists",
+       "hu": "Előadók"
+      },
+      "text": {
+       "en": "Removing AI tracks reduces competition for human‑made music, likely improving royalty earnings for creators.",
+       "hu": "Az AI‑dalok eltávolítása csökkenti a versenyt a humán zenével, valószínűleg növeli a jogdíjakat a művészek számára."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Music streaming market",
+       "hu": "Zenei streaming piac"
+      },
+      "text": {
+       "en": "Tidal’s ban may pressure other services to adopt similar AI‑content policies, reshaping catalog standards.",
+       "hu": "A Tidal tiltása arra késztetheti a többi szolgáltatót, hogy hasonló AI‑tartalom szabályokat vezessen be, ezáltal átalakítva a katalógusok normáit."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "AI music developers",
+       "hu": "AI zenei fejlesztők"
+      },
+      "text": {
+       "en": "Blocking uploads limits distribution channels for AI‑generated music, potentially slowing adoption and investment.",
+       "hu": "Az AI‑zene feltöltésének tiltása csökkenti a terjesztési lehetőségeket, ami lassíthatja az elfogadást és a befektetéseket."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Tidal’s plan to delete AI songs and ban future uploads.",
+     "hu": "Az elemzés a cikkben leírt Tidal AI‑dalok törlésére és a jövőbeni feltöltések tiltására vonatkozó terven alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:58:29.279Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "a5bad45bdcfbf735",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_rsa-titkositas-ai-xerox-qr-virusok-ingyen-gemini-mobilkiegeszitok",
+   "publishedAt": "2026-12-06T11:51:46.000Z",
+   "originalTitle": "Ez történt: Riadót fújtak a héten, de miért?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "d8455793d93fb968",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/gallery/the-best-space-heaters/",
+   "publishedAt": "2026-12-06T11:30:00.000Z",
+   "originalTitle": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
+  {
+   "id": "80e486bdc87aaac6",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/akai-mpc-sample/",
+   "publishedAt": "2026-12-06T11:05:00.000Z",
+   "originalTitle": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T22:56:06.869Z"
+  },
   {
    "id": "9d6a8c73587d8001",
    "sourceId": "heise",
@@ -1061,7 +2092,88 @@
    "originalTitle": "Experts call for standalone AI law, caution against over-regulation",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-06T10:59:25.602Z"
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Experts urge separate AI law, warn of over‑regulation",
+     "hu": "Szakértők külön AI törvényt kérnek, a túlzott szabályozástól óvakodnak"
+    },
+    "lede": {
+     "en": "Panelists said India should adopt a dedicated AI law but avoid excessive regulation.",
+     "hu": "A szakértők szerint Indiának külön AI törvényt kellene hoznia, de nem szabad túlzottan szabályozni."
+    },
+    "facts": {
+     "en": [
+      "The webinar was part of the ‘Future Career Conversations’ series.",
+      "Panelists noted the government is moving toward a dedicated AI law.",
+      "Union Electronics and IT Minister Ashwini Vaishnaw announced a consultation paper on AI regulation."
+     ],
+     "hu": [
+      "A webinárium a „Future Career Conversations” sorozat része volt.",
+      "A résztvevők szerint a kormány egy külön AI törvény felé mozdul el.",
+      "Az Unió Elektronikai és IT minisztere, Ashwini Vaishnaw bejelentette az AI szabályozásra vonatkozó konzultációs anyagot."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A webinar panel discussed India’s AI regulatory plans.",
+      "The government intends to issue a consultation paper on AI law.",
+      "Experts warn that over‑regulation could hinder innovation."
+     ],
+     "hu": [
+      "Egy webinárium panelje az indiai AI szabályozási terveket vitatta.",
+      "A kormány AI törvényhez konzultációs anyagot készít.",
+      "A szakértők figyelmeztetnek, hogy a túlzott szabályozás gátolhatja az innovációt."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "A dedicated AI law could provide clearer compliance rules, helping companies plan investments.",
+       "hu": "Egy külön AI törvény egyértelműbb megfelelési szabályokat adna, ami segíti a vállalatokat a befektetések tervezésében."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Innovation ecosystem",
+       "hu": "Innovációs ökoszisztéma"
+      },
+      "text": {
+       "en": "If regulation becomes too strict, startups may face higher barriers, slowing AI development.",
+       "hu": "Ha a szabályozás túl szigorú lesz, a startupok magasabb akadályokba ütköznek, ami lassítja az AI fejlesztést."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Balanced AI legislation could attract foreign investment, whereas over‑regulation might deter it.",
+       "hu": "A kiegyensúlyozott AI jogszabályok vonzhatják a külföldi befektetéseket, míg a túlzott szabályozás elriaszthatja őket."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the webinar summary and minister’s announcement reported in the article.",
+     "hu": "Az cikkben szereplő webinárium összefoglalója és a miniszter bejelentése alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:58:56.370Z"
+   },
+   "hidden": false
   },
   {
    "id": "f9c8f6bb2c9b4463",
@@ -3147,7 +4259,98 @@
    "originalTitle": "Meet the face behind a viral AI chatbot",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-05T11:02:27.599Z"
+   "fetchedAt": "2026-12-05T11:02:27.599Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Viral AI chatbot modeled on a real person",
+     "hu": "Vírusos AI chatbot egy valós személy alapján"
+    },
+    "lede": {
+     "en": "An AI chatbot that mimics a real person has gone viral, with clips viewed over 70 million times.",
+     "hu": "Egy valós személyt utánzó AI chatbot vírusos lett, a videók több mint 70 millió alkalommal lettek megtekintve."
+    },
+    "facts": {
+     "en": [
+      "The chatbot is modelled on a real individual.",
+      "Its interaction clips have been viewed more than 70 million times."
+     ],
+     "hu": [
+      "A chatbot egy valós személy alapján készült.",
+      "A felhasználói interakciók videói több mint 70 millió megtekintést értek el."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A new AI chatbot imitates a real person.",
+      "Clips of its conversations have amassed over 70 million views.",
+      "The rapid spread highlights public fascination with lifelike AI."
+     ],
+     "hu": [
+      "Egy új AI chatbot egy valós személyt utánz.",
+      "A beszélgetéseihez készült videók több mint 70 millió megtekintést gyűjtöttek.",
+      "A gyors terjedés a valósághű AI iránti közönség‑érdeklődést mutatja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "High view counts signal strong market interest, likely prompting more developers to create person‑based chatbots.",
+       "hu": "A nagy megtekintésszám erős piaci érdeklődést jelez, ami valószínűleg több fejlesztőt ösztönöz személyalapú chatbotok készítésére."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "People may seek more personalized AI interactions, increasing demand for privacy‑aware designs.",
+       "hu": "A felhasználók személyre szabott AI‑élményeket kereshetnek, ami növeli a magánszférát védő tervezések iránti igényt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulation / Policy",
+       "hu": "Szabályozás / Politika"
+      },
+      "text": {
+       "en": "Widespread person‑based bots could trigger discussions on consent and likeness rights in AI.",
+       "hu": "A személyalapú botok elterjedése vitákat indíthat a beleegyezés és a személyi jogok AI‑használatban való védelméről."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Society",
+       "hu": "Társadalom"
+      },
+      "text": {
+       "en": "Viral lifelike bots may blur lines between real and synthetic communication, affecting trust in online content.",
+       "hu": "A vírusos, valósághű botok elmoshatják a határokat a valódi és szintetikus kommunikáció között, ez pedig befolyásolhatja az online tartalmakba vetett bizalmat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating the chatbot’s viral reach and its modeling on a real person.",
+     "hu": "Az alapján, hogy a cikk a chatbot vírusos eléréséről és valós személy alapján való létrehozásáról számolt be."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:59:23.508Z"
+   },
+   "hidden": false
   },
   {
    "id": "d50a3b7464f1a1e7",
@@ -9501,7 +10704,96 @@
    "originalTitle": "A francia elnök szerint ostobák azok a cégek, melyek az AI miatt nem vesznek fel juniorokat",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "French President Calls Companies Not Hiring Juniors Over AI ‘Fools’",
+     "hu": "A francia elnök szerint ostobák azok a cégek, melyek az AI miatt nem vesznek fel juniorokat"
+    },
+    "lede": {
+     "en": "President Emmanuel Macron said firms that avoid hiring junior staff because of AI are foolish.",
+     "hu": "Macron elnök azt mondta, hogy az AI miatt juniorokat nem felvevő cégek ostobák."
+    },
+    "facts": {
+     "en": [
+      "Macron criticized companies that refuse to hire junior employees due to AI."
+     ],
+     "hu": [
+      "Macron elnök kritizálta az AI miatt juniorokat nem felvevő cégeket."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Macron says firms avoiding junior hires over AI are fools.",
+      "He links AI adoption to the need for fresh talent.",
+      "Comment reflects France’s stance on AI‑driven hiring."
+     ],
+     "hu": [
+      "Macron szerint az AI miatt juniorokat nem felvevő cégek ostobák.",
+      "Az AI bevezetéséhez új tehetségek szükségesek.",
+      "A megjegyzés a francia AI‑munkaerőpolitika álláspontját tükrözi."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Labor market / Companies",
+       "hu": "Munkaerőpiac / Vállalatok"
+      },
+      "text": {
+       "en": "Firms may feel pressure to reconsider hiring policies, as the president’s remarks could influence public opinion and policy support for junior recruitment despite AI automation.",
+       "hu": "A cégek nyomásra számíthatnak, hogy felülvizsgálják felvételi politikájukat, mivel az elnök megjegyzése befolyásolhatja a közvéleményt és a juniorok felvételét támogató szabályozást az AI automatizálása ellenére."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Education & training",
+       "hu": "Oktatás és képzés"
+      },
+      "text": {
+       "en": "The statement may encourage educational institutions to emphasize AI‑related skills for entry‑level graduates, anticipating demand from companies.",
+       "hu": "A kijelentés ösztönözheti az oktatási intézményeket, hogy AI‑kapcsolódó készségekre helyezzék a hangsúlyt a friss diplomások számára, a vállalatok igényét előre látva."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Tech industry / AI adoption",
+       "hu": "Tech ipar / AI bevezetés"
+      },
+      "text": {
+       "en": "Highlighting the need for junior talent could accelerate AI projects that rely on fresh perspectives, balancing automation with human input.",
+       "hu": "A junior tehetségek szükségletének kiemelése felgyorsíthatja az AI‑projektek megvalósítását, amelyek friss nézőpontokra támaszkodnak, így egyensúlyt teremtve az automatizálás és az emberi hozzájárulás között."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Policy & regulation",
+       "hu": "Politika és szabályozás"
+      },
+      "text": {
+       "en": "Macron’s comment may lead to governmental initiatives or incentives to promote junior hiring in AI‑heavy sectors.",
+       "hu": "Az elnök megjegyzése kormányzati kezdeményezésekhez vagy ösztönzőkhöz vezethet, amelyek a junior felvételt támogatják AI‑intenzív ágazatokban."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on Macron’s quoted statement in the article title.",
+     "hu": "Az elemzés a címben szereplő Macron idézeten alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T22:59:50.673Z"
+   },
+   "hidden": false
   },
   {
    "id": "a2ec2b7af7b91d52",
@@ -10328,256 +11620,6 @@
    "url": "https://www.heise.de/news/Musikstreaming-Deezer-will-Tantiemen-Ende-2027-fairer-verteilen-11547025.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "publishedAt": "2026-12-03T04:31:00.000Z",
    "originalTitle": "Musiktantiemen anders: Deezer will Rechteinhaber in einem Jahr überzeugt haben",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "010c148c13a2b1e7",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece",
-   "publishedAt": "2026-12-03T04:29:22.000Z",
-   "originalTitle": "Apple retail stores face iPhone Duo parts shortages: Report",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "3b5c9f930068fdae",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-03T04:02:00.000Z",
-   "originalTitle": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "de5c34ea27e98e70",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang/article71771740.ece",
-   "publishedAt": "2026-12-03T03:52:34.000Z",
-   "originalTitle": "U.S. lawmaker says Nvidia chief explored job for Alice Huang",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "17c9ed8c521c8a85",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-   "publishedAt": "2026-12-03T00:54:35.000Z",
-   "originalTitle": "Here's what we know about China's recent test of a space weapon",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "211fb53ce0a80a81",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-03T00:52:38.000Z",
-   "originalTitle": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "80810c7686519c65",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-03T00:31:07.000Z",
-   "originalTitle": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "96b4c9b087ae939a",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-03T00:08:05.000Z",
-   "originalTitle": "'It used to be against my morals': The young defence entrepreneurs",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "a5fd687388c613d0",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "publishedAt": "2026-12-03T00:00:00.000Z",
-   "originalTitle": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "6c4175389599e85e",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-   "publishedAt": "2026-12-02T22:00:00.000Z",
-   "originalTitle": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "ece1909f31b8bac6",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-   "publishedAt": "2026-12-02T21:59:12.000Z",
-   "originalTitle": "Our 24 favorite Michael Caine performances",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "d3081c6899f0e8ab",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
-   "publishedAt": "2026-12-02T21:48:35.000Z",
-   "originalTitle": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "5e47e844f4ba196f",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-   "publishedAt": "2026-12-02T21:41:40.000Z",
-   "originalTitle": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "e8eef29efb0e4018",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T20:54:00.000Z",
-   "originalTitle": "US-Kongress stellt Nvidia-Chef Huang bloß",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "326b0609125cae7a",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-   "publishedAt": "2026-12-02T20:35:19.000Z",
-   "originalTitle": "Court forces Kalshi to stop offering underage sports gambling in New York",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "5587135a0d71e23b",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-   "publishedAt": "2026-12-02T19:38:13.000Z",
-   "originalTitle": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "d3d41a0d08e508e7",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T19:38:00.000Z",
-   "originalTitle": "Nudifier-Verbot startet – Kontrolle in vielen EU-Staaten fehlt",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "8eae8578ea6f16fb",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
-   "publishedAt": "2026-12-02T19:33:33.000Z",
-   "originalTitle": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "291160505e8d71b9",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "publishedAt": "2026-12-02T19:21:36.000Z",
-   "originalTitle": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "f4ab7965c75a60ec",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261202_bojtoles-koplalas-fogyokura-egeszseg",
-   "publishedAt": "2026-12-02T19:03:00.000Z",
-   "originalTitle": "3484 ember a bizonyíték rá: tévhit, hogy a böjtöléstől tompább lesz az ember",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "a08b8eb7edd28c27",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-gaming-headset-im-test-wireless-und-bluetooth-fuer-pc-und-ps5/fxcd43c?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T19:00:00.000Z",
-   "originalTitle": "Top 10: Das beste Gaming-Headset im Test – Wireless & Bluetooth für PC & PS5",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "1a3d18bf97a2c09c",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261202_chatgpt-adatkozpont-rendelet-kingsland",
-   "publishedAt": "2026-12-02T18:03:00.000Z",
-   "originalTitle": "A ChatGPT-vel íratta meg az adatközpontokra vonatkozó rendeletet egy amerikai városvezető",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "72039950a629a609",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T17:57:00.000Z",
-   "originalTitle": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "62c4e35391b7fdad",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
-   "publishedAt": "2026-12-02T17:52:13.000Z",
-   "originalTitle": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "e40c4e5ec2e13e9c",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-02T17:43:28.000Z",
-   "originalTitle": "Canada warns some public websites may go offline after AI cyber threats",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "acf80576d144d2bd",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T17:19:00.000Z",
-   "originalTitle": "CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog",
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-03T21:46:05.642Z"
