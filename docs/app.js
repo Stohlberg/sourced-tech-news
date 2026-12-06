@@ -1,4 +1,4 @@
-/* Sourced app: reads data/news.json (written hourly by the GitHub Action) and renders it. No build step. */
+/* Sourced app: reads data/news.json (written by the scheduled GitHub Action) and renders it. No build step. */
 (() => {
   'use strict';
 
@@ -24,6 +24,7 @@
     region: store.get('region', 'all'),
     topic: 'all',
     off: new Set(store.get('off', [])),
+    waiting: store.get('waiting', false), // also list stories that have no analysis yet
     mode: 'facts',
     sheet: false,
     query: '',
@@ -68,6 +69,7 @@
   function visibleItems() {
     if (!state.data) return [];
     return state.data.items.filter((it) => !it.hidden
+      && (state.waiting || it.analysis)
       && !state.off.has(it.sourceId)
       && (state.region === 'all' || it.country === state.region));
   }
@@ -254,6 +256,10 @@
           <div class="line"><label for="region-sel">${esc(t('defaultRegion'))}</label><select id="region-sel">${regionOpts}</select></div>
         </section>
         ${freq}
+        <section class="card"><h2>${esc(t('showWaiting'))}</h2><p>${esc(t('showWaitingHelp'))}</p>
+          <div class="line"><span>${esc(t('showWaiting'))}</span>
+            <button type="button" class="switch" role="switch" data-act="waiting" aria-checked="${state.waiting}" aria-label="${esc(t('showWaiting'))}"></button></div>
+        </section>
         <section class="card"><h2>${esc(t('trustedSources'))}</h2><p>${esc(t('trustedSourcesSub'))}</p>
           ${sourceRows}
           <p style="margin-top:6px">${esc(t('addSourceHelp'))}</p>
@@ -330,6 +336,11 @@
       return;
     }
     const act = el.dataset.act;
+    if (act === 'waiting') {
+      state.waiting = !state.waiting; store.set('waiting', state.waiting);
+      el.setAttribute('aria-checked', String(state.waiting));
+      return;
+    }
     if (act === 'retry') { state.error = null; render(); load(); }
     if (act === 'sheet') { state.sheet = true; renderSheet(); setTimeout(() => document.getElementById('country-q')?.focus(), 50); }
     if (act === 'close-sheet' && (e.target === el || el.tagName === 'BUTTON')) { state.sheet = false; state.query = ''; renderSheet(); }
