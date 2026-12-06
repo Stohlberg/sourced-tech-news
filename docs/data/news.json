@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:53:56.259Z",
+ "generatedAt": "2026-12-06T10:59:25.602Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 2
+    "new": 0
    }
   },
   {
@@ -48,7 +48,7 @@
    "health": {
     "ok": true,
     "items": 30,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 3
+    "new": 2
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 9
+    "new": 0
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 10
+    "new": 5
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 7
+    "new": 3
    }
   },
   {
@@ -152,8 +152,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 2,
-    "new": 2
+    "items": 5,
+    "new": 3
    }
   },
   {
@@ -168,11 +168,901 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 0
+    "new": 3
    }
   }
  ],
  "items": [
+  {
+   "id": "9d6a8c73587d8001",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T10:45:00.000Z",
+   "originalTitle": "KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "AI reshapes jobs: 89 million new roles, training gap widens",
+     "hu": "Az AI átalakítja a munkaerőt: 89 millió új állás, de képzési hiány"
+    },
+    "lede": {
+     "en": "A World Economic Forum study says AI will create 89 million jobs but one in seven workers lack needed training.",
+     "hu": "A Világgazdasági Fórum tanulmánya szerint az AI 89 millió új állást hoz, de minden hetedik dolgozónak hiányzik a megfelelő képzés."
+    },
+    "facts": {
+     "en": [
+      "The World Economic Forum released a study on AI’s impact on the labour market.",
+      "The study forecasts 89 million additional jobs worldwide due to AI.",
+      "It also finds that roughly one in seven employees lack the required up‑skilling."
+     ],
+     "hu": [
+      "A Világgazdasági Fórum tanulmányt publikált az AI munkaerőpiacra gyakorolt hatásáról.",
+      "A tanulmány 89 millió új munkahelyet jósol AI‑által világszerte.",
+      "Megállapítja, hogy körülbelül minden hetedik dolgozó nem rendelkezik a szükséges továbbképzéssel."
+     ]
+    },
+    "brief": {
+     "en": [
+      "AI is projected to add 89 million jobs globally.",
+      "One‑seventh of workers lack the training to fill those roles.",
+      "The gap points to a massive need for up‑skilling programs."
+     ],
+     "hu": [
+      "Az AI világszerte 89 millió új állást hoz.",
+      "Minden hetedik dolgozó nem kapta meg a szükséges képzést.",
+      "Ez óriási igényt jelent a továbbképzési programokra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Companies will need to expand training services and platforms to meet the rising demand for AI‑related skills.",
+       "hu": "A vállalatoknak bővíteniük kell a képzési szolgáltatásokat és platformokat, hogy kielégítsék az AI‑hoz kapcsolódó készségek növekvő igényét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Workers / Users",
+       "hu": "Munkavállalók / Felhasználók"
+      },
+      "text": {
+       "en": "A large portion of the workforce may face unemployment or career shifts unless rapid up‑skilling is provided.",
+       "hu": "A munkaerő jelentős része munkanélküliséggel vagy karrierváltással szembesülhet, ha nem biztosítanak gyors átképzést."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "The mismatch between job growth and skill gaps could slow economic gains from AI adoption.",
+       "hu": "A munkahely-növekedés és a készséghiány közti eltérés lassíthatja az AI‑alapú gazdasági növekedést."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Politika"
+      },
+      "text": {
+       "en": "Governments may introduce incentives or regulations to fund large‑scale reskilling initiatives.",
+       "hu": "A kormányok ösztönzőket vagy szabályozásokat hozhatnak a nagyszabású átképzési programok támogatására."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Heise article summarising the World Economic Forum study.",
+     "hu": "A Heise cikk alapján, amely a Világgazdasági Fórum tanulmányát összefoglalja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T10:59:32.569Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "cbf239f207351f5e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/China-gelingt-erstmals-Probenentnahme-von-Asteroiden-11550892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T10:33:00.000Z",
+   "originalTitle": "China gelingt erstmals Probenentnahme von Asteroiden",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "China’s Tianwen‑2 Returns First Asteroid Sample",
+     "hu": "A Tianwen‑2 első aszteroida-mintát hozott vissza"
+    },
+    "lede": {
+     "en": "China’s Tianwen‑2 probe has successfully collected material from an asteroid for the first time.",
+     "hu": "A kínai Tianwen‑2 űrszonda először sikerült aszteroida-mintát gyűjteni."
+    },
+    "facts": {
+     "en": [
+      "The Chinese probe Tianwen‑2 performed a sample‑return mission to an asteroid.",
+      "Material was collected and secured on board the spacecraft."
+     ],
+     "hu": [
+      "A Tianwen‑2 űrszonda mintavételt hajtott végre egy aszteroidán.",
+      "Az anyagot sikeresen begyűjtötte és a hajón tárolta."
+     ]
+    },
+    "brief": {
+     "en": [
+      "China’s Tianwen‑2 probe collected asteroid material for the first time.",
+      "The mission demonstrates China’s growing capability in deep‑space operations.",
+      "Sample will be returned to Earth for scientific analysis."
+     ],
+     "hu": [
+      "A Tianwen‑2 aszteroida-mintát gyűjtött először.",
+      "A küldetés a kínai mélyűri képességek fejlődését mutatja.",
+      "A mintát visszaküldik a Földre tudományos vizsgálatra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Successful sample return validates China’s spacecraft design and may boost demand for related hardware and services.",
+       "hu": "A sikeres mintavétel igazolja a kínai űrhajó-tervezést, és növelheti a kapcsolódó hardverek és szolgáltatások keresletét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Science",
+       "hu": "Tudomány"
+      },
+      "text": {
+       "en": "Returned material will allow researchers to study asteroid composition, informing models of solar‑system formation.",
+       "hu": "A visszakapott anyag lehetővé teszi a kutatók számára az aszteroida összetétel vizsgálatát, ami segíti a Naprendszer keletkezésének modellezését."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "China’s achievement may prompt discussions on resource extraction rights and coordination of future asteroid missions.",
+       "hu": "A kínai eredmény vitákat indíthat a forráskivonási jogokról és a jövőbeli aszteroida‑küldetések koordinációjáról."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Demonstrated capability could attract investment in China’s space sector and related downstream markets.",
+       "hu": "A bizonyított képesség befektetéseket vonzhat a kínai űriparba és az azt követő piacokra."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the brief report that Tianwen‑2 collected asteroid material.",
+     "hu": "Az alapján, hogy a Tianwen‑2 aszteroida-mintát gyűjtött."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:04:08.777Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "dcf1e036166b50e6",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+   "publishedAt": "2026-12-06T10:30:00.000Z",
+   "originalTitle": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "New Map Shows Interstellar Space Is Far More Dynamic",
+     "hu": "Új térkép felfedi, hogy az űr sokkal dinamikusabb"
+    },
+    "lede": {
+     "en": "Astronomers released a map revealing that the interstellar medium is constantly changing.",
+     "hu": "Az asztrónómusok egy térképet mutattak be, amely azt mutatja, hogy a csillagközi közeg folyamatosan változik."
+    },
+    "facts": {
+     "en": [
+      "Researchers created a new map of the interstellar medium.",
+      "The map shows the matter between stars is not inert.",
+      "Observations indicate the medium is constantly changing."
+     ],
+     "hu": [
+      "A kutatók új térképet készítettek a csillagközi közegről.",
+      "A térkép azt mutatja, hogy a csillagok közötti anyag nem semleges.",
+      "A megfigyelések szerint a közeg folyamatosan változik."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Astronomers produced a detailed map of the interstellar medium.",
+      "The map overturns the view of space as empty and static.",
+      "It shows continuous changes in the matter between stars."
+     ],
+     "hu": [
+      "Az asztrónómusok részletes térképet készítettek a csillagközi közegről.",
+      "A térkép megcáfolja az űr üres és állandó jellegét.",
+      "Folyamatos változásokat mutat a csillagok közötti anyagban."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Science",
+       "hu": "Tudomány"
+      },
+      "text": {
+       "en": "The findings prompt a reassessment of models of galactic evolution, as dynamic interstellar matter influences star formation.",
+       "hu": "Az eredmények újraértékelésre késztetik a galaxisfejlődés modelleit, mivel a dinamikus csillagközi anyag befolyásolja a csillagkeletkezést."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Space industry",
+       "hu": "Űripar"
+      },
+      "text": {
+       "en": "More accurate maps of interstellar conditions could improve navigation and mission planning for deep‑space probes.",
+       "hu": "A csillagközi körülmények pontosabb térképei javíthatják a navigációt és a mélyűr-missziók tervezését."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Public perception",
+       "hu": "Közvélemény"
+      },
+      "text": {
+       "en": "Highlighting space's complexity may increase public interest in astronomy and support for research funding.",
+       "hu": "Az űr komplexitásának kiemelése növelheti a közönség érdeklődését a csillagászat iránt és a kutatási támogatásokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s claim that a new map shows the interstellar medium is constantly changing.",
+     "hu": "Az alapján, hogy a cikk szerint egy új térkép azt mutatja, a csillagközi közeg folyamatosan változik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T10:59:59.510Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "4110ee303579003b",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261206_hvg-robotok-navigacio-energiafogyasztas",
+   "publishedAt": "2026-12-06T10:30:00.000Z",
+   "originalTitle": "Egy ügyes kombináció elég volt, hogy 81%-kal hatékonyabban navigáljanak apró robotok",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Simple combo boosts tiny robot navigation efficiency by 81%",
+     "hu": "Egy egyszerű kombináció 81%-kal javítja a kis robotok navigációját"
+    },
+    "lede": {
+     "en": "A new combination of methods makes small robots navigate 81% more efficiently.",
+     "hu": "Egy új módszerkombináció 81%-kal hatékonyabbá teszi a kis robotok navigációját."
+    },
+    "facts": {
+     "en": [
+      "Researchers combined two techniques to improve robot navigation.",
+      "The improvement measured 81% higher efficiency.",
+      "The result applies to small, autonomous robots."
+     ],
+     "hu": [
+      "Két módszert kombináltak a robotnavigáció javítására.",
+      "Az eredmény 81%-os hatékonyságnövekedés.",
+      "A fejlesztés apró, önálló robotokra vonatkozik."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A dual‑tech approach raises tiny robot navigation efficiency by 81%.",
+      "Higher efficiency means robots spend less time and energy moving.",
+      "The breakthrough could lower costs for applications using small robots."
+     ],
+     "hu": [
+      "Két technika kombinációja 81%-kal növeli a kis robotok navigációját.",
+      "A hatékonyságnövekedés kevesebb időt és energiát jelent a robotoknak.",
+      "A fejlesztés csökkentheti a kis robotok alkalmazásának költségeit."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "More efficient navigation lets robots complete tasks faster, improving productivity for operators.",
+       "hu": "A hatékonyabb navigáció gyorsabb feladatvégrehajtást tesz lehetővé, növelve a felhasználók termelékenységét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Energy & environment",
+       "hu": "Energia és környezet"
+      },
+      "text": {
+       "en": "Reduced energy consumption per robot lowers overall power demand and emissions in large‑scale deployments.",
+       "hu": "Az energiafelhasználás csökkenése a robotoknál csökkenti a teljes energiaigényt és a kibocsátást nagyobb telepítéseknél."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The method may become a standard for small‑robot design, influencing future hardware and software development.",
+       "hu": "A módszer standardként terjedhet a kis robotok tervezésében, befolyásolva a jövő hardver‑ és szoftverfejlesztéseit."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Lower operational costs could expand market adoption of autonomous micro‑robots across industries.",
+       "hu": "Az alacsonyabb üzemeltetési költségek bővíthetik az önálló mikrorobotok piaci elfogadását különböző ágazatokban."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s claim of an 81% efficiency gain from a combined technique for small robots.",
+     "hu": "Az 81%-os hatékonyságnövekedésre és a kombinált módszerre vonatkozó cikk állításain alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:00:26.972Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "4c9b07c936ec7373",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-06T10:17:43.000Z",
+   "originalTitle": "Hits, misses and hidden gems - the games that made 2026",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Games that defined 2026 and what they reveal",
+     "hu": "2026-ot meghatározó játékok és tanulságaik"
+    },
+    "lede": {
+     "en": "BBC reviews the standout video games of 2026 and their implications for the industry.",
+     "hu": "A BBC áttekinti a 2026 legkiemelkedőbb videojátékait és azok iparági következményeit."
+    },
+    "facts": {
+     "en": [
+      "BBC compiled a list of games that caught its attention in 2026.",
+      "The article links the games to broader trends in the video‑game sector."
+     ],
+     "hu": [
+      "A BBC összeállította a 2026-ban felkapott játékok listáját.",
+      "A cikk a játékokat a videojáték‑ipar általános trendjeivel köti össze."
+     ]
+    },
+    "brief": {
+     "en": [
+      "BBC highlights 2026’s most notable games.",
+      "It analyses how each title reflects industry shifts.",
+      "The piece offers insight into market directions and consumer tastes."
+     ],
+     "hu": [
+      "A BBC bemutatja a 2026 legjelentősebb játékait.",
+      "Elemzi, hogyan tükrözik a címek az iparági változásokat.",
+      "A cikk betekintést nyújt a piaci irányokba és a fogyasztói preferenciákba."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Developers may prioritize the design elements highlighted by the featured games, shaping future production pipelines.",
+       "hu": "A fejlesztők valószínűleg a kiemelt játékokban látható tervezési elemeket részesítik előnyben, ami befolyásolja a jövőbeni gyártási folyamatokat."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Players’ expectations will adjust toward the mechanics and narratives praised in the review.",
+       "hu": "A játékosok elvárásai a recenzált mechanikák és narratívák felé tolódnak."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Investors may shift funding toward studios that produce similar hit titles, influencing market dynamics.",
+       "hu": "A befektetők valószínűleg olyan stúdiók felé fordítják a tőkét, amelyek hasonló sikereket érnek el, ezáltal a piaci dinamikát alakítva."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "If the highlighted games raise concerns about content or monetisation, regulators could consider new guidelines.",
+       "hu": "Ha a kiemelt játékok tartalom‑ vagy monetizációs kérdéseket vetnek fel, a szabályozók új irányelveket fontolhatnak meg."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the BBC article’s description of selected games and their industry commentary.",
+     "hu": "A BBC cikkben szereplő játékok és iparági elemzés alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:00:54.078Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "e25c1a8d925b96f9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T10:03:00.000Z",
+   "originalTitle": "Mercedes-Benz sichert Standorte durch Kompromiss mit Beschäftigten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "6829d88d55417dd7",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+   "publishedAt": "2026-12-06T10:00:00.000Z",
+   "originalTitle": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "science",
+    "title": {
+     "en": "Biologist Snorkels Home Depot Pond, Finds Unexpected Ecosystem",
+     "hu": "Biológus snorkol a Home Depot tavon, felfedezve váratlan élővilág"
+    },
+    "lede": {
+     "en": "A biologist snorkeled in a Home Depot retention pond and encountered unexpected, sometimes unrecognizable, thriving creatures.",
+     "hu": "Egy biológus snorkelés közben egy Home Depot visszatartó tavában váratlan, néha ismeretlenül élő élőlényeket talált."
+    },
+    "facts": {
+     "en": [
+      "The biologist snorkeled in a Home Depot retention pond.",
+      "He observed creatures he had not expected to see there.",
+      "Some of the organisms were unrecognizable to him.",
+      "They were thriving in a vibrant ecosystem despite the concrete surroundings."
+     ],
+     "hu": [
+      "A biológus snorkelt egy Home Depot visszatartó tavában.",
+      "Megfigyelt olyan élőlényeket, amiket nem várt volna ott találni.",
+      "Néhány organizmust nem ismerte fel.",
+      "A beton környezet ellenére is virágzó, élénk ökoszisztémában élnek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Biologist explores a retail‑store retention pond by snorkeling.",
+      "He discovers a surprisingly diverse and thriving ecosystem.",
+      "Findings highlight hidden biodiversity in urban concrete settings."
+     ],
+     "hu": [
+      "Biológus snorkellel felfedezi a Home Depot tavát.",
+      "Meglepi a sokféle és virágzó ökoszisztéma.",
+      "A felfedezés a városi betonban rejlő rejtett biodiverzitást mutatja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Urban planning / Environment",
+       "hu": "Várostervezés / Környezet"
+      },
+      "text": {
+       "en": "The discovery shows that retention ponds can host rich ecosystems, prompting planners to consider ecological value in design.",
+       "hu": "A felfedezés azt mutatja, hogy a visszatartó tavak gazdag ökoszisztémákat is fenntarthatnak, így a tervezőknek figyelembe kell venniük az ökológiai értéket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Public awareness / Conservation",
+       "hu": "Közvélemény / Természetvédelem"
+      },
+      "text": {
+       "en": "Media coverage of the unexpected pond life may raise public interest in protecting urban habitats.",
+       "hu": "A váratlan tavibeli élővilág médiában való bemutatása növelheti a közvélemény érdeklődését a városi élőhelyek védelme iránt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Scientific research / Biodiversity studi",
+       "hu": "Tudományos kutatás / Biodiverzitás"
+      },
+      "text": {
+       "en": "Scientists may launch studies on species resilience in concrete‑dominated environments, expanding knowledge of urban ecology.",
+       "hu": "A kutatók valószínűleg vizsgálatokat indítanak a betonra épülő környezetben élő fajok ellenálló képességéről, bővítve az urban ökológia tudását."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Policy / Regulation",
+       "hu": "Politika / Szabályozás"
+      },
+      "text": {
+       "en": "If such ecosystems are proven common, regulators might set guidelines for preserving biodiversity in municipal water infrastructure.",
+       "hu": "Ha ilyen ökoszisztémák gyakoriak, a szabályozók irányelveket hozhatnak a városi vízinfrastruktúrák biodiverzitásának megőrzésére."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the biologist’s snorkel observation and the unexpected thriving ecosystem in a concrete‑surrounded pond.",
+     "hu": "Az elemzés azzal a leírással készült, hogy a biológus snorkel közben váratlanul virágzó ökoszisztémát talált egy beton környezetben lévő tavon."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:04:39.024Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "62a3b752f64b3641",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/06/openai-anthropic-internetes-titkositas-nemzetbiztonsagi-ugynokseg",
+   "publishedAt": "2026-12-06T09:30:06.000Z",
+   "originalTitle": "Az OpenAI és az Anthropic is talált sebezhetőségeket az internetes titkosítási rendszerekben",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "OpenAI and Anthropic discover internet encryption flaws",
+     "hu": "OpenAI és Anthropic internetes titkosítási hibákat talált"
+    },
+    "lede": {
+     "en": "Both AI firms found vulnerabilities in internet encryption systems and reported them to the US government.",
+     "hu": "A két AI-cég internetes titkosítási rendszerekben talált sebezhetőségeket és értesítette az amerikai kormányzatot."
+    },
+    "facts": {
+     "en": [
+      "OpenAI and Anthropic identified weaknesses in internet encryption protocols.",
+      "The companies were testing non‑public AI models when they discovered the issues.",
+      "They notified the United States government about the findings."
+     ],
+     "hu": [
+      "Az OpenAI és az Anthropic gyenge pontokat talált az internetes titkosítási protokollokban.",
+      "A felfedezést nem publikus modellek tesztelése közben tették.",
+      "Az amerikai kormányzatot értesítették a problémákról."
+     ]
+    },
+    "brief": {
+     "en": [
+      "OpenAI and Anthropic uncovered encryption flaws while testing private AI models.",
+      "Both firms promptly informed US authorities about the vulnerabilities.",
+      "The disclosures may trigger security reviews of internet encryption standards."
+     ],
+     "hu": [
+      "Az OpenAI és az Anthropic titkosítási hibákat talált a privát AI modellek tesztelése során.",
+      "Mindkét cég azonnal értesítette az amerikai hatóságokat.",
+      "A jelentések biztonsági felülvizsgálatot indíthatnak az internetes titkosítási szabványokban."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "The findings highlight gaps in current encryption, prompting immediate patches and tighter audits.",
+       "hu": "A felfedezések rámutatnak a jelenlegi titkosítás hiányosságaira, ami azonnali javításokat és szigorúbb auditokat indíthat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "AI developers may increase scrutiny of cryptographic components in their pipelines.",
+       "hu": "Az AI fejlesztők fokozott figyelmet fordíthatnak a kriptográfiai elemekre a fejlesztési folyamatokban."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Government",
+       "hu": "Politika / Kormány"
+      },
+      "text": {
+       "en": "US regulators could consider new guidelines for AI‑driven security testing.",
+       "hu": "Az amerikai szabályozók új irányelveket hozhatnak az AI‑alapú biztonsági tesztelésre."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "International standards bodies may update encryption recommendations to address AI‑found flaws.",
+       "hu": "A nemzetközi szabványtestületek frissíthetik a titkosítási ajánlásokat az AI‑által felfedezett hibák miatt."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating the two AI firms found encryption vulnerabilities and reported them to the US government.",
+     "hu": "Az alapján, hogy a cikk szerint az OpenAI és az Anthropic titkosítási sebezhetőségeket talált és értesítette az amerikai kormányzatot."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:01:21.470Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "b5e8db166ab3b4f2",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_abb-intelleqt-villanymotor-ai",
+   "publishedAt": "2026-12-06T09:03:00.000Z",
+   "originalTitle": "Bemutatták a világ első AI-os villanymotorját",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "cf8b5485080977bd",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11540349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "18b15418b3cc6459",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/06/spacex-felloves-titkos-muholdak-nemzeti-felderito-hivatal",
+   "publishedAt": "2026-12-06T08:24:14.000Z",
+   "originalTitle": "Titkos kémműholdakat állított pályára a SpaceX",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "e8958b1916d2dfa8",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
+   "publishedAt": "2026-12-06T07:44:51.000Z",
+   "originalTitle": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T10:59:25.602Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "UK MI6 chief warns AI could bring unprecedented danger",
+     "hu": "A brit MI6 vezetője az AI-tól szóló rendkívüli veszélyre figyelmeztet"
+    },
+    "lede": {
+     "en": "MI6 chief Blaise Metreweli warned at a Doha conference that AI poses a real peril and could confront the world with unprecedented danger.",
+     "hu": "Az MI6 vezetője, Blaise Metreweli a dohai konferencián figyelmeztetett, hogy az AI valós veszélyt jelent, és eddig nem látott kockázatot hozhat a világnak."
+    },
+    "facts": {
+     "en": [
+      "Blaise Metreweli, the MI6 spy chief, spoke at a conference in Doha.",
+      "He said the peril from AI is real.",
+      "He warned that AI could confront the world with unprecedented danger amid global tensions."
+     ],
+     "hu": [
+      "Blaise Metreweli, az MI6 vezetője a dohai konferencián beszélt.",
+      "Azt állította, hogy az AI-val kapcsolatos veszély valós.",
+      "Figyelmeztetett, hogy az AI eddig nem látott veszélyt jelenthet a világ számára a globális feszültségek közepette."
+     ]
+    },
+    "brief": {
+     "en": [
+      "MI6 chief warns AI danger at Doha event.",
+      "AI peril described as real and unprecedented.",
+      "Warning comes amid heightened global tensions."
+     ],
+     "hu": [
+      "Az MI6 vezetője a dohai eseményen figyelmeztet az AI veszélyére.",
+      "Az AI kockázatát valósnak és eddig nem látottnak nevezte.",
+      "A figyelmeztetés a fokozódó globális feszültségek közepette hangzott el."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The warning may push technology firms to speed up AI safety research and adopt stricter internal controls, because a senior security official highlighted real risks.",
+       "hu": "A figyelmeztetés arra ösztönözheti a technológiai vállalatokat, hogy felgyorsítsák az AI biztonsági kutatásokat és szigorúbb belső ellenőrzéseket vezessenek be, mivel egy magas rangú biztonsági tisztviselő valós kockázatokat emelt ki."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security agencies",
+       "hu": "Biztonsági ügynökségek"
+      },
+      "text": {
+       "en": "Intelligence services are likely to expand monitoring of AI misuse and allocate more resources to counter potential threats.",
+       "hu": "A hírszerző szervezetek valószínűleg bővíteni fogják az AI visszaélés megfigyelését és több erőforrást fordítanak a lehetséges fenyegetések elleni védekezésre."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Public awareness of AI peril could raise demand for transparent, safety‑focused AI products as users become more cautious.",
+       "hu": "Az AI-val kapcsolatos veszélyek nyilvános tudatossága növelheti a felhasználók igényét a transzparens, biztonságra fókuszáló AI termékek iránt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "Governments may feel pressure to craft international AI governance frameworks to prevent the unprecedented dangers warned about.",
+       "hu": "A kormányok nyomásra számíthatnak, hogy nemzetközi AI szabályozási kereteket dolgozzanak ki az említett eddig nem látott veszélyek megelőzése érdekében."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the MI6 chief's statements at the Doha conference as reported in the article.",
+     "hu": "Az MI6 vezetőjének dohai konferencián tett nyilatkozatai alapján, ahogy a cikkben szerepel."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:01:52.796Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "035f4bf75f981374",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-06T07:08:00.000Z",
+   "originalTitle": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "195932d370ec4ecf",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261206_herpeszvirus-alzheimer-kor-magasabb-kockazata-kutatas-hsv-1",
+   "publishedAt": "2026-12-06T07:03:00.000Z",
+   "originalTitle": "Rengeteg emberben ott van a vírus, amiről most kiderült, hogy 44%-kal növelheti az Alzheimer kockázatát",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "75f2ee754ce6cd84",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/06/erdei-giliszta-magyar-biologiai-tarsasag-ev-talajlakoja-2027",
+   "publishedAt": "2026-12-06T06:18:28.000Z",
+   "originalTitle": "Nyálkás, kúszik-mászik, egy féreg, de szavazást nyert",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
+  {
+   "id": "5230542e039aea27",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/cities/chennai/experts-call-for-standalone-ai-law-caution-against-over-regulation/article71781287.ece",
+   "publishedAt": "2026-12-05T23:29:55.000Z",
+   "originalTitle": "Experts call for standalone AI law, caution against over-regulation",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
+  },
   {
    "id": "f9c8f6bb2c9b4463",
    "sourceId": "verge",
@@ -581,7 +1471,88 @@
    "originalTitle": "Fortnite launches its ‘next era’ with a new way to play",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-05T22:53:56.259Z"
+   "fetchedAt": "2026-12-05T22:53:56.259Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Fortnite launches its ‘next era’ with a new way to play",
+     "hu": "A Fortnite új korszakot indít a megújult játékmóddal"
+    },
+    "lede": {
+     "en": "Epic Games introduced Fortnite Infinite, letting winners continue into a new live match with their previous loadout.",
+     "hu": "Az Epic Games bevezette a Fortnite Infinite-ot, ahol a győztesek a korábbi felszerelésükkel folytathatják egy új élő meccsen."
+    },
+    "facts": {
+     "en": [
+      "Fortnite Infinite lets a player who wins a battle royale appear in another live match with the same loadout.",
+      "A shockwave announces the player’s arrival in the new match and new powerful weapons become available.",
+      "The change is part of Epic’s effort to keep Fortnite fresh ahead of its 10‑year anniversary in 2027."
+     ],
+     "hu": [
+      "A Fortnite Infinite lehetővé teszi, hogy a győztes játékos ugyanazzal a felszereléssel jelenjen meg egy új élő meccsen.",
+      "A játékos érkezését egy sokk hullám jelzi, és új, erőteljes fegyverek válnak elérhetővé.",
+      "Az újítás az Epic Games törekvésének része, hogy a Fortnite-ot frissen tartsa a 2027‑es 10‑éves évforduló előtt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Fortnite Infinite adds a continuation mode where winners keep their gear.",
+      "Arrival is highlighted by a shockwave and unlocks stronger weapons.",
+      "Epic aims to refresh the game before its 10‑year anniversary."
+     ],
+     "hu": [
+      "A Fortnite Infinite egy folytatási módot ad, ahol a győztesek megtartják a felszerelésüket.",
+      "Érkezésüket egy sokkhullám jelzi, és erősebb fegyverek nyílnak meg.",
+      "Az Epic a játék frissítését célozza a 10‑éves évforduló előtt."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Players",
+       "hu": "Játékosok"
+      },
+      "text": {
+       "en": "The new mode rewards skillful play with immediate continuation, likely increasing player engagement and retention.",
+       "hu": "Az új mód a sikeres játékot azonnali folytatással jutalmazza, ami valószínűleg növeli a játékosok elkötelezettségét és megtartását."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Game ecosystem",
+       "hu": "Játékkörnyezet"
+      },
+      "text": {
+       "en": "Introducing powerful weapons may shift balance, prompting meta changes and possible updates.",
+       "hu": "Az erősebb fegyverek bevezetése megváltoztathatja a játék egyensúlyát, ami meta‑változásokat és további frissítéseket idézhet elő."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Industry perception",
+       "hu": "Az iparág megítélése"
+      },
+      "text": {
+       "en": "Epic’s willingness to overhaul core gameplay reinforces its reputation for innovation, influencing competitor strategies.",
+       "hu": "Az Epic hajlandósága a játékmenet alapvető átalakítására erősíti innovációs hírnevét, ami hatással lehet a versenytársak stratégiáira."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Fortnite Infinite’s features and Epic’s goals.",
+     "hu": "Az elemzés a cikkben leírt Fortnite Infinite funkciók és az Epic célkitűzései alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:02:20.084Z"
+   },
+   "hidden": false
   },
   {
    "id": "f3867d9c3b7a4b2f",
@@ -1290,7 +2261,100 @@
    "originalTitle": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-05T22:53:56.259Z"
+   "fetchedAt": "2026-12-05T22:53:56.259Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "TikTok feeds teen boys harmful looksmaxxing and self‑harm videos",
+     "hu": "A TikTok veszélyes looksmaxxing és önkárosító videókkal árasztja el a tinik fiúkat"
+    },
+    "lede": {
+     "en": "Researchers say TikTok’s algorithm pushes looksmaxxing and self‑harm content to teenage boys.",
+     "hu": "Kutatók szerint a TikTok algoritmusa looksmaxxing és önkárosító tartalmakat juttat a tinik fiúknak."
+    },
+    "facts": {
+     "en": [
+      "TikTok’s feed for teen boys contains large amounts of looksmaxxing and self‑harm videos.",
+      "Looksmaxxing promotes extreme physical changes, including risky diets, injections and unregulated drugs.",
+      "The Center for Countering Digital Harm attributes the problem to TikTok’s promotion of body‑image content rather than individual influencers."
+     ],
+     "hu": [
+      "A TikTok feedjei a tinik fiúknál sok looksmaxxing és önkárosító videót mutatnak.",
+      "A looksmaxxing radikális testváltoztatásokat népszerűsít, például szigorú diétákat, réz‑peptide injekciókat és szabályozatlan gyógyszereket.",
+      "A Digitális Károk Elleni Központ szerint a platform testkép‑tartalmak folyamatos népszerűsítése a fő ok, nem az egyes influencerek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "TikTok’s algorithm serves teen boys large volumes of looksmaxxing and self‑harm videos.",
+      "Looksmaxxing encourages risky physical alterations with health dangers.",
+      "Researchers blame TikTok’s platform policies for allowing the content to spread unchecked."
+     ],
+     "hu": [
+      "A TikTok algoritmusa a tinik fiúknak sok looksmaxxing és önkárosító videót mutat.",
+      "A looksmaxxing veszélyes testváltoztatásokat javasol, amelyek egészségügyi kockázatot jelentenek.",
+      "A kutatók a TikTok platformpolitikai hiányosságait okolják a tartalom szabad áramlásáért."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Teen boys may experience heightened body anxiety and mental‑health issues due to constant exposure to extreme self‑improvement content.",
+       "hu": "A tinik fiúk fokozott testszorongást és mentális egészségügyi problémákat élhetnek át a folyamatos, extrém önfejlesztő tartalmak miatt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "TikTok could face increased regulatory scrutiny and pressure to modify its recommendation system to curb harmful content.",
+       "hu": "A TikTok valószínűleg fokozott szabályozói ellenőrzésnek és nyomásnak lesz kitéve, hogy módosítsa ajánlórendszerét a káros tartalmak csökkentése érdekében."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Policymakers may propose new digital‑harm legislation targeting algorithmic amplification of risky health content.",
+       "hu": "A döntéshozók új digitális károkat szabályozó jogszabályokat javasolhatnak, amelyek az algoritmikus egészségügyi kockázatot jelentő tartalmak erősítését célozzák."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Society",
+       "hu": "Társadalom"
+      },
+      "text": {
+       "en": "Widespread exposure could normalize extreme body‑modification trends among youth, influencing cultural attitudes toward health.",
+       "hu": "A széles körű kitettség normalizálhatja a radikális testmodifikációs trendeket a fiatalok körében, és befolyásolhatja a társadalmi egészséghez való hozzáállást."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of TikTok’s algorithmic promotion of looksmaxxing and self‑harm content and the CCDH report’s conclusions.",
+     "hu": "Az cikkben leírt TikTok algoritmikus promotion és a CCDH jelentés következtetései alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:02:47.651Z"
+   },
+   "hidden": false
   },
   {
    "id": "a3a2f9c1c809cd47",
@@ -1743,6 +2807,16 @@
    "country": "US",
    "lang": "en",
    "fetchedAt": "2026-12-05T11:02:27.599Z"
+  },
+  {
+   "id": "91f2713c11a6ab3e",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-x500-pro-max-review-takes-photography-to-ambitious-new-heights/article71768200.ece",
+   "publishedAt": "2026-12-05T09:29:36.000Z",
+   "originalTitle": "Vivo X500 Pro Max Review | Takes photography to ambitious new heights",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-06T10:59:25.602Z"
   },
   {
    "id": "34da55126e4ff5c4",
@@ -5655,7 +6729,100 @@
    "originalTitle": "A csaló hirdetések miatt jöhet az újabb Meta-bírság",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-04T11:08:36.980Z"
+   "fetchedAt": "2026-12-04T11:08:36.980Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "EU may fine Meta over deceptive ads",
+     "hu": "Az EU újabb bírságot mérhet ki a Meta-ra a megtévesztő hirdetések miatt"
+    },
+    "lede": {
+     "en": "The European Commission says Meta failed to assess risks from fraudulent ads and could face another fine.",
+     "hu": "Az Európai Bizottság szerint a Meta nem mérte fel megfelelően a csaló hirdetések kockázatait, és újabb bírságra számíthat."
+    },
+    "facts": {
+     "en": [
+      "The European Commission issued a preliminary position on Meta's ad practices.",
+      "It states the company did not properly assess risks from fraudulent advertisements.",
+      "The Commission indicates a further penalty may be imposed."
+     ],
+     "hu": [
+      "Az Európai Bizottság előzetes álláspontot nyújtott be a Meta hirdetési gyakorlatáról.",
+      "Azt állítja, hogy a cég nem mérte fel megfelelően a csaló hirdetésekből eredő kockázatokat.",
+      "A Bizottság jelzi, hogy újabb bírságra számíthat a Meta."
+     ]
+    },
+    "brief": {
+     "en": [
+      "EU Commission says Meta ignored ad fraud risk.",
+      "Preliminary stance suggests possible additional fine.",
+      "Meta may need to improve ad monitoring to avoid penalties."
+     ],
+     "hu": [
+      "Az EU Bizottság szerint a Meta figyelmen kívül hagyta a hirdetési csalás kockázatát.",
+      "Az előzetes álláspont újabb bírságra utal.",
+      "A Meta-nak javítania kell a hirdetés-ellenőrzést a szankciók elkerülése érdekében."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "A fine would pressure other platforms to strengthen ad fraud detection, raising compliance costs.",
+       "hu": "Egy bírság nyomást gyakorolna más platformokra, hogy szigorítsák a hirdetési csalás elleni ellenőrzést, növelve a megfelelési költségeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Higher regulatory penalties could affect Meta's earnings and investor sentiment in the near term.",
+       "hu": "A szigorúbb szabályozási bírságok rövid távon befolyásolhatják a Meta eredményeit és a befektetői hangulatot."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Improved ad screening may reduce exposure to scams, enhancing user trust.",
+       "hu": "A jobb hirdetés-szűrés csökkentheti a felhasználók csalásnak való kitettségét, növelve a bizalmat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "EU action could set a precedent for stricter ad‑fraud rules worldwide.",
+       "hu": "Az EU lépése precedenst teremthet a globális hirdetési csalás elleni szigorúbb szabályozásra."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Commission's preliminary stance that Meta did not assess ad‑fraud risk and may face another fine.",
+     "hu": "Az Európai Bizottság előzetes álláspontja alapján, miszerint a Meta nem mérte fel a hirdetési csalás kockázatát és újabb bírságra számíthat."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:03:14.899Z"
+   },
+   "hidden": false
   },
   {
    "id": "2f96fe5180bcb7eb",
@@ -8102,7 +9269,100 @@
    "originalTitle": "The Download: A renewables power couple and encryption alarm bells",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
+   "fetchedAt": "2026-12-03T21:46:05.642Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Big Tech and NSA push urgent encryption upgrade",
+     "hu": "Nagy technológiai cégek és az NSA sürgetik a titkosítás frissítését"
+    },
+    "lede": {
+     "en": "Eight major firms and the NSA warned of new encryption weaknesses and urged immediate upgrades.",
+     "hu": "Nyolc nagy cég és az NSA új titkosítási gyengeségekről figyelmeztetett, és azonnali frissítést sürgetett."
+    },
+    "facts": {
+     "en": [
+      "The NSA said AI labs have privately flagged new encryption weaknesses.",
+      "Eight firms, including Apple and Google, co‑signed a warning about the risk.",
+      "Officials claim there is no immediate widespread threat."
+     ],
+     "hu": [
+      "Az NSA szerint az AI laborok új titkosítási gyengeségeket jeleztek.",
+      "Nyolc cég, köztük az Apple és a Google, közös figyelmeztetést adott ki.",
+      "A hatóságok szerint nincs azonnali, széles körű fenyegetés."
+     ]
+    },
+    "brief": {
+     "en": [
+      "NSA and major tech firms warn of AI‑related encryption flaws.",
+      "They call for urgent upgrades to post‑quantum standards.",
+      "Officials say the threat is not yet widespread."
+     ],
+     "hu": [
+      "Az NSA és nagy technológiai cégek AI‑kapcsolatú titkosítási hibákat jelentenek.",
+      "Azonnali frissítést kérnek a poszt‑kvantum szabványokra.",
+      "A hatóságok szerint a veszély még nem általános."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Technológiai ipar"
+      },
+      "text": {
+       "en": "Companies will need to invest quickly in post‑quantum cryptography, increasing R&D costs and product redesigns.",
+       "hu": "A cégeknek gyorsan be kell vezetniük a poszt‑kvantum kriptográfiát, ami növeli a K+F költségeket és a termékek átalakítását."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users / Security",
+       "hu": "Felhasználók / Biztonság"
+      },
+      "text": {
+       "en": "If upgrades lag, users could face exposure of emails, web traffic and crypto wallets to future attacks.",
+       "hu": "Ha a frissítések késnek, a felhasználók e‑mailjei, webforgalma és kriptotárcái veszélybe kerülhetnek a jövőbeli támadásoktól."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Increased spending on encryption may boost security‑software vendors while raising costs for digital services.",
+       "hu": "A titkosításra fordított kiadások növekedése előnyös lehet a biztonsági szoftvergyártók számára, de megemeli a digitális szolgáltatások költségét."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "Governments may adopt stricter encryption standards, influencing international data‑flow agreements.",
+       "hu": "A kormányok szigorúbb titkosítási szabványokat vezethetnek be, ami befolyásolja a nemzetközi adatáramlási megállapodásokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the newsletter items about the NSA, eight tech firms’ warning and the quoted urgency for post‑quantum encryption upgrades.",
+     "hu": "Az NSA, a nyolc technológiai cég figyelmeztetése és a poszt‑kvantum titkosítás sürgetéséről szóló idézet alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-06T11:03:41.690Z"
+   },
+   "hidden": false
   },
   {
    "id": "82d0f03374aedced",
@@ -9318,176 +10578,6 @@
    "url": "https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "publishedAt": "2026-12-02T17:19:00.000Z",
    "originalTitle": "CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "4c04acaa173bba9c",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/360/20261202_ai8-munkaeropiac-allaskereses-hr-ai-trukkok-cv-munkaadok",
-   "publishedAt": "2026-12-02T17:15:00.000Z",
-   "originalTitle": "A hagyományos módszerek reneszánsza jöhet az álláskeresésben",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "3aa799c8f886ba7c",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-   "publishedAt": "2026-12-02T17:05:18.000Z",
-   "originalTitle": "How new materials can beat copper for internal chip wiring",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "6640ff94667cca67",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
-   "publishedAt": "2026-12-02T17:03:00.000Z",
-   "originalTitle": "Hasznos karácsonyi ajándék otthonra: háztartási gépek, amik megkönnyítik a mindennapokat",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "052f92aff83058d7",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-   "publishedAt": "2026-12-02T17:01:00.000Z",
-   "originalTitle": "How renewables can work together for cheaper power",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "1920ce7423a90bc2",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
-   "publishedAt": "2026-12-02T17:00:00.000Z",
-   "originalTitle": "The Energy Department Wants to Fund the Most Out-There New Ideas for Power It Can Find",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "a2e5571b7e523f59",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Patentstreit-Anker-darf-diverse-kabellose-Ladegeraete-nicht-mehr-verkaufen-11546791.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T16:54:00.000Z",
-   "originalTitle": "Philips siegt vor Gericht: Anker-Ladegeräte aus dem Handel",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "4c6ba66dbff23b5b",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-   "publishedAt": "2026-12-02T16:53:30.000Z",
-   "originalTitle": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "1cb488291f0b2914",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-   "publishedAt": "2026-12-02T16:32:33.000Z",
-   "originalTitle": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "8e26602260b151a3",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T16:20:00.000Z",
-   "originalTitle": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "11c5749e6a29858d",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-02T16:12:07.000Z",
-   "originalTitle": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "3bc4988bf6325308",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261202_orosz-kozossegi-oldal-app-store-haziallat-appnak-alcazva",
-   "publishedAt": "2026-12-02T16:03:00.000Z",
-   "originalTitle": "Az orosz gógyi: háziállat-appnak álcázták a kitiltott VK közösségi oldalt az App Store-ban",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "59188629b3705732",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T15:59:00.000Z",
-   "originalTitle": "Intel bestätigt: Core Ultra 4000 „erscheint bald“",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "0ab18a9bd65be733",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Signature-27-Motorolas-guenstigere-Variante-kommt-mit-deutlich-kleinerem-Akku-11546515.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T15:33:00.000Z",
-   "originalTitle": "Signature 27: Motorolas günstigere Variante kommt mit deutlich kleinerem Akku",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "39ece487810640f3",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T15:13:00.000Z",
-   "originalTitle": "OLED-Monitore: Neue Displays im Jahr 2027",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "db1bc1eeb6f802a4",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/HU-Plakette-Fuehrerschein-Euro-7-Das-aendert-sich-2027-fuer-Autofahrer-11546398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T15:07:00.000Z",
-   "originalTitle": "Umtauschfrist für Führerscheine, Batteriepass, Euro 7: Diese Fristen gelten 2027",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "ae49fec48bf9346d",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261202_google-kereso-mesterseges-intelligencia-ugynok-kepessegek",
-   "publishedAt": "2026-12-02T15:03:00.000Z",
-   "originalTitle": "Felejtse el az eddig ismert Google keresőt, valami egészen más jöhet helyette 2027-ben",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-03T21:46:05.642Z"
-  },
-  {
-   "id": "399efb0dda80f316",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testbericht/saugroboter-ecovacs-t90s-pro-omni-im-test-faehrt-leise-redet-viel/g25tbsw?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-02T15:01:00.000Z",
-   "originalTitle": "Saugroboter Ecovacs T90S Pro Omni im Test: fährt leise, redet viel",
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-03T21:46:05.642Z"
