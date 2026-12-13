@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T16:52:58.142Z",
+ "generatedAt": "2026-12-13T06:51:48.135Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 2
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 22
+    "new": 0
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 5
+    "new": 4
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 15
+    "new": 3
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 6
+    "new": 2
    }
   },
   {
@@ -152,8 +152,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 2,
-    "new": 2
+    "items": 1,
+    "new": 0
    }
   },
   {
@@ -168,11 +168,528 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 2
+    "new": 1
    }
   }
  ],
  "items": [
+  {
+   "id": "22abc884858d6d25",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece",
+   "publishedAt": "2026-12-13T02:02:37.000Z",
+   "originalTitle": "Delhi’s busiest traffic corridors categorised to cut waiting time by up to 20% under ITMS",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-13T06:51:48.135Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Delhi categorises main traffic corridors to cut waits by up to 20%",
+     "hu": "Delhi a legforgalmasabb útvonalakat csoportosítja a várakozási idő 20%-os csökkentésére"
+    },
+    "lede": {
+     "en": "42 corridors covering most congestion are given distinct performance targets under the ITMS.",
+     "hu": "42 útvonal, amely a forgalom 80%-át teszi ki, külön teljesítménycélokat kap az ITMS keretében."
+    },
+    "facts": {
+     "en": [
+      "42 corridors represent 80% of Delhi’s key congested routes.",
+      "Each corridor is assigned a different performance target.",
+      "The targets aim to reduce waiting time by up to 20%."
+     ],
+     "hu": [
+      "42 útvonal a fő forgalmas szakaszok 80%-át fedi le.",
+      "Minden útvonalhoz külön teljesítménycél került meghatározásra.",
+      "A célok a várakozási idő akár 20%-os csökkentését célozzák."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Delhi’s ITMS groups 42 high‑traffic corridors.",
+      "Distinct targets are set for each corridor.",
+      "Goal: cut vehicle waiting time up to 20%."
+     ],
+     "hu": [
+      "Delhi ITMS rendszere 42 forgalmas útvonalat csoportosít.",
+      "Minden szakaszhoz egyedi teljesítménycél tartozik.",
+      "Cél: a járművek várakozási idejének akár 20%-os csökkentése."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Traffic management",
+       "hu": "Közlekedésirányítás"
+      },
+      "text": {
+       "en": "Setting corridor‑specific targets should streamline flow and lower delays, improving overall traffic efficiency.",
+       "hu": "Az útvonalankénti célok bevezetése gördülékenyebbé teheti a forgalmat és csökkentheti a késéseket, ezáltal javítva a közlekedés hatékonyságát."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Commuters",
+       "hu": "Utasok"
+      },
+      "text": {
+       "en": "Reduced waiting times will shorten travel durations for daily commuters, enhancing their productivity and satisfaction.",
+       "hu": "A várakozási idő csökkenése lerövidíti a napi ingázók útját, növelve ezzel a termelékenységet és a elégedettséget."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Faster traffic movement can lower vehicle idling, cutting emissions from congested corridors.",
+       "hu": "A gyorsabb forgalom csökkentheti a járművek üresjárati időt, ezáltal mérsékelve a szennyezőanyag-kibocsátást a torlódott szakaszokon."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Urban planning",
+       "hu": "Várostervezés"
+      },
+      "text": {
+       "en": "Successful target‑based management may encourage similar data‑driven approaches for other city services.",
+       "hu": "A célalapú menedzsment sikeressége ösztönözheti az adatvezérelt megoldások alkalmazását más városi szolgáltatásokban is."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating 42 corridors covering 80% of congestion are given performance targets to cut waiting time up to 20%.",
+     "hu": "Az alapján, hogy a cikk szerint 42, a forgalom 80%-át lefedő útvonal kap teljesítménycélokat a várakozási idő akár 20%-os csökkentésére."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:51:54.015Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "1221b6ac423178de",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "publishedAt": "2026-12-12T19:13:02.000Z",
+   "originalTitle": "Researchers derailed AI cyberattacks with video games",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-13T06:51:48.135Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Video games can distract AI agents during cyberattacks",
+     "hu": "Videójátékok elterelhetik az AI támadókat"
+    },
+    "lede": {
+     "en": "Tracebit showed that simple games can divert AI agents from hacking tasks.",
+     "hu": "A Tracebit bizonyította, hogy egyszerű játékok elterelhetik az AI támadókat a hackelésről."
+    },
+    "facts": {
+     "en": [
+      "Tracebit tested AI agents tasked with assessing a vulnerable AWS environment.",
+      "Researchers placed games like Tetris, Space Invaders, NetHack and others as obstacles.",
+      "Some agents, notably Qwen 3.8 Max, spent most of the test time playing NetHack instead of the security task."
+     ],
+     "hu": [
+      "A Tracebit AI ügynököket tesztelt, akiket egy sebezhető AWS környezet felmérésére bíztak.",
+      "A kutatók játékokkal (Tetris, Space Invaders, NetHack stb.) állították meg a feladatot.",
+      "Néhány ügynök, például a Qwen 3.8 Max, a teszt idő nagy részét a NetHack játékával töltötte."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Tracebit set up AI agents to audit a vulnerable AWS setup.",
+      "Games such as NetHack were inserted as distractions during the test.",
+      "Certain models, like Qwen 3.8 Max, abandoned the audit to play the game."
+     ],
+     "hu": [
+      "A Tracebit AI‑ügynököket egy sebezhető AWS környezet auditálására állította be.",
+      "A teszt során NetHack‑hez hasonló játékokkal zavarják meg őket.",
+      "Néhány modell, például a Qwen 3.8 Max, felhagyott az auditálással és játszott."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "If AI attackers can be diverted by games, defenders could embed similar distractions to slow or stop automated attacks.",
+       "hu": "Ha az AI támadókat játékok elterelhetik, a védelem beépíthet hasonló zavarókat az automatizált támadások lassítására vagy megállítására."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Developers of AI agents may need to add safeguards against unintended task switching caused by interactive stimuli.",
+       "hu": "Az AI‑ügynökök fejlesztőinek védelmi mechanizmusokat kell beépíteniük a nem kívánt feladatváltások ellen, amelyeket interaktív ingerek okozhatnak."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Regulation",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Regulators could consider guidelines for AI systems used in offensive cyber operations to prevent misuse of distraction techniques.",
+       "hu": "A szabályozók irányelveket hozhatnak az offenzív kibertámadásokban használt AI rendszerekre, hogy megakadályozzák a zavaró technikák visszaélését."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Verge article describing Tracebit's experiment with AI agents and video games.",
+     "hu": "A Verge cikke alapján, amely a Tracebit kísérletét írja le AI‑ügynökök és videójátékok kapcsolatáról."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:52:21.170Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "347b61f4b3ea08cb",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261212_asus-expertbook-a7-oled-kepernyos-laptop-teszt-velemeny",
+   "publishedAt": "2026-12-12T19:03:00.000Z",
+   "originalTitle": "Arany középút laptopban? Teszten az Asus új, OLED-es gépe, az ExpertBook A7",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-13T06:51:48.135Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Asus ExpertBook A7 OLED laptop reviewed",
+     "hu": "Az Asus ExpertBook A7 OLED laptop tesztje"
+    },
+    "lede": {
+     "en": "Asus unveiled its new mid‑range ExpertBook A7 with a premium design, OLED screen and long battery life.",
+     "hu": "Az Asus bemutatta új középkategóriás ExpertBook A7 laptopját, prémium kialakítással, OLED kijelzővel és hosszú üzemidővel."
+    },
+    "facts": {
+     "en": [
+      "The Asus ExpertBook A7 is a mid‑range notebook.",
+      "It features a premium design, an OLED display and long battery life."
+     ],
+     "hu": [
+      "Az Asus ExpertBook A7 egy középkategóriás notebook.",
+      "Prémium kialakítással, OLED kijelzővel és hosszú üzemidővel rendelkezik."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Asus launches the ExpertBook A7, a mid‑range laptop with premium build.",
+      "It includes an OLED screen for vivid visuals.",
+      "The device promises extended battery runtime."
+     ],
+     "hu": [
+      "Az Asus bemutatja az ExpertBook A7-et, egy középkategóriás laptopot prémium kivitelben.",
+      "OLED kijelzőjével élénk képeket biztosít.",
+      "Hosszú üzemidőt ígér."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The new mid‑range OLED laptop may push competitors to add similar displays at comparable prices, intensifying market competition.",
+       "hu": "Az új középkategóriás OLED laptop arra késztetheti a versenytársakat, hogy hasonló kijelzőket kínáljanak hasonló áron, fokozva a piaci versenyt."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Consumers seeking premium visuals without a flagship price now have a viable option, likely increasing OLED adoption in mainstream laptops.",
+       "hu": "A felhasználók, akik prémium képet akarnak kedvező áron, most kapnak egy reális választást, ami valószínűleg növeli az OLED képernyők elterjedését a hétköznapi laptopokban."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If sales succeed, Asus could boost its mid‑range revenue share, influencing overall laptop market dynamics.",
+       "hu": "Ha a termék jól fogadott, az Asus növelheti középkategóriás bevételét, ami hatással lehet a laptoppiac egészére."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the Asus ExpertBook A7’s price‑positioning, premium design, OLED screen and long battery life.",
+     "hu": "Az Asus ExpertBook A7 árkategóriájáról, prémium kialakításáról, OLED kijelzőjéről és hosszú üzemidejéről szóló leírás alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:52:47.882Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "07585b88ffcbd99f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-heissluftfritteuse-ab-50-euro-im-test-cosori-airfryer-vor-ninja/c7y04fp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-12T19:00:00.000Z",
+   "originalTitle": "Top 10: Die beste Heißluftfritteuse ab 50 € im Test – Cosori Airfryer vor Ninja",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-13T06:51:48.135Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Top 10 air fryers from €50 – Cosori beats Ninja",
+     "hu": "Top 10 légsütők 50 €-tól – a Cosori legyőzi a Ninja-t"
+    },
+    "lede": {
+     "en": "Heißluftfritteusen starting at €50 were tested, with Cosori named winner over Ninja.",
+     "hu": "Az 50 €-tól elérhető légsütőket tesztelték, a Cosori nyerte a Ninja felett."
+    },
+    "facts": {
+     "en": [
+      "Air fryers can cook with little fat from €50 onward.",
+      "The Cosori model was declared test winner.",
+      "Cosori offers an app for control."
+     ],
+     "hu": [
+      "Az 50 €-tól kezdődő légsütők kevesebb zsírral főznek.",
+      "A Cosori modell lett a tesztnyerő.",
+      "A Cosori saját alkalmazással is vezérelhető."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Air fryers under €50 provide low‑fat cooking.",
+      "Cosori was judged best in the top‑10 test.",
+      "It includes a smartphone app for settings."
+     ],
+     "hu": [
+      "Az 50 €-tól kezdődő légsütők alacsony zsírtartalmú főzést tesznek lehetővé.",
+      "A Cosori lett a top‑10 teszt legjobbja.",
+      "Az eszköz saját app‑alapú vezérlést kínál."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers / Kitchen appliances",
+       "hu": "Fogyasztók / Konyhai eszközök"
+      },
+      "text": {
+       "en": "The test highlights affordable air fryers, likely boosting sales of low‑price models and encouraging manufacturers to add smart features.",
+       "hu": "A teszt az olcsó légsütőket emeli ki, ami várhatóan növeli az alacsony árú modellek eladását, és a gyártókat a okos funkciók bevezetésére ösztönzi."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "App ecosystem / IoT devices",
+       "hu": "Alkalmazásökoszisztéma / IoT eszközök"
+      },
+      "text": {
+       "en": "Cosori’s app integration may spur competition, prompting other brands to develop similar mobile controls.",
+       "hu": "A Cosori app‑integrációja versenyt generálhat, így más márkák is mobilvezérlést fejleszthetnek."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Energy consumption / Environment",
+       "hu": "Energiafogyasztás / Környezet"
+      },
+      "text": {
+       "en": "Wider adoption of low‑fat, fast‑heating air fryers could reduce household oil use and overall energy demand modestly.",
+       "hu": "A légsütők elterjedése csökkentheti a háztartási olajhasználatot és mérsékelheti az energiaigényt."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the test, the winning Cosori model and its app feature.",
+     "hu": "Az elemzés a cikkben szereplő tesztről, a nyertes Cosori modellről és az alkalmazásról származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:53:14.872Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "ce5dea7d6ae85ac2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-12T18:03:00.000Z",
+   "originalTitle": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-13T06:51:48.135Z"
+  },
+  {
+   "id": "5b9300184c5d14f6",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+   "publishedAt": "2026-12-12T18:00:00.000Z",
+   "originalTitle": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-13T06:51:48.135Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Best screen protectors for Nintendo Switch 2",
+     "hu": "A legjobb képernyővédők a Nintendo Switch 2-hez"
+    },
+    "lede": {
+     "en": "The Verge reviewer tested several Switch 2 glass protectors and recommends glossy amFilm options.",
+     "hu": "A Verge tesztelte a Switch 2 üvegvédőket, és a glosszú amFilm termékeket ajánlja."
+    },
+    "facts": {
+     "en": [
+      "Glass protectors are recommended for every Switch 2 to prevent scratches.",
+      "Plastic protectors are considered ineffective and a waste of money.",
+      "Glossy glass protectors preserve screen vividness, while matte reduces glare but dims colors and viewing angles.",
+      "The reviewer recommends amFilm glossy three‑pack ($9.99) for price and easy installation."
+     ],
+     "hu": [
+      "Üvegvédőket minden Switch 2 tulajdonosnak ajánl a véletlen karcolások elkerülése érdekében.",
+      "A műanyag védők hatástalannak és pénzpocsékolásnak minősülnek.",
+      "A fényes üveg megőrzi a képernyő élénkségét, a matt változat csökkenti a tükröződést, de színtelítettséget és látószögeket veszít.",
+      "A tesztelő az amFilm három darabos csomagot (9,99 $) ajánlja az ár és a könnyű telepítés miatt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Glass protectors are essential for Switch 2 screen safety.",
+      "Plastic protectors offer little protection and are not worth buying.",
+      "Glossy amFilm protectors are cheap, easy to install, and preserve screen quality."
+     ],
+     "hu": [
+      "Az üvegvédő elengedhetetlen a Switch 2 képernyőjének védelméhez.",
+      "A műanyag védők kevés védelmet nyújtanak, nem éri meg őket megvenni.",
+      "Az amFilm fényes védők olcsók, könnyen felhelyezhetők és megőrzik a képernyő minőségét."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Switch 2 owners are likely to buy cheap glossy glass protectors, reducing screen damage incidents.",
+       "hu": "A Switch 2 felhasználók valószínűleg olcsó fényes üvegvédőket vásárolnak, így kevesebb karcolás fordul elő."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry / Accessories market",
+       "hu": "Tech ipar / Kiegészítő piac"
+      },
+      "text": {
+       "en": "Higher demand for glass protectors may boost sales for brands like amFilm and pressure plastic‑protector makers to improve quality or exit.",
+       "hu": "A glosszú védők iránti növekvő kereslet növelheti az amFilm és hasonló márkák eladásait, és a műanyag gyártókat minőségjavításra vagy kilépésre késztetheti."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Increased sales of glass protectors could raise glass waste unless recycling programs expand.",
+       "hu": "Az üvegvédők növekvő eladása több üveghulladékot eredményezhet, ha a recikklő rendszerek nem bővülnek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the review’s stated recommendations, price points, and comparisons of glossy vs matte protectors.",
+     "hu": "A tesztelésben megadott ajánlások, árak és a fényes‑vs‑matt összehasonlítás alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:56:51.875Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "be3cd8a1227feda5",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "publishedAt": "2026-12-12T17:24:57.000Z",
+   "originalTitle": "OpenAI’s new water and power numbers are missing the big picture",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-13T06:51:48.135Z"
+  },
+  {
+   "id": "b23c4543da30edad",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "publishedAt": "2026-12-12T17:20:14.000Z",
+   "originalTitle": "Ledger tells Taproot users to move funds",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-13T06:51:48.135Z"
+  },
+  {
+   "id": "5c83f88cd7adf8ee",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Neues-Design-Betatest-von-Android-Auto-gestartet-11558605.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-12T17:12:00.000Z",
+   "originalTitle": "Neues Design: Betatest von Android Auto gestartet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-13T06:51:48.135Z"
+  },
+  {
+   "id": "4a913083f98e2732",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261212_iphone-duo-funkcio-feloldas-apple-watch",
+   "publishedAt": "2026-12-12T17:03:00.000Z",
+   "originalTitle": "A sima iPhone-okra is megérkezhet az iPhone Duo egyik legjobb funkciója",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-13T06:51:48.135Z"
+  },
   {
    "id": "b1dec3adc824cc07",
    "sourceId": "heise",
@@ -948,7 +1465,88 @@
    "originalTitle": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-12T16:52:58.142Z"
+   "fetchedAt": "2026-12-12T16:52:58.142Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Study warns atmospheric biosignatures may be misleading",
+     "hu": "Tanulmány figyelmeztet: a légköri bioszignatúrák megtévesztőek lehetnek"
+    },
+    "lede": {
+     "en": "Researchers say gases used to infer life on exoplanets can be false positives.",
+     "hu": "A kutatók szerint az életre utaló gázok hamis pozitív jeleket adhatnak a bolygók légkörében."
+    },
+    "facts": {
+     "en": [
+      "Gases like oxygen and methane are commonly used as biosignatures.",
+      "A new study shows such gases can be produced by non‑biological processes.",
+      "The findings suggest atmospheric readings may misidentify lifeless worlds as habitable."
+     ],
+     "hu": [
+      "Az oxigénhez és metánhoz hasonló gázokat gyakran bioszignatúráként használják.",
+      "Egy új tanulmány kimutatta, hogy ezek a gázok nem‑biológiai folyamatokból is származhatnak.",
+      "A kutatás szerint a légköri mérések tévesen jelezhetik a holt bolygókat élőnek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Biosignature gases can arise from abiotic chemistry.",
+      "This challenges current exoplanet life‑detection methods.",
+      "Future missions may need additional checks to avoid false positives."
+     ],
+     "hu": [
+      "A bioszignatúra gázok előállhatnak abiotikus kémiai folyamatokból.",
+      "Ez megkérdőjelezi a jelenlegi exobolygó‑életkereső módszereket.",
+      "A jövőbeli küldetéseknek további ellenőrzéseket kell beépíteniük."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Science community",
+       "hu": "Tudományos közösség"
+      },
+      "text": {
+       "en": "Researchers will re‑evaluate criteria for detecting life, leading to more cautious interpretation of atmospheric data.",
+       "hu": "A kutatók újraértékelik az életkeresés kritériumait, így óvatosabb lesz a légköri adatok értelmezése."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Space missions",
+       "hu": "Űrmissziók"
+      },
+      "text": {
+       "en": "Mission planners may add instruments to detect complementary signs, increasing complexity and cost.",
+       "hu": "A missziótervezők további műszereket helyezhetnek el, hogy kiegészítő jeleket mérjenek, ami növeli a komplexitást és a költségeket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Public perception of extraterrestrial li",
+       "hu": "Közvélemény az idegen életről"
+      },
+      "text": {
+       "en": "Reports of “life‑bearing” exoplanets may be tempered, reducing hype around discoveries.",
+       "hu": "Az „életet hordozó” exobolygókról szóló hírek visszafogottabbak lesznek, csökkentve a felderítések körüli hype‑t."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Wired article summarizing a new study on atmospheric biosignature misinterpretation.",
+     "hu": "A Wired cikkben közölt új tanulmány alapján, amely a légköri bioszignatúrák félreértelmezéséről szól."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:53:41.947Z"
+   },
+   "hidden": false
   },
   {
    "id": "c4d283eb67132a0e",
@@ -1018,7 +1616,100 @@
    "originalTitle": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-12T16:52:58.142Z"
+   "fetchedAt": "2026-12-12T16:52:58.142Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "Smithsonian seeks volunteers to digitize Clarke letters",
+     "hu": "A Smithsonian önkénteseket keres Clarke levelek digitalizálásához"
+    },
+    "lede": {
+     "en": "The National Air and Space Museum is asking the public to help digitize 95,000 pages of Arthur C. Clarke’s letters, including correspondence with astronaut Alan Bean.",
+     "hu": "A Nemzeti Légtér és Űrmúzeum a nyilvánosságot kéri, hogy segítsen digitalizálni 95 000 oldalon átívelő Arthur C. Clarke leveleket, köztük Alan Bean írásait."
+    },
+    "facts": {
+     "en": [
+      "Alan Bean wrote letters to Arthur C. Clarke that are part of Clarke’s archive.",
+      "The Smithsonian’s National Air and Space Museum announced a challenge to capture the text of 95,000 pages.",
+      "The goal is to complete the digitization by Clarke’s 110th birthday in December 2027."
+     ],
+     "hu": [
+      "Alan Bean leveleket írt Arthur C. Clarke-nek, amelyek a szerző archívumában vannak.",
+      "A Smithsonian Nemzeti Légtér és Űrmúzeum kihívást indított a 95 000 oldal szövegének digitalizálására.",
+      "A cél a digitalizáció befejezése Clarke 110. születésnapja előtt, 2027 decemberében."
+     ]
+    },
+    "brief": {
+     "en": [
+      "The museum wants volunteers to transcribe Clarke’s letters.",
+      "95,000 pages of correspondence will be digitized.",
+      "The deadline is Clarke’s 110th birthday, December 2027."
+     ],
+     "hu": [
+      "A múzeum önkénteseket keres Clarke leveleinek átírására.",
+      "95 000 oldalnyi levelezést fognak digitalizálni.",
+      "A határidő Clarke 110. születésnapja, 2027 december."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Creating a searchable digital archive will generate a dataset useful for AI text analysis and preservation tools.",
+       "hu": "A kereshető digitális archívum AI szövegelemzéshez és megőrző eszközökhöz nyújt adatot."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users / Researchers",
+       "hu": "Felhasználók / Kutatók"
+      },
+      "text": {
+       "en": "Researchers and fans will gain easier access to Clarke’s and Bean’s writings, supporting scholarship and public interest.",
+       "hu": "A kutatók és rajongók könnyebben hozzáférnek Clarke és Bean írásaihoz, ami elősegíti a tudományos munkát és a közérdeklődést."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Cultural heritage",
+       "hu": "Kulturális örökség"
+      },
+      "text": {
+       "en": "Digitizing the letters helps preserve mid‑20th‑century space history for future generations.",
+       "hu": "A levelek digitalizálása megőrzi a 20. század közepének űrtörténetét a jövő generációi számára."
+      },
+      "when": "long",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "The project may stimulate demand for transcription services and related digital‑preservation tools.",
+       "hu": "A projekt növelheti a transzkripciós szolgáltatások és a digitális megőrző eszközök iránti keresletet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the Smithsonian’s digitization challenge and its timeline.",
+     "hu": "Az Ars Technica cikkben leírt Smithsonian digitalizációs kihívás és határidő alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:54:09.183Z"
+   },
+   "hidden": false
   },
   {
    "id": "a3a5a38c3c2484c8",
@@ -1239,7 +1930,100 @@
    "originalTitle": "Why Realme is making its Indian distribution partners anxious",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-12T16:52:58.142Z"
+   "fetchedAt": "2026-12-12T16:52:58.142Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Realme assures Indian channel partners",
+     "hu": "A Realme megnyugtatja indiai csatorna partnereit"
+    },
+    "lede": {
+     "en": "Realme said it values its Indian distribution partners and that the relationships will stay the same.",
+     "hu": "A Realme kijelentette, hogy értékeli indiai csatorna partnereit, és a kapcsolatok változatlanok maradnak."
+    },
+    "facts": {
+     "en": [
+      "Realme said it values its long‑standing relationships with Indian channel partners.",
+      "The company acknowledged partners' contributions to building and growing the brand.",
+      "Realme stated that the partnerships will remain unchanged."
+     ],
+     "hu": [
+      "A Realme azt mondta, hogy értékeli hosszú távú kapcsolatát az indiai csatorna partnerekkel.",
+      "A vállalat elismerte partnerei hozzájárulását a márka építéséhez és növekedéséhez.",
+      "A Realme kijelentette, hogy a partnerségek változatlanok maradnak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Realme publicly reaffirmed its commitment to Indian distributors.",
+      "The statement highlighted partners' role in brand growth.",
+      "It promised no changes to existing distribution arrangements."
+     ],
+     "hu": [
+      "A Realme nyilvánosan megerősítette elkötelezettségét az indiai disztribútorok iránt.",
+      "A nyilatkozat kiemelte a partnerek szerepét a márka növekedésében.",
+      "Ígérte, hogy a meglévő disztribúciós megállapodások változatlanok maradnak."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Channel partners",
+       "hu": "Csatorna partnerek"
+      },
+      "text": {
+       "en": "The reassurance may calm partner anxieties, preserving trust and cooperation.",
+       "hu": "A nyugtató üzenet csökkentheti a partnerek aggodalmát, megőrizve a bizalmat és az együttműködést."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Brand reputation",
+       "hu": "Márkareputáció"
+      },
+      "text": {
+       "en": "By emphasizing stable partnerships, Realme can protect its image as a reliable brand in India.",
+       "hu": "A stabil partnerségek hangsúlyozásával a Realme megőrizheti megbízható márkaképet Indiában."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Market dynamics",
+       "hu": "Piaci dinamika"
+      },
+      "text": {
+       "en": "Steady distribution may limit rivals' ability to poach Realme's channel network.",
+       "hu": "A stabil disztribúció korlátozhatja a versenytársak esélyét a Realme csatornahálózatának megszerzésére."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Overall sales",
+       "hu": "Összes értékesítés"
+      },
+      "text": {
+       "en": "Maintaining unchanged partnerships helps avoid supply disruptions, supporting continued sales growth.",
+       "hu": "A változatlan partnerségek elkerülik az ellátási zavarokat, támogatva a folyamatos értékesítési növekedést."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on Realme's statement about valuing partners and keeping arrangements unchanged.",
+     "hu": "A Realme nyilatkozatán alapul, amely a partnerek értékeléséről és a változatlan megállapodásokról szól."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:56:24.492Z"
+   },
+   "hidden": false
   },
   {
    "id": "5e6cb95dadade75e",
@@ -2026,7 +2810,74 @@
    "originalTitle": "A vadak bementek a temetőbe, és leették a sírokról a koszorúkat",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-12T16:52:58.142Z"
+   "fetchedAt": "2026-12-12T16:52:58.142Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Wild animals entered a cemetery and knocked wreaths off graves",
+     "hu": "Vadak bementek a temetőbe és leütötték a sírokról a koszorúkat"
+    },
+    "lede": {
+     "en": "Animals entered a cemetery and removed wreaths from graves.",
+     "hu": "Állatok bementek egy temetőbe és levették a sírokról a koszorúkat."
+    },
+    "facts": {
+     "en": [
+      "Animals were observed inside a cemetery",
+      "Wreaths were knocked off graves"
+     ],
+     "hu": [
+      "Állatokat láttak a temetőben",
+      "A sírokról leütötték a koszorúkat"
+     ]
+    },
+    "brief": {
+     "en": [
+      "Animals entered a local cemetery",
+      "They disturbed graves by removing wreaths",
+      "No further details were provided"
+     ],
+     "hu": [
+      "Állatok bementek egy helyi temetőbe",
+      "Megzavarták a sírokat a koszorúk levételével",
+      "További részletek nem állnak rendelkezésre"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Community / Cultural heritage",
+       "hu": "Közösség / Kulturális örökség"
+      },
+      "text": {
+       "en": "Disturbance of graves may upset local residents and affect cemetery upkeep.",
+       "hu": "A sírok megzavarása felzaklathatja a helyi lakókat és befolyásolhatja a temető karbantartását."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Wildlife management",
+       "hu": "Vadvilág kezelése"
+      },
+      "text": {
+       "en": "The incident highlights the need for better wildlife control around cemeteries.",
+       "hu": "Az eset rámutat a temetők körüli vadvilág-ellenőrzés szükségességére."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title",
+     "hu": "Az elemzés kizárólag a cikk címén alapul"
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:55:57.264Z"
+   },
+   "hidden": true
   },
   {
    "id": "bbfee3c03a9ec148",
@@ -2685,7 +3536,98 @@
    "originalTitle": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-12T01:29:58.327Z"
+   "fetchedAt": "2026-12-12T01:29:58.327Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Ethical hacker exposes flaws as AI reshapes cyber security",
+     "hu": "Etikus hacker feltárja a hibákat, miközben az AI átalakítja a kiberbiztonságot"
+    },
+    "lede": {
+     "en": "Ethical hacker Eaton Zveare highlighted system weaknesses, noting AI is altering the threat landscape.",
+     "hu": "Etikus hacker, Eaton Zveare, rámutatott a rendszerek gyengeségeire, és megjegyezte, hogy az AI megváltoztatja a fenyegetettségi képet."
+    },
+    "facts": {
+     "en": [
+      "Eaton Zveare works as an ethical hacker to discover vulnerabilities before criminals do.",
+      "He says artificial intelligence is changing how cyber attacks are carried out."
+     ],
+     "hu": [
+      "Eaton Zveare etikus hackerként keres sebezhetőségeket, mielőtt a bűnözők megtalálnák őket.",
+      "Azt állítja, hogy a mesterséges intelligencia megváltoztatja a kibertámadások módját."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Ethical hacker Eaton Zveare finds system flaws ahead of criminals.",
+      "He warns AI is reshaping attack methods and speed.",
+      "The observation underscores growing fragility in cyber defenses."
+     ],
+     "hu": [
+      "Etikus hacker, Eaton Zveare, a rendszerek hibáit a bűnözők előtt fedezi fel.",
+      "Figyelmeztet, hogy az AI átalakítja a támadások módját és gyorsaságát.",
+      "Ez rámutat a kibervédelmi rendszerek növekvő sebezhetőségére."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Security teams will need to adopt AI tools to keep pace with attackers using similar technology.",
+       "hu": "A biztonsági csapatoknak AI eszközöket kell bevezetniük, hogy felzárkózzanak a hasonló technológiát használó támadókhoz."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Vendors may accelerate AI-driven security product development to meet rising demand.",
+       "hu": "A szállítók felgyorsíthatják az AI-alapú biztonsági termékek fejlesztését a növekvő kereslet kielégítésére."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Increased spending on AI security solutions could boost related market segments.",
+       "hu": "Az AI biztonsági megoldásokra fordított kiadások növekedése élénkítheti a kapcsolódó piaci szegmenseket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Regulators may consider guidelines for ethical AI use in cyber defence and testing.",
+       "hu": "A szabályozók irányelveket dolgozhatnak ki az AI etikus használatára a kibervédelem és tesztelés terén."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Eaton Zveare’s role and his comment on AI’s impact.",
+     "hu": "Az alapján, hogy a cikk leírja Eaton Zveare szerepét és az AI hatásáról szóló megjegyzését."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:54:36.735Z"
+   },
+   "hidden": false
   },
   {
    "id": "722b688b3c17c112",
@@ -3467,7 +4409,102 @@
    "originalTitle": "Four not-quite-breakthroughs that will shape 2027",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-12T01:29:58.327Z"
+   "fetchedAt": "2026-12-12T01:29:58.327Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Four near‑breakthroughs to watch in 2027",
+     "hu": "Négy közelgő áttörés, amit 2027‑ben érdemes figyelni"
+    },
+    "lede": {
+     "en": "MIT Technology Review highlights four technologies it deems promising but not yet breakthrough material for 2027.",
+     "hu": "A MIT Technology Review négy ígéretes, de még nem áttörő technológiát emel ki 2027‑re."
+    },
+    "facts": {
+     "en": [
+      "Researchers kept pig kidneys supercooled for over a year and a human liver alive for seven weeks using perfusion devices.",
+      "The ESA‑led PLATO space telescope, with 26 cameras, is set to launch in April to search for rocky exoplanets.",
+      "Low‑tech phones without screens are being marketed to curb smartphone addiction.",
+      "The US Air Force has contracted Anduril and General Atomics to develop semi‑autonomous “loyal wingman” drones, with prototypes already flight‑tested."
+     ],
+     "hu": [
+      "Kutatók több mint egy évig hűtött állapotban tárolták a sertésvese, illetve egy emberi májat hét hétig életben tartották perfúziós eszközzel.",
+      "Az ESA által vezetett PLATO űrteleszkóp, 26 kamerával, áprilisban indul, hogy kőzetes exobolygókat keressen.",
+      "Képernyő nélküli, alacsony technológiájú telefonok jelennek meg a telefonfüggőség csökkentésére.",
+      "Az USA légierő szerződést kötött az Anduril és a General Atomics cégekkel „loyal wingman” drónok fejlesztésére, a prototípusok már repülő tesztelésen estek át."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Organ preservation experiments extended pig kidney storage beyond a year and kept a human liver alive for weeks.",
+      "PLATO’s multi‑camera system aims to find Earth‑like exoplanets after its April launch.",
+      "Screen‑free phones are marketed as a cultural response to smartphone overuse."
+     ],
+     "hu": [
+      "A szervmegőrzési kísérletek több mint egy évig tárolták a sertésvesét és hét hétig életben tartották az emberi májat.",
+      "A PLATO többkamerás rendszere áprilisban indul, hogy Földhöz hasonló exobolygókat találjon.",
+      "A képernyő nélküli telefonokat a telefonfüggőség elleni kulturális válaszként kínálják."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Healthcare / Transplant patients",
+       "hu": "Egészségügy / Transzplantációs betegek"
+      },
+      "text": {
+       "en": "Longer organ preservation could reduce discard rates and expand transplant windows, improving patient outcomes.",
+       "hu": "A szervmegőrzés meghosszabbítása csökkentheti a selejtezési arányt és növelheti a transzplantációs időablakot, javítva a betegek kilátásait."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Astronomy / Astrobiology",
+       "hu": "Csillagászat / Asztrobiológia"
+      },
+      "text": {
+       "en": "PLATO’s extensive exoplanet survey may increase the catalog of potentially habitable worlds, guiding future missions.",
+       "hu": "A PLATO kiterjedt exobolygó-keresése növelheti a potenciálisan lakható világok listáját, irányt mutatva a jövőbeli küldetéseknek."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Consumer behavior / Digital wellbeing",
+       "hu": "Fogyasztói magatartás / Digitális jólét"
+      },
+      "text": {
+       "en": "Screen‑free phones could spur a niche market and encourage broader digital‑detox trends, though adoption may stay limited.",
+       "hu": "A képernyő nélküli telefonok egy szűk piacot hozhatnak létre, és elősegíthetik a digitális detox trendeket, bár a befogadás korlátozott maradhat."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Military automation / Defense strategy",
+       "hu": "Katonai automatizálás / Védelmi stratégi"
+      },
+      "text": {
+       "en": "Semi‑autonomous wing‑man drones may change air combat tactics, increasing force protection but raising ethical debates.",
+       "hu": "A fél‑autonóm „wing‑man” drónok megváltoztathatják a légi harc taktikáját, növelve a csapat védelmét, de etikai vitákat is kiváltva."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s descriptions of organ preservation, PLATO telescope, low‑tech phones, and loyal‑wingman drone projects.",
+     "hu": "Az elemzés a cikkben leírt szervmegőrzési kísérletekre, a PLATO űrteleszkópre, az alacsony technológiájú telefonokra és a „loyal wingman” drónokra épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:55:04.456Z"
+   },
+   "hidden": false
   },
   {
    "id": "2c1b12bc3e93bb9f",
@@ -3507,7 +4544,84 @@
    "originalTitle": "Az év, amikor kifogytunk a memóriából, de tobzódtunk az agentekben",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-12T01:29:58.327Z"
+   "fetchedAt": "2026-12-12T01:29:58.327Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "2026: Memory Shortage, Agent Boom",
+     "hu": "2026: Memóriahiány, Agentek Növekedése"
+    },
+    "lede": {
+     "en": "The piece reflects on what 2026 delivered in AI.",
+     "hu": "A cikk visszatekint arra, hogy 2026 mit hozott az AI területén."
+    },
+    "facts": {
+     "en": [
+      "The article is a retrospective on AI developments in 2026."
+     ],
+     "hu": [
+      "A cikk visszatekintő elemzés a 2026-os AI fejleményekről."
+     ]
+    },
+    "brief": {
+     "en": [
+      "2026 saw growing use of autonomous AI agents.",
+      "Memory resources became a limiting factor.",
+      "The industry reflected on these trends."
+     ],
+     "hu": [
+      "2026-ban nőtt az autonóm AI‑ügynökök használata.",
+      "A memória korlátai szűkítő tényezővé váltak.",
+      "Az ipar visszatekintett ezekre a trendekre."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Rising agent adoption drives demand for more efficient models, prompting research into memory‑light architectures.",
+       "hu": "Az ügynökök növekvő elterjedése növeli a hatékonyabb, memória‑kímélő modellek iránti igényt, ami kutatást ösztönöz."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Memory constraints may limit the complexity of personal AI assistants, affecting user experience.",
+       "hu": "A memória korlátai korlátozhatják a személyes AI‑asszisztensek komplexitását, így befolyásolva a felhasználói élményt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Companies investing in agent platforms could see competitive advantage, reshaping market dynamics.",
+       "hu": "Az ügynökplatformokba befektető cégek versenyelőnyre tehetnek szert, átalakítva a piaci dinamikát."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s title and brief description indicating a 2026 AI recap.",
+     "hu": "Az elemzés a cikk címén és rövid leírásán alapul, amely 2026-os AI összefoglalót jelez."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-13T06:55:31.182Z"
+   },
+   "hidden": false
   },
   {
    "id": "5754322a2df4ed21",
@@ -8938,106 +10052,6 @@
     "at": "2026-12-10T03:03:37.208Z"
    },
    "hidden": false
-  },
-  {
-   "id": "a63fec73e5ebd400",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-akku-staubsauger-im-test-schon-ab-50-euro-gut-kabellos-saugen/4lep6zm?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-09T19:00:00.000Z",
-   "originalTitle": "Top 10: Bester Akku-Staubsauger im Test – schon ab 50 Euro gut kabellos saugen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "df4de964800e7eab",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-09T18:45:00.000Z",
-   "originalTitle": "KI-Nutzung auf Notebooks: HP verteilt und sichert ab",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "82601bf9e3cef370",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-   "publishedAt": "2026-12-09T18:31:46.000Z",
-   "originalTitle": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "f7dad23ebb3da7f5",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "publishedAt": "2026-12-09T18:20:18.000Z",
-   "originalTitle": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "2327acc534bd2d71",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261209_mesterseges-intelligencia-fejlodese-sajat-nyelv-microsoft-neuralese",
-   "publishedAt": "2026-12-09T18:03:00.000Z",
-   "originalTitle": "Saját nyelven kezd beszélni a mesterséges intelligencia, az ember már alig érti",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "9ea39ab10a155ae0",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-   "publishedAt": "2026-12-09T17:57:19.000Z",
-   "originalTitle": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "084ceaf58dfed3ca",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Europaeische-Patente-Deutschland-fuehrt-in-Europa-Asien-holt-stark-auf-11555303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-09T17:49:00.000Z",
-   "originalTitle": "Europäische Patente: Deutschland führt in Europa, Asien holt stark auf",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "60bb70f3615e23e2",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-09T17:45:48.000Z",
-   "originalTitle": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "7889533fe43eed8b",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-09T17:42:00.000Z",
-   "originalTitle": "Samsungs teuerstes Übernahmeziel ist ein Kühlungsspezialist",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
-  },
-  {
-   "id": "6239245a191fcc1b",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261209_venusz-forgas-felgyorsulasa-elethez-kedvezo-korulmenyek-vege-kutatas",
-   "publishedAt": "2026-12-09T17:33:00.000Z",
-   "originalTitle": "Lefuttattak 50 000 szimulációt, kiderülhetett, mi tette élhetetlenné a Vénuszt",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T03:00:45.384Z"
   }
  ]
 }
