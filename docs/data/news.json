@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:50:33.451Z",
+ "generatedAt": "2026-12-14T10:43:53.479Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -33,7 +33,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 0
+    "new": 1
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 5
+    "new": 1
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 7
+    "new": 1
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 0
+    "new": 3
    }
   },
   {
@@ -107,8 +107,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 153,
-    "new": 14
+    "items": 155,
+    "new": 25
    }
   },
   {
@@ -123,7 +123,7 @@
    "health": {
     "ok": true,
     "items": 22,
-    "new": 0
+    "new": 2
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 6
+    "new": 4
    }
   },
   {
@@ -153,7 +153,7 @@
    "health": {
     "ok": true,
     "items": 2,
-    "new": 2
+    "new": 1
    }
   },
   {
@@ -168,11 +168,1409 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 0
+    "new": 12
    }
   }
  ],
  "items": [
+  {
+   "id": "8df85858d7cbdabc",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+   "publishedAt": "2026-12-14T10:36:50.000Z",
+   "originalTitle": "Xbox walks back profanity suspensions over GTA 6 achievement",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Xbox reverses profanity bans tied to GTA 6 achievement",
+     "hu": "Az Xbox visszavonja a GTA 6 teljesítmény miatti trágár tiltásokat"
+    },
+    "lede": {
+     "en": "Microsoft is undoing account suspensions that were triggered by the “Tits Ass Drug Money” GTA 6 achievement.",
+     "hu": "A Microsoft visszavonja a GTA 6 „Tits Ass Drug Money” teljesítmény miatt kiadott fióktiltásokat."
+    },
+    "facts": {
+     "en": [
+      "Xbox users who earned the GTA 6 “Tits Ass Drug Money” achievement were reported for profanity.",
+      "Microsoft’s automated moderation system suspended those accounts.",
+      "The suspension was later retracted after Microsoft recognized the achievement notification was the cause."
+     ],
+     "hu": [
+      "Az Xbox felhasználók, akik megszerezték a GTA 6 „Tits Ass Drug Money” teljesítményt, trágár szavak miatt jelentették őket.",
+      "A Microsoft automatikus moderációs rendszere felfüggesztette a fiókokat.",
+      "Később a Microsoft visszavonta a felfüggesztéseket, miután rájött, hogy a teljesítmény értesítése váltott ki jelentéseket."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Xbox users earned a cheeky GTA 6 achievement titled “Tits Ass Drug Money.”",
+      "Other players reported the achievement as profanity, triggering automated suspensions.",
+      "Microsoft has now reversed those suspensions and clarified the moderation error."
+     ],
+     "hu": [
+      "Az Xbox felhasználók egy „Tits Ass Drug Money” nevű GTA 6 teljesítményt szereztek.",
+      "Más játékosok trágárként jelentették, ami automatikus felfüggesztést eredményezett.",
+      "A Microsoft visszavonta a felfüggesztéseket és tisztázta a moderációs hibát."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Reversing the bans restores access for affected gamers and reduces frustration with Xbox’s moderation.",
+       "hu": "A tiltások visszavonása helyreállítja a hozzáférést a játékosoknak, és csökkenti a frusztrációt a Xbox moderációjával kapcsolatban."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The incident highlights challenges in automated content moderation for gaming platforms, prompting tighter review processes.",
+       "hu": "Az eset rámutat az automatikus tartalommoderáció nehézségeire a játékplatformokon, ami szigorúbb felülvizsgálati folyamatokat ösztönöz."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Regulators may scrutinize how console makers handle user‑generated content and automated bans.",
+       "hu": "A szabályozók vizsgálhatják, hogyan kezelik a konzolgyártók a felhasználók által generált tartalmakat és az automatikus tiltásokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing Microsoft’s retraction of GTA 6 achievement‑related suspensions.",
+     "hu": "Az alapján, hogy a cikk a GTA 6 teljesítmény miatti Xbox felfüggesztések visszavonását írja le."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:43:58.369Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "83365b6d9cdcb25a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T10:28:00.000Z",
+   "originalTitle": "Citrix stopft Sicherheitslücken in NetScaler und SecurAccess",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Citrix releases patches for NetScaler and SecurAccess",
+     "hu": "A Citrix javítja a NetScaler és SecurAccess biztonsági réseit"
+    },
+    "lede": {
+     "en": "Citrix issued its first patch day, fixing several vulnerabilities in its products.",
+     "hu": "A Citrix első javítási napján számos biztonsági rést szünt meg termékeiben."
+    },
+    "facts": {
+     "en": [
+      "Citrix announced a patch day.",
+      "The patches address multiple security flaws in NetScaler and SecurAccess.",
+      "Some of the flaws could allow code injection."
+     ],
+     "hu": [
+      "A Citrix bejelentette a javítási napot.",
+      "A frissítések több biztonsági rést javítanak a NetScaler és a SecurAccess termékekben.",
+      "Egyes hibák kódfeltöltést tesznek lehetővé."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Citrix launched its first patch day, targeting NetScaler and SecurAccess.",
+      "Multiple vulnerabilities were fixed, including code‑injection risks.",
+      "Customers should apply the updates promptly to secure their deployments."
+     ],
+     "hu": [
+      "A Citrix elindította első javítási napját a NetScaler és SecurAccess termékekre.",
+      "Több biztonsági rés, köztük kódfeltöltési kockázat, javítva lett.",
+      "Az ügyfeleknek gyorsan telepíteniük kell a frissítéseket."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Applying the patches removes the immediate risk of code injection, protecting systems from exploitation.",
+       "hu": "A frissítések telepítése megszünteti a kódfeltöltés közvetlen kockázatát, így a rendszerek védettek a kihasználás ellen."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Demonstrating proactive patching may encourage other vendors to adopt similar security‑first schedules.",
+       "hu": "A proaktív javítás bemutatása arra ösztönözheti a többi gyártót, hogy hasonló biztonsági ütemtervet kövessenek."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Reduced exploitation risk can lower potential breach‑related costs for Citrix customers, modestly supporting market confidence.",
+       "hu": "A kihasználási kockázat csökkenése csökkentheti a biztonsági incidensekből eredő költségeket, ezáltal enyhén erősíti a piaci bizalmat."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Frequent patch days may influence regulatory expectations for timely vulnerability remediation.",
+       "hu": "A rendszeres javítási napok befolyásolhatják a szabályozók elvárásait a gyors hibajavításra."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Citrix's patch day and the fixed code‑injection vulnerabilities.",
+     "hu": "Az alapján, hogy a cikk a Citrix javítási napját és a kódfeltöltést lehetővé tevő hibák javítását közli."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:44:25.629Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "49d054b9a53babc9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Ferrari-und-Teamchef-Vasseur-trennen-sich-11559592.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T10:07:00.000Z",
+   "originalTitle": "Ferrari und Teamchef Vasseur trennen sich",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Ferrari and team boss Vasseur part ways",
+     "hu": "A Ferrari és Vasseur csapatvezető elválnak"
+    },
+    "lede": {
+     "en": "Ferrari announced the separation from team principal Fred Vasseur after nearly two decades of attempts at a championship.",
+     "hu": "A Ferrari bejelentette, hogy a közel 20 éves világbajnoki küzdelem után elválik Fred Vasseur csapatvezetőtől."
+    },
+    "facts": {
+     "en": [
+      "Ferrari has been chasing a Formula 1 world title for almost 20 years.",
+      "Fred Vasseur was the team principal during this period.",
+      "The team decided to part ways with Vasseur."
+     ],
+     "hu": [
+      "A Ferrari közel 20 éve küzd a Formula‑1 világbajnoki címért.",
+      "Fred Vasseur csapatvezetőként dolgozott ebben az időszakban.",
+      "A csapat úgy döntött, hogy elválik Vasseurrel."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Ferrari ends its 20‑year title chase without success.",
+      "Team principal Fred Vasseur is dismissed.",
+      "The Scuderia will seek new leadership to improve performance."
+     ],
+     "hu": [
+      "A Ferrari 20 éves világbajnoki küzdelme sikertelenül zárul.",
+      "Fred Vasseur csapatvezetőt elbocsátják.",
+      "A Scuderia új vezetést keres a teljesítmény javításához."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Team performance",
+       "hu": "Csapat teljesítménye"
+      },
+      "text": {
+       "en": "A change in leadership may alter strategy and car development, potentially improving race results.",
+       "hu": "A vezetőváltás módosíthatja a stratégiát és a gépfejlesztést, ami javíthatja a versenyeredményeket."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Driver morale",
+       "hu": "Versenyzők morálja"
+      },
+      "text": {
+       "en": "Drivers may feel uncertainty but also renewed motivation under new management.",
+       "hu": "A versenyzők bizonytalanságot érezhetnek, de az új vezetés alatt új motivációra is számíthatnak."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Sponsorship and brand image",
+       "hu": "Szponzoráció és márkaimázs"
+      },
+      "text": {
+       "en": "A high‑profile split could affect sponsor confidence and public perception of Ferrari's competitiveness.",
+       "hu": "Az ilyen nagy nyilvánosságú szétválás befolyásolhatja a szponzorok bizalmát és a Ferrari versenyképességéről alkotott közvéleményt."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Formula 1 competitive landscape",
+       "hu": "Formula 1 versenykörnyezet"
+      },
+      "text": {
+       "en": "Other teams may see an opening to gain points if Ferrari's transition causes short‑term instability.",
+       "hu": "A többi csapat előnyt láthat, ha a Ferrari átmeneti instabilitása miatt pontszerzési lehetőség nyílik."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Ferrari's long title chase, Vasseur's role, and the decision to separate.",
+     "hu": "Az alapján, hogy a cikk említi a Ferrari hosszú világbajnoki küzdelmét, Vasseur szerepét és a szétválás döntését."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:48:58.921Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "00a4b3439b7ff19b",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261214_peru-gleccserek-olvadas-globalis-felmelegedes",
+   "publishedAt": "2026-12-14T10:03:00.000Z",
+   "originalTitle": "62 év alatt csaknem 60% zsugorodás – brutális tempóban olvadnak a perui gleccserek",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Peru loses nearly 60% of glacier area in 62 years",
+     "hu": "Peru szinte 60%-át vesztette el a gleccsereknek 62 év alatt"
+    },
+    "lede": {
+     "en": "Peru's glaciers have shrunk by 59.15% over the past 62 years due to global warming.",
+     "hu": "A perui gleccserek 62 év alatt 59,15%-kal zsugorodtak a globális felmelegedés következtében."
+    },
+    "facts": {
+     "en": [
+      "The Peruvian environment ministry reports a 59.15% loss of glacier area.",
+      "The loss occurred over a 62‑year period.",
+      "The shrinkage is attributed to global warming."
+     ],
+     "hu": [
+      "A perui környezetvédelmi minisztérium 59,15%-os gleccserészcsökkenést jelentett.",
+      "Ez a csökkenés 62 év alatt történt.",
+      "A zsugorodást a globális felmelegedés okozza."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Peru's glaciers have lost over half their area in six decades.",
+      "The environment ministry links the decline to rising global temperatures.",
+      "Such rapid melt threatens water supplies and ecosystems."
+     ],
+     "hu": [
+      "A perui gleccserek több mint felét vesztették el hat évtized alatt.",
+      "A környezetvédelmi minisztérium a globális hőemelkedésnek tulajdonítja a csökkenést.",
+      "Az ilyen gyors olvadás veszélyezteti a vízellátást és az ökoszisztémákat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Water resources / Users",
+       "hu": "Vízforrások / Felhasználók"
+      },
+      "text": {
+       "en": "Reduced glacier mass lowers dry‑season river flow, affecting agriculture and drinking water supplies.",
+       "hu": "A gleccserek csökkenése csökkenti a száraz időszakban a folyók vízhozamát, ami a mezőgazdaságot és ivóvízellátást érinti."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Environment / Biodiversity",
+       "hu": "Környezet / Biodiverzitás"
+      },
+      "text": {
+       "en": "Faster melt can increase downstream flooding and alter habitats for native species.",
+       "hu": "A gyorsabb olvadás fokozott áradásokat és a helyi élőlények élőhelyeinek változását okozhat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Tourism linked to glacier landscapes may decline, reducing regional income.",
+       "hu": "A gleccserajongó turizmus visszaesése csökkentheti a régió bevételeit."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global climate policy",
+       "hu": "Globális klímapolitika"
+      },
+      "text": {
+       "en": "Visible glacier loss adds pressure on governments to accelerate emissions reductions.",
+       "hu": "A nyilvánvaló gleccserövidülés nyomást gyakorol a kormányokra, hogy gyorsabban csökkentsék a kibocsátásokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the ministry's report of a 59.15% glacier area loss over 62 years linked to global warming.",
+     "hu": "A perui környezetvédelmi minisztérium 59,15%-os gleccserészcsökkenéséről szóló jelentésen alapul, amelyet a globális felmelegedés okoz."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:44:53.129Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "8dac99fb3516b556",
+   "sourceId": "mittr",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "publishedAt": "2026-12-14T10:00:00.000Z",
+   "originalTitle": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Doctors earn $500 an hour to train AI clones",
+     "hu": "Orvosok 500 dollár óránként AI klónjaik kiképzéséért"
+    },
+    "lede": {
+     "en": "Startups pay physicians to create AI versions of themselves for pharma market research.",
+     "hu": "Startupok fizetnek orvosoknak, hogy AI klónjaikat a gyógyszeripar kutatásához használják."
+    },
+    "facts": {
+     "en": [
+      "Startups interview doctors to train AI models that mimic each physician’s decision‑making.",
+      "Brox has over 1,000 doctors, mainly oncologists and dermatologists, earning up to $3,000 per clone.",
+      "Pharma clients like Pfizer pay up to $2 million a year for access to the clones.",
+      "The model’s accuracy in reflecting real doctors’ views remains uncertain."
+     ],
+     "hu": [
+      "A startupok orvosokkal interjút készítenek, hogy AI modelleket tanítsanak, amelyek az egyes orvosok döntéseit utánozzák.",
+      "A Brox több mint 1 000 orvost foglalkoztat, főként onkológusokat és bőrgyógyászokat, akik akár 3 000 $ is kereshetnek egy klónért.",
+      "A gyógyszergyártók, például a Pfizer, akár 2 millió $-t fizetnek évente a klónokhoz való hozzáférésért.",
+      "A klónok pontossága a valós orvosok véleményének tükrözésében még bizonytalan."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Startups pay doctors to train AI clones that replicate their prescribing habits.",
+      "Pharma firms buy access to these digital twins for cheaper, faster market research.",
+      "The reliability of the clones in predicting real‑world decisions is still unproven."
+     ],
+     "hu": [
+      "A startupok fizetnek orvosoknak, hogy AI klónokat képezzenek, amelyek a felírási szokásaikat tükrözik.",
+      "A gyógyszeripar a digitális ikrekhez való hozzáférést olcsóbb, gyorsabb piackutatás céljából vásárolja.",
+      "A klónok megbízhatósága a valós döntések előrejelzésében még nem bizonyított."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The demand for specialized AI clones creates new revenue streams for AI startups and may accelerate investment in large‑language‑model applications.",
+       "hu": "A speciális AI klónok iránti kereslet új bevételi forrásokat teremt az AI startupok számára, és felgyorsíthatja a nagy nyelvi modellek alkalmazásába irányuló befektetéseket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Pharma & market research",
+       "hu": "Gyógyszeripar és piackutatás"
+      },
+      "text": {
+       "en": "Companies can obtain faster, cheaper insights into doctors’ preferences, potentially reshaping how new drugs are positioned and marketed.",
+       "hu": "A vállalatok gyorsabb, olcsóbb betekintést nyerhetnek az orvosok preferenciáiba, ami átalakíthatja az új gyógyszerek pozicionálását és marketingjét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Healthcare professionals",
+       "hu": "Egészségügyi szakemberek"
+      },
+      "text": {
+       "en": "Physicians may see a new side‑hustle, but reliance on AI clones could raise concerns about data privacy and the authenticity of their professional input.",
+       "hu": "Az orvosok új mellékállást kaphatnak, de az AI klónokra való támaszkodás adatvédelmi és hitelességi aggályokat vethet fel."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulation & policy",
+       "hu": "Szabályozás és politika"
+      },
+      "text": {
+       "en": "Unclear accuracy and consent issues may prompt regulators to consider guidelines for digital twin usage in medical research.",
+       "hu": "A pontosság és a beleegyezés bizonytalansága szabályozókat arra késztethet, hogy irányelveket dolgozzanak ki a digitális ikrek orvosi kutatásban való használatára."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing startups paying doctors to train AI clones for pharma research.",
+     "hu": "Az alapján, hogy a cikk a startupok orvosok fizetéséről és AI klónok gyógyszeripari kutatásban való használatáról szól."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:45:21.206Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "e21b0f93995bb155",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+   "publishedAt": "2026-12-14T10:00:00.000Z",
+   "originalTitle": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Axon tests facial ID, license‑plate readers and Taser drones",
+     "hu": "Az Axon arcfelismerést, rendszámolvasót és taszeres drónt tesztel"
+    },
+    "lede": {
+     "en": "Axon has trialed facial recognition on body cams, Ring doorbells and Taser‑armed drones.",
+     "hu": "Az Axon arcfelismerést tesztelt testkamerákon, Ring csengőkapukon és taszeres drónokon."
+    },
+    "facts": {
+     "en": [
+      "Axon added face‑recognition software to its body‑camera lineup.",
+      "The company integrated license‑plate readers into Amazon Ring doorbells.",
+      "Axon equipped some drones with Tasers for field testing."
+     ],
+     "hu": [
+      "Az Axon arcfelismerő szoftvert integrált a testkameráiba.",
+      "A cég rendszámolvasót szerelt az Amazon Ring csengőkapukra.",
+      "Az Axon taszerrel felszerelt drónokat tesztelt a terepen."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Axon experimented with facial ID on body cameras.",
+      "It combined Ring doorbells with license‑plate scanning.",
+      "Taser‑armed drones were trialed for law‑enforcement use."
+     ],
+     "hu": [
+      "Az Axon testelte az arcfelismerést a testkamerákon.",
+      "A Ring csengőkapukhoz rendszámolvasót csatolt.",
+      "Tesztelték a taszeres drónok alkalmazását a rendőrségnél."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Law‑enforcement operations",
+       "hu": "Rendészeti műveletek"
+      },
+      "text": {
+       "en": "These tools could increase police situational awareness and rapid response, but also raise concerns about misuse and over‑surveillance.",
+       "hu": "Az eszközök növelhetik a rendőrség helyzetfelismerését és gyors reagálását, ugyanakkor aggodalmakat vetnek fel a visszaélés és a túlzott megfigyelés miatt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Public privacy",
+       "hu": "Közösségi magánszféra"
+      },
+      "text": {
+       "en": "Wider deployment of facial ID and license‑plate readers may erode privacy expectations in public spaces.",
+       "hu": "Az arcfelismerés és a rendszámolvasók szélesebb körű használata csökkentheti a közterületeken a magánszféra védelmét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry regulation",
+       "hu": "Technológiai ipar szabályozása"
+      },
+      "text": {
+       "en": "Internal ethics warnings could prompt legislators to consider stricter oversight of police‑tech products.",
+       "hu": "A belső etikai figyelmeztetések arra késztethetik a törvényhozókat, hogy szigorúbb felügyeletet vezessenek be a rendőrségi technológiákra."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Company reputation",
+       "hu": "Cég hírneve"
+      },
+      "text": {
+       "en": "Continued testing despite adviser concerns may damage Axon’s public image and affect sales.",
+       "hu": "A tanácsadói aggályok ellenére folytatott tesztelés ronthatja az Axon hírnevét és befolyásolhatja az értékesítést."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Wired investigation reporting Axon's testing of facial recognition, license‑plate readers and Taser‑equipped drones.",
+     "hu": "A Wired vizsgálata alapján, amely az Axon arcfelismerés, rendszámolvasó és taszeres drón tesztelését tárgyalja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:45:48.461Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "cc6d95b2bcc4f9b6",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-14T09:52:15.000Z",
+   "originalTitle": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Meta fixes outage affecting Instagram, Facebook and WhatsApp",
+     "hu": "A Meta megoldotta az Instagram, Facebook és WhatsApp leállását"
+    },
+    "lede": {
+     "en": "Meta said it resolved a service outage that took down Instagram, Facebook and WhatsApp.",
+     "hu": "A Meta bejelentette, hogy orvosolta az Instagram, Facebook és WhatsApp leállását okozó problémát."
+    },
+    "facts": {
+     "en": [
+      "Instagram, Facebook and WhatsApp experienced a simultaneous outage.",
+      "Meta issued a statement saying the issue was resolved quickly.",
+      "The company apologized to users for the disruption."
+     ],
+     "hu": [
+      "Az Instagram, a Facebook és a WhatsApp egyszerre voltak leállva.",
+      "A Meta közleményben közölte, hogy a problémát gyorsan orvosolták.",
+      "A vállalat bocsánatot kért a felhasználóktól a zavarért."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A major outage hit Meta's three main apps.",
+      "The company confirmed the problem was fixed promptly.",
+      "Meta apologized to its users for the inconvenience."
+     ],
+     "hu": [
+      "Egy nagy leállás érintette a Meta három fő alkalmazását.",
+      "A cég megerősítette, hogy a problémát gyorsan megoldották.",
+      "A Meta bocsánatot kért a felhasználóktól a kellemetlenségért."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Users experienced temporary loss of access to messaging and social media, which may cause short‑term frustration.",
+       "hu": "A felhasználók átmenetileg nem tudták használni az üzenetküldő és közösségi platformokat, ami rövid távú frusztrációt okozhat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The outage highlights the reliance on large cloud services, prompting providers to review redundancy measures.",
+       "hu": "A leállás rámutat a nagy felhőszolgáltatásokra való függőségre, ami arra ösztönözheti a szolgáltatókat, hogy felülvizsgálják a redundancia‑intézkedéseket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Prolonged or repeated outages could affect advertising revenue for Meta and its partners.",
+       "hu": "A hosszan tartó vagy ismétlődő leállások befolyásolhatják a Meta és partnerei hirdetési bevételeit."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Regulators may scrutinise the incident to assess compliance with service‑availability obligations.",
+       "hu": "A szabályozók vizsgálhatják az esetet, hogy megállapítsák a szolgáltatási kötelezettségek betartását."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the BBC article stating Meta resolved the outage and apologized.",
+     "hu": "A BBC cikk alapján, amely szerint a Meta orvosolta a leállást és bocsánatot kért."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:46:15.545Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "0f9c0f8bbc6a50ea",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T09:33:00.000Z",
+   "originalTitle": "Biofouling-resistenter Biosensor erkennt Vogelgrippeviren in fünf Minuten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "6e9f7ba1181dfe82",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71312/fapados-utas-adatszivargas-ryanair-jet2-wizzair-apexx-payment-processor-fizetesi-feldolgozo.html",
+   "publishedAt": "2026-12-14T09:30:35.000Z",
+   "originalTitle": "Több százezer, fapadossal repülő utas adatai szivárogtak ki",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Hundreds of thousands of low‑cost airline passengers' data leaked",
+     "hu": "Százezrek adatai szivárogtak ki a fapados légitársaságoknál"
+    },
+    "lede": {
+     "en": "Personal data of many budget‑airline travelers was exposed after a breach of a Ryanair partner and a possible intrusion into Wizz Air.",
+     "hu": "Több százezer fapados légitársaság utasának adatai szivárogtak ki egy Ryanairtől származó partner szolgáltató feltörése és a Wizz Air esetleges közvetlen behatolása után."
+    },
+    "facts": {
+     "en": [
+      "Data of hundreds of thousands of low‑cost airline passengers was leaked.",
+      "The breach originated from a Ryanair partner service.",
+      "Wizz Air may have been accessed directly."
+     ],
+     "hu": [
+      "Százezrek fapados légitársaság utasának adatai szivárogtak ki.",
+      "A szivárgás a Ryanairtől származó partnerszolgáltatón keresztül történt.",
+      "A Wizz Airhez is közvetlenül behatolhattak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A data breach exposed personal details of many budget‑airline travelers.",
+      "The leak came via a Ryanair partner, with Wizz Air possibly also compromised.",
+      "The incident raises privacy concerns for passengers and scrutiny of airline data handling."
+     ],
+     "hu": [
+      "Adatszivárgás érintette a fapados légitársaságok utasainak személyes adatait.",
+      "A Ryanairtől származó partnerszolgáltató volt a forrás, a Wizz Air is érintett lehet.",
+      "Az eset adatvédelmi aggodalmakat és a légitársaságok adatkezelésének ellenőrzését váltja ki."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users / Privacy",
+       "hu": "Felhasználók / Adatvédelem"
+      },
+      "text": {
+       "en": "Travelers risk identity theft and spam as their personal information is now exposed.",
+       "hu": "Az utasok személyes adatai nyilvánosságra kerülnek, ami növeli az adatlopás és a kéretlen megkeresések kockázatát."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Airlines / Reputation",
+       "hu": "Légitársaságok / Hírnév"
+      },
+      "text": {
+       "en": "Ryanair and Wizz Air may face passenger distrust and loss of bookings.",
+       "hu": "A Ryanair és a Wizz Air bizalmát veszíthetik el az utasok, ami csökkenő foglalásokhoz vezethet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulators / Compliance",
+       "hu": "Szabályozók / Megfelelőség"
+      },
+      "text": {
+       "en": "Data‑protection authorities could launch investigations and impose fines.",
+       "hu": "Az adatvédelmi hatóságok vizsgálatot indíthatnak és bírságot szabhatnak ki."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Industry / Security practices",
+       "hu": "Ágazat / Biztonsági gyakorlatok"
+      },
+      "text": {
+       "en": "Airlines may tighten third‑party vendor security and adopt stricter data‑handling policies.",
+       "hu": "A légitársaságok szigorúbb biztonsági intézkedéseket vezethetnek be a partnerek és az adatkezelés terén."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the reported breach of a Ryanair partner and possible direct intrusion into Wizz Air.",
+     "hu": "A Ryanairtől származó partnerszolgáltató feltörése és a Wizz Air esetleges közvetlen behatolása alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:46:42.388Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "0964f0f24e516da0",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-14T09:30:00.000Z",
+   "originalTitle": "heise+ | Schilde hoch: Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "eaffffae65c2ad5d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T09:20:00.000Z",
+   "originalTitle": "Kommentar: Agentensturm auf Europa",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "6bfa675c877bbdf8",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+   "publishedAt": "2026-12-14T09:19:20.000Z",
+   "originalTitle": "Microsoft Azure disruption LIVE: IndiGo flight cancellations due to Microsoft storage outage impacted 51,000 passengers, says Civil Aviation Ministry",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Microsoft Azure outage disrupts IndiGo flights, 51,000 passengers affected",
+     "hu": "Microsoft Azure leállás IndiGo járatokat zavar, 51 000 utas érintett"
+    },
+    "lede": {
+     "en": "A Microsoft Azure storage outage forced IndiGo to cancel flights, affecting about 51,000 passengers, with normal service expected by late evening.",
+     "hu": "A Microsoft Azure tárolási leállás miatt IndiGo járatokat törölt, körülbelül 51 000 utast érintve, a szolgáltatás este végére várhatóan helyreáll."
+    },
+    "facts": {
+     "en": [
+      "A Microsoft Azure storage outage occurred.",
+      "IndiGo cancelled flights, impacting roughly 51,000 passengers.",
+      "The Civil Aviation Ministry reported the disruption.",
+      "IndiGo expects operations to normalise by late evening."
+     ],
+     "hu": [
+      "Microsoft Azure tárolási leállás történt.",
+      "IndiGo járatokat törölt, körülbelül 51 000 utast érintve.",
+      "A Polgári Repülésügyi Minisztérium jelentette a zavarást.",
+      "Az IndiGo este végére várhatóan visszaállítja a normál üzemelést."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Azure storage outage caused IndiGo flight cancellations.",
+      "About 51,000 passengers were affected by the disruption.",
+      "IndiGo expects normal operations to resume by late evening."
+     ],
+     "hu": [
+      "Az Azure tárolási leállás IndiGo járatlemondásokat eredményezett.",
+      "Körülbelül 51 000 utas érintett a zavarban.",
+      "Az IndiGo este végére várhatóan visszaáll a normál üzem."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Airline operations / Passengers",
+       "hu": "Légi közlekedés / Utasok"
+      },
+      "text": {
+       "en": "The outage forced flight cancellations, causing travel delays and inconvenience for tens of thousands of passengers.",
+       "hu": "A leállás járatlemondásokat eredményezett, ami több tízezer utas számára késedelmet és kellemetlenséget okozott."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Cloud service reliability",
+       "hu": "Felhőszolgáltatások megbízhatósága"
+      },
+      "text": {
+       "en": "The incident highlights the risk of single‑provider dependence for critical airline systems, prompting airlines to review backup strategies.",
+       "hu": "Az eset rámutat a kritikus légitársasági rendszerek egyetlen szolgáltatóra való támaszkodásának kockázatára, ami a légitársaságoknál a tartalékmegoldások felülvizsgálatát ösztönözheti."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory oversight",
+       "hu": "Szabályozói felügyelet"
+      },
+      "text": {
+       "en": "The ministry’s involvement may lead to tighter guidelines on cloud dependency for aviation operators.",
+       "hu": "A minisztérium közreműködése szigorúbb irányelvekhez vezethet a légiközlekedési üzemeltetők felhőfüggőségére vonatkozóan."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Market perception of Azure",
+       "hu": "Az Azure piaci megítélése"
+      },
+      "text": {
+       "en": "Publicized outages can affect customer confidence and may influence enterprise cloud purchasing decisions.",
+       "hu": "A nyilvános leállások befolyásolhatják az ügyfelek bizalmát, és hatással lehetnek a vállalati felhővásárlási döntésekre."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s report of an Azure storage outage causing IndiGo flight cancellations affecting 51,000 passengers and the ministry’s statement on recovery timing.",
+     "hu": "Az cikkben szereplő Azure tárolási leállás IndiGo járatlemondásokat és 51 000 utas érintettségét, valamint a minisztérium helyreállítási ütemtervének közlése alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:47:11.389Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "5a6c355a1aee3720",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71812680.ece",
+   "publishedAt": "2026-12-14T09:17:31.000Z",
+   "originalTitle": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "bd0d97d17aee5e6c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/EVE-Online-Unbekannte-greifen-mit-internem-Token-Kontodaten-ab-11559257.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T09:13:00.000Z",
+   "originalTitle": "EVE Online: Unbekannte greifen mit internem Token Kontodaten ab",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "316c6c6947fb0af3",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261214_ai-ugynokok-kibertamadasok-kivedese-jatekok",
+   "publishedAt": "2026-12-14T09:03:00.000Z",
+   "originalTitle": "Hogyan kéne védekezni az AI-alapú kibertámadások ellen? Úgy tűnik, a Tetris is elég",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "45877e251d9208b6",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Embedded-Testing-Conference-Das-Programm-steht-11555634.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: Embedded Testing Conference: Das Programm steht",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "b77be0d8325091c1",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
+   "publishedAt": "2026-12-14T08:59:38.000Z",
+   "originalTitle": "Modi checks on Google data centre in Vizag during Miami meeting with Sundar Pichai",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "4db1afcc27a2589a",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/alice-huang-ran-amegaspeed-linked-chinese-firm-for-months-after-her-official-departure/article71812677.ece",
+   "publishedAt": "2026-12-14T08:55:32.000Z",
+   "originalTitle": "Alice Huang ran a Megaspeed-linked Chinese firm for months after her official departure",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "6dde13bde631f127",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/In-eigener-Sache-24-stuendiger-Captcha-Test-gegen-die-Flut-der-Bot-Zugriffe-11557359.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:50:00.000Z",
+   "originalTitle": "In eigener Sache: 24-stündiger Captcha-Test gegen die Flut der Bot-Zugriffe",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "1b8c406cea3e15a3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:50:00.000Z",
+   "originalTitle": "Krank zum Spielstart? AOK wertet Krankschreibungen zu „GTA 6“ aus",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "07810b6d01c54dbb",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kritische-Schadcodeluecken-bedrohen-SolarWinds-Web-Help-Desk-11559229.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:46:00.000Z",
+   "originalTitle": "Kritische Schadcodelücken bedrohen SolarWinds Web Help Desk",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "a1ad7ca9dbdad0dd",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Play-Store-Biometrische-Kaufbestaetigung-wird-auf-Android-zum-Standard-11559161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:43:00.000Z",
+   "originalTitle": "Play Store: Biometrische Kaufbestätigung wird auf Android zum Standard",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "d7ea666fc2224b4e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:39:00.000Z",
+   "originalTitle": "WordPress-Plug-in Popup Maker: Hinweis-Feed kompromittiert, Backdoor verteilt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "c6bb29378421df91",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Gebuehrengrenze-aufgehoben-Parken-wird-in-Bayern-2027-teurer-11559139.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:36:00.000Z",
+   "originalTitle": "Bayern kippt Preisdeckel: Parken wird für Autofahrer teurer",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "d5f7d82e092a14d4",
+   "sourceId": "hwsw",
+   "url": "https://www.hwsw.hu/hirek/71309/trace-act-kyc-ai-modell-agent-letoltes-feltoltes-regisztracio-huggin-face-github.html",
+   "publishedAt": "2026-12-14T08:27:33.000Z",
+   "originalTitle": "Mindent tudni akar a rizikós AI-modellek felhasználóiról az USA",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "c5e8cde1ed51ee53",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+   "publishedAt": "2026-12-14T08:25:21.000Z",
+   "originalTitle": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "cab4d981fa042c74",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
+   "publishedAt": "2026-12-14T08:23:14.000Z",
+   "originalTitle": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "d3d3c082487272c5",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261214_kina-chipgyartas-processzor-mesterseges-intelligencia",
+   "publishedAt": "2026-12-14T08:08:15.000Z",
+   "originalTitle": "5-6 éves lemaradásban van Kína a fejlett chipgyártástól, Tajvant nem fogja tudni utolérni",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "db9638c96050fa5b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/STOP-CSAM-Act-US-Abgeordnete-verstecken-Scan-Gesetz-im-Verteidigungsgesetz-11558260.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T08:07:00.000Z",
+   "originalTitle": "US-Verteidigungsgesetz könnte Cloud-Scans erzwingen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "d81bfa69c9347bbf",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-14T08:00:00.000Z",
+   "originalTitle": "heise+ | Defekte Wallbox: Wie Sie einen go-eCharger reparieren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "20bff6d3245c7426",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece",
+   "publishedAt": "2026-12-14T07:38:33.000Z",
+   "originalTitle": "AI-driven cyberattacks could trigger global digital outages, experts warn",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "3dfc5b7ff5fd9111",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-facebook-instagram-and-threads-down-amidst-global-meta-outage/article71812868.ece",
+   "publishedAt": "2026-12-14T07:38:11.000Z",
+   "originalTitle": "WhatsApp, Facebook, Instagram, and Threads down amidst global Meta outage",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "2fb0f47c27a5c42e",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/india-tightens-sim-binding-rules-for-messaging-apps-like-whatsapp-in-new-setback/article71812684.ece",
+   "publishedAt": "2026-12-14T07:32:03.000Z",
+   "originalTitle": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "46afc0677e333fa0",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/telangana/indigo-flight-disruption-due-to-microsoft-outage-impacts-air-travellers-across-the-world/article71812632.ece",
+   "publishedAt": "2026-12-14T07:25:32.000Z",
+   "originalTitle": "IndiGo flight disruption due to Microsoft outage impacts air travellers across the world",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "58128f8578deb765",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Zahlreiche-Stoerungen-bei-Instagram-und-Whatsapp-gemeldet-11559027.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T07:13:00.000Z",
+   "originalTitle": "Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "8918d9df56a3271e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T07:11:00.000Z",
+   "originalTitle": "CISA warnt: Angreifer nutzen Vite-Sicherheitslücke aktiv aus",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "3e4f3a3975eca91d",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261214_android-virus-kepernyo-kemkedes",
+   "publishedAt": "2026-12-14T07:03:00.000Z",
+   "originalTitle": "Új androidos vírus terjed: titokban közvetíti a telefonok képernyőjét",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "af6a25ffaeca0ff4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/MrBeast-sorgt-mit-Dreh-im-Kolosseum-in-Rom-fuer-Aerger-11558967.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T07:01:00.000Z",
+   "originalTitle": "MrBeast sorgt mit Dreh im Kolosseum in Rom für Ärger",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "f9ff307e644ef02c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11550229.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T07:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "5e29d55bbfb46021",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Ueberwachungsgesetz-Weitere-Beschwerde-gegen-NRW-Verfassungsschutzgesetz-11558246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T07:00:00.000Z",
+   "originalTitle": "Digitalcourage klagt gegen Überwachungsgesetz in NRW",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "3f666c05893a6129",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kinderwunschklinik-Naechster-grosser-Anbieter-Australiens-Ziel-von-Cyberangriff-11558899.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T06:50:00.000Z",
+   "originalTitle": "Kinderwunschklinik: Nächster großer Anbieter Australiens Ziel von Cyberangriff",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "995cb71e750e15d7",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/14/hetfo-reggel-akadozott-facebook-meta-platformok",
+   "publishedAt": "2026-12-14T06:46:07.000Z",
+   "originalTitle": "Akadozott a Facebook és más Meta-platformok szolgáltatása",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-14T10:43:53.479Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Meta services outage affects thousands in the US",
+     "hu": "Meta szolgáltatások akadoznak az USA-ban"
+    },
+    "lede": {
+     "en": "Several Meta platforms were unavailable for thousands of US users.",
+     "hu": "Több ezer amerikai felhasználó nem tudta elérni a Meta platformjait."
+    },
+    "facts": {
+     "en": [
+      "An outage impacted Meta services in the United States.",
+      "Thousands of users reported the services as unavailable."
+     ],
+     "hu": [
+      "Az USA-ban több ezer felhasználó számára akadt a Meta szolgáltatások elérésében.",
+      "A platformok nem voltak elérhetők a felhasználók számára."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Meta platforms experienced an outage in the United States.",
+      "The disruption affected thousands of users.",
+      "Service availability was temporarily lost."
+     ],
+     "hu": [
+      "Meta platformok akadoztak az Egyesült Államokban.",
+      "Több ezer felhasználót érintett a leállás.",
+      "A szolgáltatások rövid időre nem voltak elérhetők."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Users could not access Meta apps, causing inconvenience and possible loss of communication.",
+       "hu": "A felhasználók nem tudták használni a Meta alkalmazásokat, ami kényelmetlenséget és esetleges kommunikációs kiesést eredményezett."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The outage highlights the reliance on large platform providers and may prompt scrutiny of their reliability.",
+       "hu": "Az eset rámutat a nagy platformszolgáltatók megbízhatóságára, ami fokozott ellenőrzéshez vezethet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Prolonged service issues could affect advertising revenue for Meta and its partners.",
+       "hu": "A hosszan tartó szolgáltatáskiesés csökkentheti a Meta és partnerei hirdetési bevételeit."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the reported outage affecting thousands of US users.",
+     "hu": "Az USA-ban több ezer felhasználót érintő szolgáltatáskiesés jelentésén alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:47:38.043Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "f8d37c3c3f518aaa",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/ratgeber/BMW-3er-und-Mercedes-C-Klasse-im-Vergleich-Das-E-Auto-ist-erheblich-guenstiger-11552654.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "publishedAt": "2026-12-14T06:30:00.000Z",
+   "originalTitle": "heise+ | BMW 3er und Mercedes C-Klasse im Vergleich: Das E-Auto ist erheblich günstiger",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "465f0f458663fa0a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T05:55:00.000Z",
+   "originalTitle": "Telekom übersetzt Handytelefonate live per KI, bis Juni 2027 gratis",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "38943e59b674a85a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T05:15:00.000Z",
+   "originalTitle": "Montag: OpenAI-Börsengang 2027 trotz Umsatzbremse, Kiew-Strategiespiel per KI",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "8b234aed04f720de",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-14T04:45:19.000Z",
+   "originalTitle": "Anthropic boss says 'we don't know how' AI models work",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "1c6689676f5b04c3",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/indigo-flights-microsoft-azure-disruptions-updates/article71812634.ece",
+   "publishedAt": "2026-12-14T04:41:56.000Z",
+   "originalTitle": "IndiGo flight services rescheduled or cancelled due to Microsoft Azure disruption",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "db6b931b1a61a7ad",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-14T04:06:00.000Z",
+   "originalTitle": "WhatsApp erlaubt Austausch von Fotos in Originalqualität, aber nur mit Plus-Abo",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
+  {
+   "id": "07d941c432d18ec0",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-13T23:34:11.000Z",
+   "originalTitle": "Should India's bank customers be worried about their money?",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
+  },
   {
    "id": "a1808e2d449ffa25",
    "sourceId": "telex",
@@ -364,6 +1762,16 @@
     "at": "2026-12-13T22:51:09.799Z"
    },
    "hidden": false
+  },
+  {
+   "id": "3f7d2ae74933b90b",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/why-the-world-needs-a-treaty-on-autonomous-weapons-even-without-a-consensus/article71810726.ece",
+   "publishedAt": "2026-12-13T19:41:17.000Z",
+   "originalTitle": "Why the world needs a treaty on autonomous weapons, even without a consensus",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-14T10:43:53.479Z"
   },
   {
    "id": "1507c292697d6ab6",
@@ -690,7 +2098,88 @@
    "originalTitle": "My favorite albums of 2026",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-13T22:50:33.451Z"
+   "fetchedAt": "2026-12-13T22:50:33.451Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "My favorite albums of 2026",
+     "hu": "A kedvenc albumjaim 2026-ban"
+    },
+    "lede": {
+     "en": "The author shares a personal list of favorite albums from 2026.",
+     "hu": "A szerző megosztja személyes kedvenc albumlistáját 2026-ról."
+    },
+    "facts": {
+     "en": [
+      "The article lists the author’s favorite music albums released in 2026.",
+      "The author notes the year was dominated by electronic‑leaning and dance‑oriented releases.",
+      "Some guitar‑based and singer‑songwriter albums are also included."
+     ],
+     "hu": [
+      "Az írás felsorolja a szerző 2026-ban kedvelt albumait.",
+      "A szerző megjegyzi, hogy az évben az elektronikus és táncos hangzások domináltak.",
+      "Néhány gitáros és énekes‑dalszerző album is szerepel a listán."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Author publishes personal top‑album list for 2026.",
+      "Highlights electronic and dance‑focused trends this year.",
+      "Also mentions a few guitar and singer‑songwriter records."
+     ],
+     "hu": [
+      "A szerző közzéteszi személyes top‑albumlistáját 2026‑ra.",
+      "Kiemeli az elektronikus és táncos trendeket az évben.",
+      "Megemlíti a néhány gitáros és énekes‑dalszerző albumot."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Music fans",
+       "hu": "Zenei rajongók"
+      },
+      "text": {
+       "en": "Readers may discover new albums and artists, influencing their listening choices.",
+       "hu": "Az olvasók új albumokat és előadókat fedezhetnek fel, ami befolyásolhatja zenei ízlésüket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Music streaming services",
+       "hu": "Zenei streaming szolgáltatók"
+      },
+      "text": {
+       "en": "Increased interest in highlighted albums could boost streams of those titles.",
+       "hu": "A kiemelt albumok iránti növekvő érdeklődés növelheti azok lejátszási számát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Artists and labels",
+       "hu": "Előadók és kiadók"
+      },
+      "text": {
+       "en": "Positive mentions may improve visibility and sales for the featured releases.",
+       "hu": "A pozitív megemlítések növelhetik a kiemelt kiadványok láthatóságát és eladásait."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the author’s favorite 2026 albums and genre trends mentioned.",
+     "hu": "Az elemzés az írásban szereplő 2026‑os kedvenc albumok leírásán és a megnevezett műfaji trendeken alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:48:31.899Z"
+   },
+   "hidden": true
   },
   {
    "id": "c1fcc616b306738c",
@@ -3677,7 +5166,102 @@
    "originalTitle": "Discord is ditching Electron for a new Rust-based client",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-12T01:29:58.327Z"
+   "fetchedAt": "2026-12-12T01:29:58.327Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Discord rolls out Rust‑based client to Nitro users",
+     "hu": "A Discord Rust‑alapú kliensét bevezeti Nitro előfizetőknek"
+    },
+    "lede": {
+     "en": "Discord began an early‑access rollout of its new Rust‑based client, Discord Phoenix, to Nitro subscribers.",
+     "hu": "A Discord elindította a Rust‑alapú Discord Phoenix kliens korai hozzáféréses kiadását Nitro előfizetőknek."
+    },
+    "facts": {
+     "en": [
+      "Discord Phoenix is being rolled out gradually to Nitro members on Windows, macOS, iOS, Android and Linux.",
+      "The new client promises faster startup, better OS parity and lower RAM/CPU usage.",
+      "Users can switch between the old and new clients without losing settings or messages.",
+      "General availability dates have not been announced."
+     ],
+     "hu": [
+      "A Discord Phoenix fokozatosan kerül kiadásra Nitro előfizetőknek Windows, macOS, iOS, Android és Linux rendszereken.",
+      "Az új kliens gyorsabb indítást, jobb operációs‑rendszer‑egységességet és alacsonyabb RAM/CPU‑használatot ígér.",
+      "A felhasználók visszakapcsolhatják a régi klienst anélkül, hogy beállításaik vagy üzeneteik elvesznének.",
+      "A széles körű elérhetőség időpontját még nem közölték."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Discord Phoenix, a Rust‑based client, starts early‑access for Nitro users.",
+      "It aims to improve performance and reduce resource consumption across platforms.",
+      "Switching between old and new versions is seamless; full rollout timing is unknown."
+     ],
+     "hu": [
+      "A Discord Phoenix, Rust‑alapú kliens, korai hozzáférést kap Nitro felhasználóknak.",
+      "Célja a teljesítmény javítása és az erőforrás‑használat csökkentése minden platformon.",
+      "A régi és új verzió közti váltás zökkenőmentes, a teljes kiadás időpontja ismeretlen."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Discord’s move to Rust may encourage other desktop app developers to adopt memory‑safe languages for performance gains.",
+       "hu": "A Discord Rust‑ra való áttérése ösztönözheti a többi asztali alkalmazás fejlesztőjét, hogy memória‑biztonságos nyelveket használjanak a teljesítmény növelése érdekében."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Nitro subscribers should experience faster app launch and lower CPU load, improving battery life on laptops and mobiles.",
+       "hu": "A Nitro előfizetők gyorsabb alkalmazásindítást és alacsonyabb CPU‑terhelést tapasztalhatnak, ami javítja a laptopok és mobilok akkumulátoridejét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If the Rust client proves successful, Discord may attract more premium users, boosting subscription revenue.",
+       "hu": "Ha a Rust kliens sikeres, a Discord több prémium felhasználót vonzhat, ez pedig növeli az előfizetési bevételeket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Rust’s memory safety could reduce crash‑related vulnerabilities, lowering security risk for the platform.",
+       "hu": "A Rust memória‑biztonsága csökkentheti a crash‑okból eredő sebezhetőségeket, ezáltal mérsékelve a platform biztonsági kockázatát."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Discord Phoenix’s rollout, promised benefits and rollout details.",
+     "hu": "Az elemzés a cikkben leírt Discord Phoenix kiadásáról, ígért előnyökről és a kiadási részletekről származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-14T10:48:05.438Z"
+   },
+   "hidden": false
   },
   {
    "id": "569f924ae073f1e5",
@@ -9779,599 +11363,6 @@
    "publishedAt": "2026-12-10T10:30:00.000Z",
    "originalTitle": "The 12 Best Gifts for Music Lovers",
    "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "a21926a5c9a80a75",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Trailer-zu-Spaceballs-2-Lord-Helmchen-laesst-die-Kraft-des-Saftes-stroemen-11555840.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T10:27:00.000Z",
-   "originalTitle": "Trailer zu „Spaceballs 2“: Lord Helmchen lässt die Kraft des Saftes strömen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "2284027b01d3110d",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Zoho-Mitgruender-Vembu-sieht-schwarz-fuer-Nachwuchsentwickler-11555129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T10:12:00.000Z",
-   "originalTitle": "Zoho stoppt Programmierausbildung, Absolventen verlieren Jobgarantie",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "06e9e76b0a213b83",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261210_garpija-orosz-dron-harci-eszkoz",
-   "publishedAt": "2026-12-10T10:03:00.000Z",
-   "originalTitle": "Új harci drónt adna a világnak Oroszország, bemutatkozott a Garpija-A1(E)",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "9c07cd46e93880e1",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
-   "publishedAt": "2026-12-10T10:00:00.000Z",
-   "originalTitle": "My Go-To Travel Outfit From Comfrt Is Half-Price",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "3b2134b8c51cbf39",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "publishedAt": "2026-12-10T10:00:00.000Z",
-   "originalTitle": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "7a285d144a8c9b6e",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-   "publishedAt": "2026-12-10T10:00:00.000Z",
-   "originalTitle": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-11T03:48:40.603Z"
-  },
-  {
-   "id": "6798d7867562b8c0",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Cyberangriff-auf-Kontist-Unbekannte-erlangen-Zugriff-auf-Kundenkonten-11555756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T09:54:00.000Z",
-   "originalTitle": "Cyberangriff auf Kontist: Unbekannte erlangen Zugriff auf Kundenkonten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "c015f1c2df62dfb3",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71303/kodak-mikrofilm-archiv-archivalas-tarolas-fizikai.html",
-   "publishedAt": "2026-12-10T09:47:27.000Z",
-   "originalTitle": "A szalagos tárolás után a mikrofilm is reneszánszát élheti",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "68fa28a12def5803",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Ohne-Elektronik-Forscher-fernsteuern-Roboterhand-ueber-Wasserschlaeuche-11555670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T09:40:00.000Z",
-   "originalTitle": "Ferngesteuerte wasserhydraulische Roboterhand kommt ohne Elektronik aus",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "c2cf161a1af2ef5f",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Wasmdroid-laesst-Android-17-komplett-im-Browsertab-laufen-11555640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T09:40:00.000Z",
-   "originalTitle": "Wasmdroid lässt Android 17 komplett im Browsertab laufen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "c4646644704c7d2a",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T09:19:00.000Z",
-   "originalTitle": "Colossus 2: Luftverschmutzung durch KI-Rechenzentrum aus dem All beobachtet",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "ae383214dcedea8e",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261210_gitex-2026-emirsegek-ai-asszisztens-mira-lab-dubaj-abu-dzabi",
-   "publishedAt": "2026-12-10T09:15:00.000Z",
-   "originalTitle": "Kormányablakos AI-ügynök és emberi szigor is előkerült Dubajban",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "494933b19bf04555",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261210_gta-6-betiltasa-irak-videojatek",
-   "publishedAt": "2026-12-10T09:03:00.000Z",
-   "originalTitle": "Betiltották a GTA 6-ot Irakban",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "7b5b4dff931389c3",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-Projekte-bauen-und-betreiben-Das-Programm-der-Mastering-AI-2027-steht-11553695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T09:00:00.000Z",
-   "originalTitle": "heise-Angebot: KI-Projekte bauen und betreiben: Das Programm der Mastering AI 2027 steht",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "13840abbf09d0e88",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Autonomes-Fahren-Bilger-will-Regelbetrieb-mit-Sicherheitspersonal-erlauben-11555588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T09:00:00.000Z",
-   "originalTitle": "Autonome Shuttles mit Aufpasser: Bund will raus aus der Dauererprobung",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "6a1296d2a83b86a5",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/heiseshow-E-Mail-Verschluesselung-Internet-Zerreissprobe-Muse-und-dots-11555350.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T08:50:00.000Z",
-   "originalTitle": "#heiseshow: E-Mail-Verschlüsselung, Internet-Zerreißprobe, Muse und dots",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "5ef6b72a41461aac",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261210_mavplusz-mobilalkalmazas-sebesseg-fejlesztes-frissites",
-   "publishedAt": "2026-12-10T08:40:00.000Z",
-   "originalTitle": "Szélsebes lett a MÁV, legalábbis a mobilalkalmazása – más újítások is jöttek a MÁVPluszba",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "5272f74f40f4f170",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027/article71798826.ece",
-   "publishedAt": "2026-12-10T08:39:32.000Z",
-   "originalTitle": "Spotify to lay off 400 employees, more cuts possible in 2027",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "business",
-    "title": {
-     "en": "Spotify plans 400 layoffs, eyes more cuts in 2027",
-     "hu": "A Spotify 400 főt bocsát el, további leépítéseket tervez 2027-re"
-    },
-    "lede": {
-     "en": "Spotify announced it will cut 400 jobs and may reduce staff further in 2027.",
-     "hu": "A Spotify bejelentette, hogy 400 munkavállalót bocsát el, és 2027-ban további leépítéseket fontol meg."
-    },
-    "facts": {
-     "en": [
-      "Spotify will lay off 400 employees.",
-      "The company said additional cuts could happen in 2027.",
-      "Industry observers are worried AI‑generated music could flood streaming catalogs."
-     ],
-     "hu": [
-      "A Spotify 400 alkalmazottat bocsát el.",
-      "A vállalat szerint 2027-ban további leépítések is lehetségesek.",
-      "Az iparági szakértők attól tartanak, hogy az AI‑által generált tartalom elárasztja a streaming katalógusokat."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Spotify cuts 400 jobs as part of a restructuring plan.",
-      "The firm signals possible further reductions in 2027.",
-      "AI‑generated music raises concerns about catalog overload."
-     ],
-     "hu": [
-      "A Spotify 400 főt bocsát el a restrukturálás részeként.",
-      "A vállalat további leépítéseket jelez 2027-ra.",
-      "Az AI‑generált zene miatt aggódnak a katalógusok túlterhelése miatt."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Job cuts may signal tighter cost control in streaming services, prompting rivals to reassess staffing.",
-       "hu": "A leépítések szigorúbb költségkontrollra utalhatnak a streaming szolgáltatóknál, ami versenytársakat is a személyzet felülvizsgálatára késztethet."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Reduced payroll could improve Spotify’s short‑term profitability, affecting its stock performance.",
-       "hu": "A kisebb bérköltség javíthatja a Spotify rövid távú nyereségét, ami hatással lehet a részvényárfolyamra."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "If AI‑generated tracks dominate catalogs, listeners may experience lower content diversity and quality.",
-       "hu": "Ha az AI‑generált számok elnyomják a katalógusokat, a felhasználók kevesebb változatosságot és minőséget tapasztalhatnak."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global rules",
-       "hu": "Globális szabályozás"
-      },
-      "text": {
-       "en": "Growing AI content concerns could push regulators to draft stricter labeling or copyright rules for streaming platforms.",
-       "hu": "Az AI‑tartalommal kapcsolatos aggodalmak szabályozókat ösztönözhetnek szigorúbb címkézési vagy szerzői jogi szabályok kidolgozására a streaming platformok számára."
-      },
-      "when": "months",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s announcement of layoffs and mention of AI‑generated content concerns.",
-     "hu": "Az cikkben szereplő leépítési bejelentésen és az AI‑generált tartalommal kapcsolatos aggodalmakon alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-10T16:00:28.882Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "bc306060bd5b0958",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71302/apple-app-store-erofoleny-versenyjog-streaming-zenestreaming-piac-europa-bizottsag-birsag-per.html",
-   "publishedAt": "2026-12-10T08:37:33.000Z",
-   "originalTitle": "Bíróságon támadja az Apple a Spotify-ügy rekordbírságát",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "b0a8e8e626f15c7e",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-10T08:18:07.000Z",
-   "originalTitle": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "0c5cf018126b40ac",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261210_kina-senlung-urrepulogep-vantor-muhold-kemfoto",
-   "publishedAt": "2026-12-10T08:03:00.000Z",
-   "originalTitle": "Lefotózták Kína titkos űrrepülőgépét, belátni a rakterébe is – fotók",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "62dc4d6d7314e9cb",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-   "publishedAt": "2026-12-10T08:00:00.000Z",
-   "originalTitle": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "6d270b3d2387d12c",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-   "publishedAt": "2026-12-10T08:00:00.000Z",
-   "originalTitle": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "0bfd3548159e8249",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Kosmisches-Raetsel-Tote-Galaxie-hat-Gas-fuer-Sternentstehung-nutzt-es-nicht-11554497.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T08:00:00.000Z",
-   "originalTitle": "Tote Galaxie hat genug Gas für neue Sterne, nutzt es aber nicht",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "66f26795600faf62",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-dataone-nebuis-sued-by-new-jersey-residents-over-data-centre-noise/article71798734.ece",
-   "publishedAt": "2026-12-10T07:12:37.000Z",
-   "originalTitle": "Microsoft, DataOne, Nebuis sued by New Jersey residents over data centre noise",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "a566fab48abb471e",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece",
-   "publishedAt": "2026-12-10T07:10:55.000Z",
-   "originalTitle": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "71352988ceb4b904",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261210_samsung-galaxy-ai-kepszerkeszto-utolagos-nezopont-modositas",
-   "publishedAt": "2026-12-10T07:03:00.000Z",
-   "originalTitle": "Különleges képesség jön a Samsung telefonokra: Rossz szögből fotózott? Nem gond, utólag is variálhatja",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "10fc0cd163b587ae",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11546819.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T07:00:00.000Z",
-   "originalTitle": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "f52d6597e874b2ac",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Australiens-Social-Media-Verbot-TikTok-muss-Strafe-zahlen-11555526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T06:57:00.000Z",
-   "originalTitle": "Erste Strafe nach einem Jahr Social-Media-Verbot für Kinder",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "856361e5044bd8ac",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/EU-macht-Weg-frei-fuer-digitalen-Euro-11555512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T06:57:00.000Z",
-   "originalTitle": "EU macht Weg frei für digitalen Euro",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "342c9dc977408636",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Steam-Kartellklage-Valve-muss-sich-ab-Mai-2027-vor-einer-Jury-verantworten-11555508.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T06:47:00.000Z",
-   "originalTitle": "Steam-Kartellklage: Valve muss sich ab Mai 2027 vor einer Jury verantworten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "138cbb02f6af30e6",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Amazon-plant-Rechenzentrum-Baruth-beraet-ueber-Grossprojekt-11555496.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T06:24:00.000Z",
-   "originalTitle": "Amazon plant Rechenzentrum – Baruth berät über Großprojekt",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "c640299b578d40a5",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/EU-Verhandlungsrunde-ringt-um-Verbrenner-Zukunft-11555480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T06:22:00.000Z",
-   "originalTitle": "EU-Verhandlungsrunde ringt um Verbrenner-Zukunft",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "d4a57f0a68add0ac",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/sams-club-coupon/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Sam's Club Promo Codes and Membership Deals for December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "7b2bd90ddde5df38",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/naturepedic-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "98b82db6b675618c",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/lovehoney-discount-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Lovehoney Coupon Offers: 70% Off",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "c7e0f19840b8b284",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/ruggable-discount-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Ruggable Discount Code: 30% Off Rugs | December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "773fa11cabd95a21",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/chirp-discount-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Chirp Discount Codes: 67% Off",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "51198a4414ac7244",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/barkbox-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Barkbox Promo Codes and Discounts: Up to 50% Off",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "0b05a6461cd9f74b",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/breville-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Breville Promo Code: $700 Off | December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "6662f5bbb2bfae91",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/visible-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Visible Promo Codes and Coupons for December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "7f4ff98756ca7607",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/factor-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Factor Promo Code: 50% Off Off Meal Prep",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "256bf4a294f4cff9",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/vivid-seats-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Vivid Seats Promo Codes and Deals: Get 10% Off",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "30ea413195e0cc81",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/t-mobile-business-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "T-Mobile Promo Codes: 25% Off | December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "eb3b1c8bde1e5226",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/select-blinds-promo-code/",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "SelectBlinds Promo Codes & Coupons: 10% Off",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "fc4461fb6c528e81",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Intelligente-Switches-HPE-CX-7300-mit-eingebauter-KI-11555211.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T06:00:00.000Z",
-   "originalTitle": "Intelligente Switches: HPE CX 7300 mit eingebauter KI",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "dcd592a4f066d015",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-10T05:15:00.000Z",
-   "originalTitle": "Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "50bfcf8452fdad01",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/after-openais-australia-hack-indias-cyber-agency-says-ai-agents-breachedsystems/article71591537.ece",
-   "publishedAt": "2026-12-10T05:07:45.000Z",
-   "originalTitle": "India’s cyber systems are facing a reckoning driven by AI agents",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "5eebf5c03d572a7c",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-   "publishedAt": "2026-12-10T05:00:00.000Z",
-   "originalTitle": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-10T15:56:04.746Z"
-  },
-  {
-   "id": "82c2cd13e2a49761",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/article71798199.ece",
-   "publishedAt": "2026-12-10T04:50:33.000Z",
-   "originalTitle": "Australia calls for global response to wave of AI-fuelled hacks",
-   "country": "IN",
    "lang": "en",
    "fetchedAt": "2026-12-10T15:56:04.746Z"
   }
