@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:51:36.423Z",
+ "generatedAt": "2026-12-19T22:05:36.783Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 6
+    "new": 2
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 4
+    "new": 9
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 4
+    "new": 5
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 6
+    "new": 13
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 2
+    "new": 6
    }
   },
   {
@@ -152,8 +152,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 1,
-    "new": 0
+    "items": 4,
+    "new": 4
    }
   },
   {
@@ -168,11 +168,1125 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 9
+    "new": 0
    }
   }
  ],
  "items": [
+  {
+   "id": "4f524aab29b90f00",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "publishedAt": "2026-12-19T21:46:30.000Z",
+   "originalTitle": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Review: Dune Part III completes the sci‑fi trilogy",
+     "hu": "Értékelés: a Dune III befejezi a sci‑fi trilógiát"
+    },
+    "lede": {
+     "en": "Denis Villeneuve’s Dune: Part III adapts the dense novel Dune: Messiah, finishing Paul Atreides’ story.",
+     "hu": "Denis Villeneuve Dune: III. része a nehéz Dune: Messiah regényt dolgozza fel, befejezve Paul Atreides történetét."
+    },
+    "facts": {
+     "en": [
+      "Villeneuve split Frank Herbert’s Dune into two acclaimed films",
+      "He added a third film based on Dune: Messiah",
+      "The novel is dense and slow‑paced, so the adaptation is not faithful",
+      "The reviewer finds Part III imperfect but better for its approach"
+     ],
+     "hu": [
+      "Villeneuve a Frank Herbert Dune‑jét két elismert filmre bontotta",
+      "Hozzáadott egy harmadik filmet a Dune: Messiah alapján",
+      "A regény sűrű és lassú, ezért az adaptáció nem hű",
+      "Az értékelő szerint a III. rész hibás, de jobb megközelítésű"
+     ]
+    },
+    "brief": {
+     "en": [
+      "Villeneuve’s Dune saga expands to three films, ending with Part III",
+      "Part III draws loosely from the dense Dune: Messiah novel",
+      "The reviewer calls the final film imperfect yet an improvement"
+     ],
+     "hu": [
+      "Villeneuve Dune‑sorozata három filmre bővül, a III. részével zárul",
+      "A III. rész laza adaptációja a sűrű Dune: Messiah‑nak",
+      "Az értékelő szerint a zárófilm hibás, de jobb"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Film industry",
+       "hu": "Filmkészítő ipar"
+      },
+      "text": {
+       "en": "Adding a third installment shows studios that dense source material can be tackled with creative liberties, encouraging similar ambitious adaptations.",
+       "hu": "A harmadik rész megmutatja a stúdióknak, hogy a nehéz anyagok is megvalósíthatók kreatív szabadalmak mellett, így hasonló ambíciókat ösztönözhetik."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Audience expectations",
+       "hu": "Nézői elvárások"
+      },
+      "text": {
+       "en": "Fans may expect future franchises to deliver complete story arcs, even if it means deviating from the original pacing.",
+       "hu": "A rajongók elvárhatják, hogy a franchise‑ok teljes történetszálat adjanak, még ha az eltér is az eredeti tempótól."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Literary adaptations",
+       "hu": "Irodalmi adaptációk"
+      },
+      "text": {
+       "en": "Success of a non‑faithful adaptation could influence how studios approach other dense novels, favoring selective storytelling.",
+       "hu": "Egy nem hű adaptáció sikere befolyásolhatja, hogy a stúdiók hogyan közelítenek más nehéz regényekhez, a szelektív mesélés felé hajlva."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the review’s description of the film’s origin, adaptation choices, and critical assessment.",
+     "hu": "Az értékelés leírása alapján, amely a film eredetét, adaptációs döntéseit és kritikai megítélését tartalmazza."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:05:41.295Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "ae435cf6fe20ff46",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/19/betlehemi-csillag-karacsony-rejtely-jezus-szuletese-tanulmany",
+   "publishedAt": "2026-12-19T21:37:58.000Z",
+   "originalTitle": "Prózai megfejtésre jutott egy amerikai kutató a betlehemi csillagról",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "American researcher proposes a prose solution to the Star of Bethlehem",
+     "hu": "Amerikai kutató prózai megfejtést javasolt a betlehemi csillagra"
+    },
+    "lede": {
+     "en": "Aaron M. Adair claims to have examined every possible scenario for the Star of Bethlehem, even consulting ancient Greek sources.",
+     "hu": "Aaron M. Adair azt állítja, hogy minden lehetséges magyarázatot átvizsgált a betlehemi csillagra, sőt ókori görög szövegeket is felhasznált."
+    },
+    "facts": {
+     "en": [
+      "Researcher Aaron M. Adair studied all known scenarios for the Star of Bethlehem.",
+      "He used ancient Greek texts as part of his analysis."
+     ],
+     "hu": [
+      "Aaron M. Adair kutató minden ismert szcenáriót átvizsgált a betlehemi csillagra.",
+      "Az elemzéshez ókori görög forrásokat is felhasznált."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Adair reviewed every historical and astronomical hypothesis for the Star of Bethlehem.",
+      "His research included consulting ancient Greek literature for clues.",
+      "He presents a prose-based explanation that aims to reconcile the accounts."
+     ],
+     "hu": [
+      "Adair minden történelmi és csillagászati elméletet áttekintett a betlehemi csillagról.",
+      "Az elemzéshez ókori görög irodalmat is felhasznált.",
+      "Egy prózai magyarázatot kínál, amely a különböző beszámolókat egységesíti."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Academic research",
+       "hu": "Akadémiai kutatás"
+      },
+      "text": {
+       "en": "The comprehensive review may stimulate further scholarly work on historical astronomical events, encouraging interdisciplinary studies.",
+       "hu": "Az alapos áttekintés újabb tudományos vizsgálatokat indíthat a történelmi csillagászati jelenségekről, elősegítve a multidiszciplináris kutatást."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Religious discourse",
+       "hu": "Vallási diskurzus"
+      },
+      "text": {
+       "en": "A new explanation could influence theological discussions about the nativity narrative, prompting debate among scholars and believers.",
+       "hu": "Az új magyarázat befolyásolhatja a keresztény születésnapról szóló teológiai vitákat, vitát generálva tudósok és hívők között."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Public interest in astronomy",
+       "hu": "Közönség érdeklődése a csillagászat irán"
+      },
+      "text": {
+       "en": "Media coverage of the study may raise public curiosity about historical sky events, potentially increasing outreach attendance.",
+       "hu": "A tanulmány médiában való megjelenése növelheti a közönség érdeklődését a történelmi csillagászati jelenségek iránt, és több látogatót vonzhat a tudományos programokra."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Cultural narratives",
+       "hu": "Kulturális narratívák"
+      },
+      "text": {
+       "en": "If widely accepted, the prose solution could reshape popular stories about the Star of Bethlehem in media and education.",
+       "hu": "Ha széles körben elfogadják, a prózai megoldás átformálhatja a betlehemi csillagról szóló népszerű történeteket a médiában és az oktatásban."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Adair examined all scenarios and used ancient Greek texts.",
+     "hu": "Az alapján, hogy a cikk szerint Adair minden szcenáriót átvizsgált és ókori görög szövegeket használt."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:06:08.310Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "992f3af6563a945b",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/19/colossal-biosciences-dns-modositas-kihalt-allatok-feltamasztasa-gyanus",
+   "publishedAt": "2026-12-19T19:12:57.000Z",
+   "originalTitle": "A biotechnológia Švejkjei kihalt farkas feltámasztását ígérték, de az eredmény a kutyához van közelebb",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "1fbc5d5b7aa4882d",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261219_szakertok-a-nagy-adatkozpontok-vizfogyasztasarol",
+   "publishedAt": "2026-12-19T19:03:00.000Z",
+   "originalTitle": "Tényleg megissza a vizünket a mesterséges intelligencia? Szakértők válaszolnak",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Do AI data centres really drink our water? Experts weigh in",
+     "hu": "Valóban elnyelik a vízünket az AI adatközpontok? Szakértők véleménye"
+    },
+    "lede": {
+     "en": "Experts discuss whether the water use of large AI data centres is as high as critics claim.",
+     "hu": "Szakértők elmondták, mennyire indokoltak a nagy AI adatközpontok vízfogyasztásával kapcsolatos aggodalmak."
+    },
+    "facts": {
+     "en": [
+      "AI and its massive data centres are criticised for high component prices, energy use and water consumption.",
+      "The most severe criticism concerns water use.",
+      "Experts were asked to comment on the validity of these concerns."
+     ],
+     "hu": [
+      "Az AI és hatalmas adatközpontjai az elektronikai alkatrészek áremelkedése, energia- és vízfogyasztás miatt kapnak kritikát.",
+      "A legdurvább vád a vízfogyasztásra irányul.",
+      "Szakértők véleményt nyilatkoztak a felvetett aggályokról."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Critics claim AI data centres use large amounts of water.",
+      "Experts were consulted to assess the accuracy of these claims.",
+      "The discussion focuses on water use alongside energy and component costs."
+     ],
+     "hu": [
+      "A kritikusok szerint az AI adatközpontok sok vizet fogyasztanak.",
+      "Szakértőket kérdeztek meg a vádak valóságtartalmáról.",
+      "A vita a vízfogyasztást, az energia- és alkatrészköltségeket tárgyalja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "If AI data centres indeed use large water volumes, local water resources could be strained, prompting calls for more efficient cooling technologies.",
+       "hu": "Ha az AI adatközpontok valóban sok vizet használnak, a helyi vízkészletek nyomás alá kerülhetnek, ami hatékonyabb hűtési megoldásokat sürget."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Energy & markets",
+       "hu": "Energia és piacok"
+      },
+      "text": {
+       "en": "Heightened scrutiny of water use may increase operational costs, influencing pricing of AI services and component supply chains.",
+       "hu": "A vízfogyasztás fokozott vizsgálata növelheti az üzemeltetési költségeket, ami befolyásolhatja az AI szolgáltatások és alkatrészellátás árait."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Regulators may introduce stricter water‑use reporting or limits for large data centres, affecting future AI infrastructure planning.",
+       "hu": "A szabályozók szigorúbb vízfogyasztási jelentéstételi vagy korlátozási előírásokat hozhatnak a nagy adatközpontokra, ami befolyásolja az AI infrastruktúra tervezését."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Public perception",
+       "hu": "Közvélemény"
+      },
+      "text": {
+       "en": "Expert commentary can shape public opinion, either easing concerns if water use is modest or intensifying scrutiny if it is high.",
+       "hu": "A szakértői vélemények alakíthatják a közvéleményt: ha a vízfogyasztás mérsékelt, csökkenhet a félelem, ha magas, fokozódhat a kritika."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of expert commentary on AI data centre water consumption concerns.",
+     "hu": "Az cikkben szereplő szakértői nyilatkozatok és a vízfogyasztással kapcsolatos kritikák alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:06:35.389Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "99b54e0814aee3ff",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T19:00:00.000Z",
+   "originalTitle": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Top 10 USB‑C docking stations tested",
+     "hu": "Top 10 USB‑C dokkoló állomás tesztelve"
+    },
+    "lede": {
+     "en": "Heise presents a list of the ten best USB‑C docking stations for laptops.",
+     "hu": "A Heise bemutatja a tíz legjobb USB‑C dokkoló állomást laptopokhoz."
+    },
+    "facts": {
+     "en": [
+      "The article lists ten USB‑C docking stations.",
+      "It targets both MacBook and Windows laptops.",
+      "Key connections evaluated are LAN, USB‑A and HDMI."
+     ],
+     "hu": [
+      "A cikk tíz USB‑C dokkoló állomást sorol fel.",
+      "Mind MacBook, mind Windows laptopokra vonatkozik.",
+      "A vizsgált fő csatlakozók a LAN, USB‑A és HDMI."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Heise compiled a ranking of the ten best USB‑C docking stations.",
+      "The list covers models suitable for MacBook and Windows laptops.",
+      "Evaluations focus on LAN, USB‑A and HDMI connectivity."
+     ],
+     "hu": [
+      "A Heise összeállította a tíz legjobb USB‑C dokkoló állomás ranglistáját.",
+      "A lista MacBook és Windows laptopok számára egyaránt alkalmas modelleket tartalmaz.",
+      "Az értékelés a LAN, USB‑A és HDMI csatlakozásokra koncentrál."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Manufacturers may see increased demand for docking stations with comprehensive ports, prompting broader product lines.",
+       "hu": "A gyártók nagyobb keresletet tapasztalhatnak a sokféle csatlakozóval rendelkező dokkolók iránt, ami szélesebb termékpalettához vezethet."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Laptop owners will have clearer guidance on which docking stations provide the needed LAN, USB‑A and HDMI support.",
+       "hu": "A laptop felhasználók könnyebben megtalálják a számukra megfelelő LAN, USB‑A és HDMI támogatással rendelkező dokkolót."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Higher sales of featured docking stations could boost accessory market revenues in the next months.",
+       "hu": "A kiemelt dokkolók megnövekedett eladása növelheti az kiegészítőpiac bevételeit a következő hónapokban."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Consolidating multiple ports into a single dock may reduce the number of separate adapters, lowering electronic waste.",
+       "hu": "A több port egyetlen dokkolóba integrálása csökkentheti a különálló adapterek számát, így mérsékelve az elektronikai hulladékot."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of a top‑10 list of USB‑C docking stations and its focus on LAN, USB‑A and HDMI ports.",
+     "hu": "Az alapján, hogy a cikk egy top‑10 listát mutat be USB‑C dokkoló állomásokról, kiemelve a LAN, USB‑A és HDMI csatlakozókat."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:07:02.081Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "4bd8b2e16467a463",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T16:54:00.000Z",
+   "originalTitle": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "06f931c203acd646",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T16:47:00.000Z",
+   "originalTitle": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "0a5dcce782c8a245",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Influencer-muessen-Hunderttausende-Euro-Steuern-nachzahlen-11567032.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T16:39:00.000Z",
+   "originalTitle": "Influencer müssen Hunderttausende Euro Steuern nachzahlen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "f86427bc288c01d6",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261219_one-ring-ringconn-gyuruk-ura-stilusu-okosgyuru",
+   "publishedAt": "2026-12-19T15:03:00.000Z",
+   "originalTitle": "Okossá vált Szauron aranyszínű gyűrűje",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "55036d1e032c3743",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "originalTitle": "The Verge’s 2026 holiday gift guide for kids",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "The Verge’s 2026 Holiday Gift Guide for Kids",
+     "hu": "A Verge 2026-os karácsonyi ajándékajánlója gyerekeknek"
+    },
+    "lede": {
+     "en": "The Verge lists its top gadget picks for kids of all ages for the 2026 holiday season.",
+     "hu": "A Verge bemutatja a 2026-os ünnepi szezon legjobb gyerekeknek szóló kütyüit."
+    },
+    "facts": {
+     "en": [
+      "The guide covers toys and games for toddlers, teens and the young at heart.",
+      "It highlights a motion‑powered gaming console, routine‑helping gadgets and a screen‑free audio player.",
+      "The selections are curated by Verge staff who are also parents."
+     ],
+     "hu": [
+      "Az útmutató a csecsemőktől a tinikig terjedő játékokat és kütyüket mutat be.",
+      "Kiemel egy mozgás‑alapú játékkonzolt, napi rutin segítő eszközöket és egy képernyő‑nélküli audio lejátszót.",
+      "A listát a Verge szülői munkatársai állították össze."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Verge curates a holiday gift list for kids across all age groups.",
+      "Featured items include a motion‑controlled console, routine gadgets, and a screen‑free audio player.",
+      "The picks are chosen by parent‑staff, aiming to match current trends and practical use."
+     ],
+     "hu": [
+      "A Verge gyerekeknek szóló ünnepi ajándéklistát állít össze minden korosztálynak.",
+      "A kiemelt termékek egy mozgás‑vezérelt konzol, napi rutin eszközök és egy képernyő‑nélküli audio lejátszó.",
+      "A választást szülői munkatársak végezték, a trendek és a használhatóság figyelembevételével."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Highlighting specific gadgets can boost sales for those manufacturers during the holiday rush.",
+       "hu": "A kiemelt kütyük népszerűsítése növelheti a gyártók eladásait az ünnepi csúcsidőben."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers / Parents",
+       "hu": "Fogyasztók / Szülők"
+      },
+      "text": {
+       "en": "Parents gain a quick reference for age‑appropriate tech gifts, simplifying purchase decisions.",
+       "hu": "A szülők gyors útmutatót kapnak a korosztálynak megfelelő technikai ajándékokhoz, megkönnyítve a vásárlást."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Market trends",
+       "hu": "Piaci trendek"
+      },
+      "text": {
+       "en": "Emphasis on screen‑free and motion‑based devices may signal growing demand for healthier kid tech.",
+       "hu": "A képernyő‑nélküli és mozgás‑alapú eszközök hangsúlyozása a gyerekeknek szánt egészségesebb technológia iránti növekvő keresletet jelezheti."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environmental impact",
+       "hu": "Környezeti hatás"
+      },
+      "text": {
+       "en": "Promoting durable, screen‑free gadgets could reduce electronic waste from short‑lived toys.",
+       "hu": "A tartós, képernyő‑nélküli kütyük népszerűsítése csökkentheti a rövid életű játékok elektronikus hulladékát."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the gift guide and its highlighted products.",
+     "hu": "Az útmutató leírása és a kiemelt termékek alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:07:29.195Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "62ac0a4ffafce5f9",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "originalTitle": "The year AI got better, and the backlash got worse",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "0835e85d1ffadd5a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testbericht/bluetti-elite-400-im-test-leise-powerstation-mit-2600-watt-und-384-kwh/wh2f2xz?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "originalTitle": "Bluetti Elite 400 im Test: Leise Powerstation mit 2600 Watt und 3,84 kWh",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "7cde5ddd143fa670",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/19/velencei-to-balaton-esozes-halmozodo-vizhiany",
+   "publishedAt": "2026-12-19T14:08:34.000Z",
+   "originalTitle": "Hiába a rengeteg eső, érdemben nem segített a Velencei-tó és a Balaton évek óta halmozódó vízhiányán",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "1f38fae9d1a0827a",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/california-deepfake-law",
+   "publishedAt": "2026-12-19T14:00:01.000Z",
+   "originalTitle": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "California law forces platforms to label AI‑generated media",
+     "hu": "Kaliforniai törvény kötelezi a platformokat a generatív AI tartalmak jelölésére"
+    },
+    "lede": {
+     "en": "Starting Jan 2027 California will require large platforms to embed and display AI‑generated media labels.",
+     "hu": "2027 januárjától Kalifornia kötelezi a nagy platformokat, hogy AI‑által generált médiát címkézzenek."
+    },
+    "facts": {
+     "en": [
+      "The California AI Transparency Act (CAITA) takes effect in Jan 2027 for big online platforms.",
+      "CAITA mandates detection of industry‑standard AI labels in audio, image and video files and makes them readable to users.",
+      "From Jan 2028 the law also requires camera and smartphone makers to provide watermarking capabilities.",
+      "The law allows either metadata‑based provenance or embedded watermarks, each with technical trade‑offs."
+     ],
+     "hu": [
+      "A Kaliforniai AI Átláthatósági Törvény (CAITA) 2027 januárjában lép hatályba a nagy online platformokra.",
+      "A törvény előírja, hogy a platformok felismerjék és megjelenítsék az iparági AI‑címkéket audio, kép és videó fájlokban.",
+      "2028 januárjától a kamera‑ és okostelefon‑gyártóknak is vízjelezést kell biztosítaniuk.",
+      "A jogszabály megengedi a metaadat‑alapú vagy beágyazott vízjel‑megoldásokat, mindkettőnek vannak technikai hátrányai."
+     ]
+    },
+    "brief": {
+     "en": [
+      "CAITA forces platforms like Meta to show machine‑readable AI provenance labels from 2027.",
+      "Labels can be metadata signatures or hidden watermarks; each method has security and usability issues.",
+      "The law expands in 2028 to require device makers to embed watermarking, driving industry standards."
+     ],
+     "hu": [
+      "A CAITA 2027‑től kötelezi a Meta‑hoz hasonló platformokat, hogy AI‑eredetű tartalmakat címkézzenek.",
+      "A címkék lehetnek metaadat‑aláírások vagy rejtett vízjelek, mindkettőnek vannak biztonsági és használati problémái.",
+      "2028‑tól a gyártóknak is vízjelezniük kell a készülékeket, ami egységes iparági szabványt hoz."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Platform engineers will need to integrate detection and display of AI provenance labels, increasing development workload and cost.",
+       "hu": "A platformfejlesztőknek be kell építeniük az AI‑eredet jelölésének felismerését és megjelenítését, ami növeli a fejlesztési terhet és költségeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Visible labels will help users identify deepfakes, potentially reducing fraud losses, though effectiveness depends on label clarity.",
+       "hu": "A látható címkék segítik a felhasználókat a deepfake‑ek felismerésében, ami csökkentheti a csalásból származó veszteségeket, bár a hatékonyság a címkék érthetőségétől függ."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Standardized watermarks make tampering harder, but if attackers reverse‑engineer them they could forge provenance signals.",
+       "hu": "Az egységes vízjelek nehezebbé teszik a manipulációt, de ha a támadók visszafejtik őket, hamisíthatják a hitelességi jeleket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "California's approach may influence other jurisdictions, encouraging worldwide adoption of AI‑labeling standards.",
+       "hu": "Kalifornia megközelítése befolyásolhatja más joghatóságokat, és elősegítheti a globális AI‑címkézési szabványok elterjedését."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing CAITA’s requirements, timeline and technical options.",
+     "hu": "Az CAITA követelményeiről, ütemezéséről és technikai megoldásairól szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:07:56.632Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "e6d959b1ae835dec",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "publishedAt": "2026-12-19T14:00:00.000Z",
+   "originalTitle": "Of course AI can’t make GTA VI",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "38918de659b28a16",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "publishedAt": "2026-12-19T14:00:00.000Z",
+   "originalTitle": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "9bd715888e99c2a7",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261219_roborock-qrevo-2-pro-robotporszivo-teszt-velemeny",
+   "publishedAt": "2026-12-19T13:03:00.000Z",
+   "originalTitle": "Amikor a robotporszívónak nem piszkos a munka – teszten a Roborock Qrevo 2 Pro",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "45e0d3d1be6cfedd",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "publishedAt": "2026-12-19T13:00:00.000Z",
+   "originalTitle": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Border Control Data Exposures Remain Unnotified",
+     "hu": "A határellenőrzés adatnyilvánosságát nem értesítik"
+    },
+    "lede": {
+     "en": "Investigations have started in several countries after WIRED exposed travel‑data leaks, but victims have not been warned.",
+     "hu": "Több ország vizsgálatot indított a WIRED által feltárt utazási adatszivárgások után, de az érintetteket nem értesítették."
+    },
+    "facts": {
+     "en": [
+      "WIRED reported widespread travel‑data exposures.",
+      "Multiple countries opened investigations into the flaws.",
+      "Affected individuals have not been notified of privacy risks."
+     ],
+     "hu": [
+      "A WIRED széles körű utazási adatnyilvánosságot tárgyalt fel.",
+      "Több ország vizsgálatot indított a hibák miatt.",
+      "Az érintett személyek nem kaptak értesítést a magánélet kockázatairól."
+     ]
+    },
+    "brief": {
+     "en": [
+      "WIRED disclosed large‑scale travel‑data leaks.",
+      "Governments in several nations launched probes.",
+      "No notifications have been sent to the exposed individuals."
+     ],
+     "hu": [
+      "A WIRED nagy léptékű utazási adatnyilvánosságot fedett fel.",
+      "Több állam vizsgálatot indított.",
+      "Az érintettek nem kaptak értesítést."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Privacy / Users",
+       "hu": "Adatvédelem / Felhasználók"
+      },
+      "text": {
+       "en": "Unnotified victims remain unaware of potential identity theft, increasing personal risk.",
+       "hu": "Az érintettek nem tudják, hogy adataik szivárogtak, ami növeli a személyes kockázatot."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Regulators / Policy",
+       "hu": "Szabályozók / Politika"
+      },
+      "text": {
+       "en": "Investigations may lead to stricter data‑handling rules for border agencies.",
+       "hu": "A vizsgálatok szigorúbb adatkezelési szabályokhoz vezethetnek a határhatóságoknál."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry / Security vendors",
+       "hu": "Tech ipar / Biztonsági szolgáltatók"
+      },
+      "text": {
+       "en": "Exposure highlights need for better security solutions in government travel‑data systems.",
+       "hu": "A nyilvánosság rámutat a jobb biztonsági megoldások szükségességére a kormányzati utazási adatrendszerekben."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Public trust / International relations",
+       "hu": "Közbizalom / Nemzetközi kapcsolatok"
+      },
+      "text": {
+       "en": "Repeated data leaks could erode trust in border controls and strain cross‑border cooperation.",
+       "hu": "Az ismétlődő adatnyilvánosság alááshatja a határellenőrzésbe vetett bizalmat és feszültséget okozhat a nemzetközi együttműködésben."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statement about investigations and lack of notifications.",
+     "hu": "Az elemzés a cikkben szereplő vizsgálatokról és az értesítések hiányáról származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:08:23.346Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "628588c4c4ef8887",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "publishedAt": "2026-12-19T13:00:00.000Z",
+   "originalTitle": "Our favorite Installer things of 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "285b17655dc095b8",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T12:51:00.000Z",
+   "originalTitle": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "5c81ed9e7375fa02",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+   "publishedAt": "2026-12-19T12:30:00.000Z",
+   "originalTitle": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "99610d5858b0bafc",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "publishedAt": "2026-12-19T12:15:32.000Z",
+   "originalTitle": "Trump aims to cement lax methane rules for oil and gas",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Trump pushes weaker federal methane standards",
+     "hu": "Trump szigorúbb, de gyengébb metánszabályokat sürget"
+    },
+    "lede": {
+     "en": "The Trump administration is seeking to lock in federal methane rules that are less strict than those proposed by Biden.",
+     "hu": "A Trump-kormányzat a Biden által javasoltaknál kevésbé szigorú szövetségi metánszabályok rögzítését célozza."
+    },
+    "facts": {
+     "en": [
+      "Oil companies say rules on methane handling are needed for business.",
+      "No federal methane rules have taken effect so far.",
+      "Methane is released in large quantities from oilfield infrastructure.",
+      "The Trump administration wants to cement standards that are less stringent than Biden's proposals."
+     ],
+     "hu": [
+      "Az olajvállalatok szerint a metánkezelési szabályok a vállalkozásuk szempontjából szükségesek.",
+      "Eddig nem lépett hatályba szövetségi szintű metánszabályozás.",
+      "A metánt jelentős mennyiségben bocsátják ki az olajmezői létesítmények.",
+      "A Trump-kormányzat kevésbé szigorú szabványok rögzítését tűzte ki, mint a Biden-adminisztráció javaslatai."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Oil firms acknowledge need for methane rules, but no federal policy exists yet.",
+      "Methane emissions from oilfields remain largely unregulated and high.",
+      "Trump administration proposes weaker standards than Biden's, aiming to finalize them."
+     ],
+     "hu": [
+      "Az olajvállalatok elismerik a metánszabályok szükségességét, de még nincs szövetségi politika.",
+      "Az olajmezőkről származó metánkibocsátás szinte szabályozatlan és magas.",
+      "A Trump-kormányzat gyengébb szabványokat javasol, mint Biden, és véglegesíteni kívánja őket."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Industry / Business",
+       "hu": "Ipar / Vállalkozások"
+      },
+      "text": {
+       "en": "Weaker federal standards could lower compliance costs for oil and gas firms, encouraging continued production without major operational changes.",
+       "hu": "A gyengébb szövetségi szabályok csökkenthetik a megfelelési költségeket az olaj- és gáziparban, így a termelés változtatás nélkül folytatható."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Less stringent methane limits will likely keep emissions high, hindering U.S. climate goals and contributing to global warming.",
+       "hu": "A kevésbé szigorú metánkorlátok valószínűleg magas kibocsátást eredményeznek, akadályozva az USA klímacéljait és fokozva a globális felmelegedést."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Global rules",
+       "hu": "Politika / Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "Adopting lax rules may weaken U.S. standing in international climate negotiations, as other nations push for stricter methane controls.",
+       "hu": "A laza szabályok bevezetése gyengítheti az USA pozícióját a nemzetközi klímamegbeszéléseken, ahol más országok szigorúbb metánkorlátozást követelnek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the Trump administration’s plan for weaker methane standards and the lack of existing federal rules.",
+     "hu": "Az cikkben leírt Trump-kormányzat gyengébb metánszabályaira és a meglévő szövetségi szabályok hiányára alapozva."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:10:38.161Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "f03518c5eafb1ff1",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+   "publishedAt": "2026-12-19T12:00:00.000Z",
+   "originalTitle": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "4f88cac2982bf710",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-BCM-Notfallplanung-und-Notfalluebungen-11548690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T12:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: BCM – Notfallplanung und Notfallübungen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "8d7a1ac6e3c443a5",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T11:56:00.000Z",
+   "originalTitle": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "ebb3b3c9e152c283",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261219_hvg-egeszsegmegorzo-okosszemuveg-pislogas-energia",
+   "publishedAt": "2026-12-19T11:53:00.000Z",
+   "originalTitle": "Pislogással töltődik az okosszemüveg, ami aztán sok mindent megmutat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "edcdc0fb20fddf3a",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T11:49:00.000Z",
+   "originalTitle": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "28590cb50d9131ad",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-atandt-plan/",
+   "publishedAt": "2026-12-19T11:30:00.000Z",
+   "originalTitle": "Best AT&T Plan (2026): From Value to Elite",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "9233827eb151692e",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261219_ai-jatekok-veszelyei-amerikai-tiltas",
+   "publishedAt": "2026-12-19T11:03:00.000Z",
+   "originalTitle": "Vigyázat, veszélyes tanácsokat adhatnak a karácsony legcukibb játékai",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "87990ec7c5c6a857",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T11:02:00.000Z",
+   "originalTitle": "Gemini Helium: Google präsentiert die nächste KI",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "636b12a5b365cc91",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+   "publishedAt": "2026-12-19T11:00:00.000Z",
+   "originalTitle": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "72f6cb9016f9410a",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "publishedAt": "2026-12-19T11:00:00.000Z",
+   "originalTitle": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "03b91129ffd3c3cb",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+   "publishedAt": "2026-12-19T10:00:00.000Z",
+   "originalTitle": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "9cd1ec5f14b4cfb5",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+   "publishedAt": "2026-12-19T10:00:00.000Z",
+   "originalTitle": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "c3b6df4b4630f790",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T09:26:00.000Z",
+   "originalTitle": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "1df19c8575fcd586",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261219_aws-ai-kiberbiztonsag-kutatas",
+   "publishedAt": "2026-12-19T09:03:00.000Z",
+   "originalTitle": "Körbeértünk, már AI-t is támad az AI",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "ca543b69869fc302",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/19/magyar-termeszettudomanyi-muzeum-amit-a-folyo-hoz-magaval-tisza-hulladek-folyoszennyezes",
+   "publishedAt": "2026-12-19T09:02:03.000Z",
+   "originalTitle": "A kiállítás, ami egy rakás szemét – de nem úgy",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "9638d2da89979541",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
+   "id": "5b0a00ed08e7c7f9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T09:00:00.000Z",
+   "originalTitle": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
   {
    "id": "de97b1334925a822",
    "sourceId": "hindu",
@@ -579,7 +1693,100 @@
    "originalTitle": "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-19T07:51:36.423Z"
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Google unveils Gemini Helium for high‑volume AI workflows",
+     "hu": "A Google bemutatta a Gemini Heliumot a nagy volumenű AI feladatokhoz"
+    },
+    "lede": {
+     "en": "Google launched Gemini Helium, claiming it outperforms Gemini Hydrogen with lower latency and cost.",
+     "hu": "A Google elindította a Gemini Heliumot, amely állítása szerint jobb teljesítményt nyújt alacsonyabb késleltetéssel és költséggel, mint a Gemini Hydrogen."
+    },
+    "facts": {
+     "en": [
+      "Google announced the Gemini Helium model.",
+      "Helium is positioned as superior to Gemini Hydrogen.",
+      "The claim focuses on stronger performance, lower latency, and reduced cost."
+     ],
+     "hu": [
+      "A Google bejelentette a Gemini Helium modellt.",
+      "A Heliumot a Gemini Hydrogen-nél jobbnak mutatják.",
+      "Az állítás a nagyobb teljesítményre, alacsonyabb késleltetésre és költségcsökkentésre fókuszál."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Google introduced Gemini Helium, a new AI model for large‑scale tasks.",
+      "It is said to beat Gemini Hydrogen in speed and cost efficiency.",
+      "The launch targets enterprises needing high‑volume AI processing."
+     ],
+     "hu": [
+      "A Google bemutatta a Gemini Heliumot, egy új AI modellt nagy‑léptékű feladatokhoz.",
+      "Azt állítják, hogy gyorsabb és költséghatékonyabb, mint a Gemini Hydrogen.",
+      "A bevezetés a nagy volumenű AI feldolgozást igénylő vállalkozásokat célozza."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "If the performance claims hold, Gemini Helium could raise the benchmark for AI model efficiency, prompting competitors to accelerate similar optimisations.",
+       "hu": "Ha a teljesítményre vonatkozó állítások igazak, a Gemini Helium emelheti az AI modellek hatékonysági mércét, ami versenytársakat ösztönözhet hasonló optimalizációra."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Enterprise users",
+       "hu": "Vállalati felhasználók"
+      },
+      "text": {
+       "en": "Lower latency and cost may make large‑scale AI adoption more attractive for businesses, potentially increasing cloud AI spend.",
+       "hu": "Az alacsonyabb késleltetés és költség vonzóbbá teheti a nagy‑léptékű AI használatát a vállalkozások számára, ami növelheti a felhő‑AI kiadásokat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Wider adoption of a cheaper, faster model could boost productivity in data‑intensive sectors, modestly supporting growth.",
+       "hu": "Az olcsóbb és gyorsabb modell szélesebb körű elterjedése növelheti a termelékenységet adatintenzív ágazatokban, ami mérsékelten támogathatja a növekedést."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global AI policy",
+       "hu": "Globális AI szabályozás"
+      },
+      "text": {
+       "en": "Demonstrating high‑volume efficiency may intensify discussions on AI resource usage and sustainability standards.",
+       "hu": "A nagy‑volumenű hatékonyság bemutatása fokozhatja a vitákat az AI erőforrás‑használat és fenntarthatósági szabványok körül."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the announcement that Gemini Helium outperforms Gemini Hydrogen with lower latency and cost.",
+     "hu": "Az alapján, hogy a Gemini Helium jobb teljesítményt, alacsonyabb késleltetést és költséget ígér a Gemini Hydrogenhez képest."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:08:50.291Z"
+   },
+   "hidden": false
   },
   {
    "id": "aa5751f1e126f09b",
@@ -2161,7 +3368,100 @@
    "originalTitle": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-18T18:53:10.350Z"
+   "fetchedAt": "2026-12-18T18:53:10.350Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Meta loses challenge to Ofcom fines",
+     "hu": "A Meta elvesztette a perét az Ofcom bírságjai ellen"
+    },
+    "lede": {
+     "en": "A UK court rejected Meta's challenge to Ofcom's fines under the Online Safety Act.",
+     "hu": "Egy brit bíróság elutasította a Meta Ofcom bírságokkal szembeni perét az Online Safety Act alapján."
+    },
+    "facts": {
+     "en": [
+      "Meta challenged Ofcom's authority to impose fines based on global revenue.",
+      "The court ruled against Meta, upholding the regulator's power.",
+      "Meta described the fine‑calculation method as disproportionate."
+     ],
+     "hu": [
+      "A Meta megtámadta az Ofcom jogát, hogy a globális bevétel alapján bírságot szabjon ki.",
+      "A bíróság a Meta ellen döntött, megerősítve a szabályozó hatalmát.",
+      "A Meta a bírságok aránytalanságát állította."
+     ]
+    },
+    "brief": {
+     "en": [
+      "UK court upholds Ofcom's fine‑setting power under the Online Safety Act.",
+      "Meta's legal challenge over revenue‑based fines was rejected.",
+      "The decision may reinforce regulator authority over global tech firms."
+     ],
+     "hu": [
+      "A brit bíróság megerősítette az Ofcom bírságképességét az Online Safety Act keretében.",
+      "A Meta a bevétel‑alapú bírságokkal szembeni perét elveszítette.",
+      "A döntés erősítheti a szabályozó hatalmát a globális techcégekkel szemben."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Companies may face higher fines calculated on worldwide revenue, prompting tighter compliance budgets.",
+       "hu": "A vállalatok nagyobb, globális bevétel alapján számított bírságokkal szembesülhetnek, ami szigorúbb megfelelési költségvetést eredményez."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Stricter enforcement could lead to faster removal of harmful content, improving platform safety.",
+       "hu": "A szigorúbb végrehajtás gyorsabb káros tartalom eltávolításához vezethet, javítva a platformok biztonságát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "The ruling may encourage other jurisdictions to adopt similar revenue‑based fine models for tech firms.",
+       "hu": "A döntés más joghatóságokat is ösztönözhet, hogy hasonló, bevétel‑alapú bírságmodelleket vezessenek be a techcégekre."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Higher regulatory costs could affect Meta's profit margins and investor sentiment.",
+       "hu": "A magasabb szabályozási költségek befolyásolhatják a Meta profitmarginjait és a befektetői hangulatot."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the court decision and Meta's statement in the article.",
+     "hu": "Az cikkben szereplő bírósági döntésen és a Meta nyilatkozatán alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:09:17.186Z"
+   },
+   "hidden": false
   },
   {
    "id": "9a9fe28c0fbacbea",
@@ -3218,7 +4518,86 @@
    "originalTitle": "Kétmillió AI-chipet gyártana jövőre a Huawei, de nincs könnyű dolga",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-18T18:53:10.350Z"
+   "fetchedAt": "2026-12-18T18:53:10.350Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Huawei aims to produce two million AI chips next year",
+     "hu": "A Huawei jövőre kétmillió AI-chipet tervez"
+    },
+    "lede": {
+     "en": "Huawei plans to manufacture two million AI chips in 2027, but a component shortage could jeopardise the target.",
+     "hu": "A Huawei 2027-re kétmillió AI-chip gyártását tűzte ki, de a komponenshiány veszélyeztetheti a célt."
+    },
+    "facts": {
+     "en": [
+      "Huawei intends to produce two million AI chips in the next year.",
+      "A shortage of components could threaten the achievement of this goal."
+     ],
+     "hu": [
+      "A Huawei jövőre kétmillió AI-chip gyártását tervezi.",
+      "A komponenshiány veszélyeztetheti a cél elérését."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Huawei sets a target of two million AI chips for 2027.",
+      "The plan relies on securing sufficient components.",
+      "Component shortages could delay or reduce production."
+     ],
+     "hu": [
+      "A Huawei 2027-re kétmillió AI-chipet tűz ki.",
+      "A terv a megfelelő komponensellátásra épül.",
+      "A komponenshiány késleltetheti vagy csökkentheti a gyártást."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Huawei / Business",
+       "hu": "Huawei / Üzlet"
+      },
+      "text": {
+       "en": "If component supplies are secured, Huawei could boost its AI chip market share; shortages would limit revenue growth.",
+       "hu": "Ha a komponensek biztosítottak, a Huawei növelheti AI-chip piaci részesedését; hiány esetén a bevételnövekedés korlátozott lesz."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Supply chain / Suppliers",
+       "hu": "Ellátási lánc / Beszállítók"
+      },
+      "text": {
+       "en": "High demand from Huawei may pressure component manufacturers, potentially leading to tighter inventories and higher prices.",
+       "hu": "A Huawei nagy kereslete nyomást gyakorolhat a komponensgyártókra, ami szűkebb készleteket és magasabb árakat eredményezhet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Industry competition / Users",
+       "hu": "Iparverseny / Felhasználók"
+      },
+      "text": {
+       "en": "Successful production could increase AI chip availability for Chinese tech firms, intensifying competition with foreign suppliers.",
+       "hu": "A sikeres gyártás növelheti az AI-chipek elérhetőségét a kínai techcégek számára, fokozva a versenyt a külföldi beszállítókkal."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Huawei's two‑million AI‑chip target and the risk of component shortages.",
+     "hu": "Az alapján, hogy a cikk a Huawei kétmillió AI-chip célját és a komponenshiány kockázatát említi."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:09:43.910Z"
+   },
+   "hidden": false
   },
   {
    "id": "58de2d5750645b5d",
@@ -3353,7 +4732,102 @@
    "originalTitle": "The shocking methane math of the data center boom",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-18T18:53:10.350Z"
+   "fetchedAt": "2026-12-18T18:53:10.350Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "energy",
+    "title": {
+     "en": "Data center boom may boost methane emissions",
+     "hu": "Az adatközpontok bővülése növelheti a metánkibocsátást"
+    },
+    "lede": {
+     "en": "Developers are planning data centers powered by reciprocating gas engines that leak significant methane.",
+     "hu": "Az adatközpont-fejlesztők olyan gázturbinákat terveznek, amelyek jelentős metánszivárgást okoznak."
+    },
+    "facts": {
+     "en": [
+      "Reciprocating engines can emit up to 2.8% methane slip, far higher than turbine plants.",
+      "Data centers using these engines could emit 70% more GHG per MWh than grid‑powered sites.",
+      "A proposed 8 GW off‑grid plant in West Virginia would use over 850 Caterpillar reciprocating engines.",
+      "Developers favor on‑site gas generation to avoid long grid‑connection delays."
+     ],
+     "hu": [
+      "A dugattyús motorok akár 2,8% metánszivárgást is okozhatnak, ami jóval több, mint a turbináké.",
+      "Az ilyen motorokkal működő adatközpontok 70%-kal több üvegházhatású gázt bocsátanak ki MWh‑onként a hálózati áramhoz képest.",
+      "A nyugati Virginiai 8 GW-os off‑grid üzem több mint 850 Caterpillar dugattyús motort használna.",
+      "A fejlesztők az on‑site gáztermelést részesítik előnyben a hosszú hálózati csatlakozási várakozási idő miatt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Reciprocating gas engines leak far more methane than conventional turbines.",
+      "Off‑grid data centers could emit up to 70% more greenhouse gases per MWh.",
+      "Speed to power drives developers to choose polluting, quickly available engines."
+     ],
+     "hu": [
+      "A dugattyús gázturbinák sokkal több metánt szivárogtatnak, mint a hagyományos turbina.",
+      "Az off‑grid adatközpontok akár 70%-kal több üvegházhatású gázt bocsáthatnak ki MWh‑onként.",
+      "A gyors energiaellátás miatt a fejlesztők a szennyezőbb, könnyen beszerezhető motorokat választják."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Higher methane emissions accelerate climate warming, undermining emission‑reduction goals.",
+       "hu": "A megnövekedett metánkibocsátás felgyorsítja a globális felmelegedést, aláássa a kibocsátáscsökkentési célokat."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Data‑center economics",
+       "hu": "Adatközponti gazdaság"
+      },
+      "text": {
+       "en": "Developers may gain early revenue but face higher operating costs and potential carbon‑price penalties.",
+       "hu": "A fejlesztők korai bevételt szerezhetnek, de magasabb üzemeltetési költségek és szén-díjak várhatók."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Regulation",
+       "hu": "Politika / Szabályozás"
+      },
+      "text": {
+       "en": "Visible methane leakage could prompt stricter off‑grid generation rules or carbon‑tax adjustments.",
+       "hu": "A nyilvánvaló metánszivárgás szigorúbb szabályozáshoz vagy szénadó módosításhoz vezethet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Tech industry reputation",
+       "hu": "Tech ipar hírneve"
+      },
+      "text": {
+       "en": "Public scrutiny of AI‑driven data centers may pressure firms to adopt cleaner power solutions.",
+       "hu": "A nyilvános figyelem az AI‑adatközpontokra nyomást gyakorolhat a tisztább energia megoldásokra."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of methane slip rates, emission comparisons, and developer motivations.",
+     "hu": "Az elemzés az írásban szereplő metánszivárgási arányok, kibocsátási összehasonlítások és a fejlesztők motivációi alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T22:10:11.049Z"
+   },
+   "hidden": false
   },
   {
    "id": "c9e295508663b696",
@@ -7608,6 +9082,16 @@
    "fetchedAt": "2026-12-17T16:31:35.474Z"
   },
   {
+   "id": "a06fb1564f92e474",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/home-depot-promo-code/",
+   "publishedAt": "2026-12-17T06:00:00.000Z",
+   "originalTitle": "Home Depot Promo Codes: 30% Off in December 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T22:05:36.783Z"
+  },
+  {
    "id": "b0463c912d632992",
    "sourceId": "heise",
    "url": "https://www.heise.de/news/Viele-wuerden-ihren-Job-gern-aus-dem-Ausland-erledigen-11563830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -9043,485 +10527,6 @@
    "originalTitle": "Bots have taken over the internet. The data confirms it",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "1382eab0380dd5c3",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "publishedAt": "2026-12-16T14:00:00.000Z",
-   "originalTitle": "heise+ | Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "d3082033b7f7e9e6",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-Update-kompakt-Gesundheits-KI-Skydive-College-Abschluss-Buecher-fuer-KI-11561918.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T14:00:00.000Z",
-   "originalTitle": "KI-Update kompakt: Gesundheits-KI, Skydive, College-Abschluss, Bücher für KI",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "fbc7d270790a8d64",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-   "publishedAt": "2026-12-16T13:57:42.000Z",
-   "originalTitle": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6a2e60feb61a0b2a",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Jira-und-Confluence-Anwender-finanzieren-ihren-Plan-B-11563308.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T13:56:00.000Z",
-   "originalTitle": "Jira und Confluence: Anwender finanzieren ihren Plan B",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "5822a9c91b1a73fa",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T13:38:00.000Z",
-   "originalTitle": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "320a5dfdd5f98104",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-16T13:31:55.000Z",
-   "originalTitle": "Meta launches changes for teens in US following $18bn settlement",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "e5d3209b734851b5",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "publishedAt": "2026-12-16T13:30:00.000Z",
-   "originalTitle": "Modernizing enterprise infrastructure for AI",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ba74fe0c51d63fce",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_anthropic-claude-sajat-widget-keszitese-iphone-android",
-   "publishedAt": "2026-12-16T13:03:00.000Z",
-   "originalTitle": "Az androidosok és az iPhone-osok is örülhetnek: bárki csinálhat magának saját widgetet",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "466db88afb323358",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "publishedAt": "2026-12-16T13:00:00.000Z",
-   "originalTitle": "Making data security an advantage in the AI era",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "bf7bab9531909500",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T13:00:00.000Z",
-   "originalTitle": "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "3c40c8c3c96303d3",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T12:59:00.000Z",
-   "originalTitle": "Klassisches Outlook bleibt bis mindestens 2035",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6e508f663e68bc63",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/daralo/71324/ai-agent-shopping-bevasarlas-online-kereskedelem-groww-digital-eker-pulzus.html",
-   "publishedAt": "2026-12-16T12:57:03.000Z",
-   "originalTitle": "Itthon egyelőre kimutathatatlanok az AI-agentek által indított vásárlások",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "ai",
-    "title": {
-     "en": "AI agents' purchases remain undetectable in Hungary",
-     "hu": "Az AI-ügynökök vásárlásai Magyarországon még kimutathatatlanok"
-    },
-    "lede": {
-     "en": "AI‑driven shopping transactions cannot yet be identified in Hungary, while chatbot traffic is growing.",
-     "hu": "Az AI‑ügynökök által indított vásárlások Magyarországon még nem azonosíthatók, miközben a chatbot forgalom nő."
-    },
-    "facts": {
-     "en": [
-      "AI‑agent‑initiated purchases are currently undetectable in Hungary.",
-      "An increasing share of e‑commerce traffic originates from chatbots."
-     ],
-     "hu": [
-      "Az AI‑ügynökök által indított vásárlások jelenleg nem kimutathatók Magyarországon.",
-      "A forgalom egyre nagyobb része chatbotokból származik."
-     ]
-    },
-    "brief": {
-     "en": [
-      "AI‑driven purchases cannot be tracked in Hungary yet.",
-      "Chatbot‑generated traffic is rising in online retail.",
-      "Lack of detection hampers analysis of AI‑agent impact."
-     ],
-     "hu": [
-      "Az AI‑ügynökök vásárlásai még nem követhetők Magyarországon.",
-      "A chatbotokból származó forgalom nő az e‑kereskedelemben.",
-      "A kimutathatóság hiánya nehezíti az AI‑ügynökök hatásának elemzését."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Companies cannot yet measure AI‑agent sales, limiting data‑driven optimisation of chatbot commerce.",
-       "hu": "A cégek nem tudják mérni az AI‑ügynökök értékesítését, ami korlátozza a chatbot kereskedelem adat‑vezérelt optimalizálását."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "Consumers may be unaware of AI‑mediated purchases, affecting transparency and trust.",
-       "hu": "A felhasználók esetleg nem tudják, hogy AI közvetíti a vásárlást, ami a transzparenciát és a bizalmat érinti."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Regulation",
-       "hu": "Szabályozás"
-      },
-      "text": {
-       "en": "Authorities may need new tools to detect AI‑agent transactions, prompting policy development.",
-       "hu": "A hatóságoknak új eszközökre lehet szükségük az AI‑ügynökök tranzakcióinak felderítéséhez, ami szabályozási fejlesztést indíthat."
-      },
-      "when": "months",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article stating AI‑agent purchases are undetectable and chatbot traffic is rising.",
-     "hu": "Az alapján, hogy a cikk szerint az AI‑ügynökök vásárlásai nem kimutathatók, a chatbot forgalom pedig nő."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:06:15.488Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "f0a2ba03a3240077",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/tests/Jourist-ScanFellow-Mobile-Aufsichtkamera-fuer-schnelle-Dokumentenscans-im-Test-11503428.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "publishedAt": "2026-12-16T12:30:00.000Z",
-   "originalTitle": "heise+ | Jourist ScanFellow: Mobile Aufsichtkamera für schnelle Dokumentenscans im Test",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "06233bd4bbec8e0c",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T12:30:00.000Z",
-   "originalTitle": "Audi-Werk in Georgia: VW-Aufsichtsrat genehmigt 4-Milliarden-Dollar-Projekt",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "cae0bbd1e356afa8",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "publishedAt": "2026-12-16T12:15:53.000Z",
-   "originalTitle": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "bfbab986c5ec36a1",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_microsoft-windows-11-frissites-elindulas-hiba",
-   "publishedAt": "2026-12-16T12:03:00.000Z",
-   "originalTitle": "Nem indul el a Windows, újabb hibát kellett sürgősen javítani a rendszerben",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "7ab1d59d248913d6",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-   "publishedAt": "2026-12-16T12:00:00.000Z",
-   "originalTitle": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "f4e3e26a0441d6f9",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Android-Canary-2612-Notification-Badges-fuer-Apps-und-Barrierefreiheitsoptionen-11563116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:55:00.000Z",
-   "originalTitle": "Android Canary: Google testet App-Badges mit Zählfunktion",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "73234b9917d23153",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_orosz-ceg-csalas-ai-orosz-hadsereg-toborzas-haboru-kulfoldiek",
-   "publishedAt": "2026-12-16T11:51:52.000Z",
-   "originalTitle": "Egy orosz informatikai cég AI-jal próbált külföldieket becsalni a hadseregbe",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "07895c5580e4c666",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-   "publishedAt": "2026-12-16T11:45:00.000Z",
-   "originalTitle": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ffdf7ede9e816f49",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/TSMC-Weltgroesster-Chipauftragsfertiger-baut-zweiten-US-Campus-in-Texas-11563044.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:38:00.000Z",
-   "originalTitle": "TSMC: Weltgrößter Chipauftragsfertiger baut zweiten US-Campus in Texas",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6f1509997fc90ff7",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-   "publishedAt": "2026-12-16T11:33:00.000Z",
-   "originalTitle": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "a60c4da873efd685",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
-   "publishedAt": "2026-12-16T11:30:00.000Z",
-   "originalTitle": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ee9b14b8e10e9354",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/review/lectric-xp-lite-3/",
-   "publishedAt": "2026-12-16T11:15:00.000Z",
-   "originalTitle": "Lectric XP Lite3 Review: Beginner-First",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "76e715bc3c9ea29b",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Interview-Wireshark-automatisieren-und-fuer-forensische-Analyse-nutzen-11560413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:15:00.000Z",
-   "originalTitle": "Interview: Wireshark automatisieren und für forensische Analyse nutzen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "9bde98dc924e9b37",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71323/wikipedia-wikimedia-foundation-koltsegek-hardver-ai-forgalom-bot-traffic.html",
-   "publishedAt": "2026-12-16T11:14:08.000Z",
-   "originalTitle": "Komoly kihívásokkal néz szembe a Wikipedia az AI-nak köszönhetően",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "75197871a0fceabe",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-und-Urheberrecht-New-York-Times-schliesst-Abkommen-mit-Google-11563062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:14:00.000Z",
-   "originalTitle": "KI und Urheberrecht: New York Times schließt Abkommen mit Google",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ab68f89dacd0311d",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Souveraene-Google-Cloud-Wie-Thales-US-Zugriffe-und-Update-Risiken-abfedern-will-11563006.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:06:00.000Z",
-   "originalTitle": "S3NS: So will Thales die souveräne Google-Cloud gegen US-Zugriffe absichern",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "27fc12a115043e8e",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/AI-Hulud-Dieser-neuartige-Virus-zielt-auf-KI-Coding-Agenten-11563000.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:04:00.000Z",
-   "originalTitle": "AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "466c26b8dc63a874",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-   "publishedAt": "2026-12-16T11:00:00.000Z",
-   "originalTitle": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "60fab3839a09a4ae",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/best-smart-bird-feeders/",
-   "publishedAt": "2026-12-16T11:00:00.000Z",
-   "originalTitle": "The Best Smart Bird Feeders for Backyard Birding (2026)",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "71268eb670296c85",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:00:00.000Z",
-   "originalTitle": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "47efb598cf2d1fef",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T11:00:00.000Z",
-   "originalTitle": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "24df0bd7b11c1aea",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Oracle-Patchday-305-Sicherheitspatches-fuer-diverse-Programme-11562920.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T10:59:00.000Z",
-   "originalTitle": "Oracle verteilt 305 Softwareflicken am Dezember-Patchday",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "16c44d0840f743c1",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_otp-mobilbank-app-frissites",
-   "publishedAt": "2026-12-16T10:50:11.000Z",
-   "originalTitle": "Teljesen megváltozik az OTP MobilBank",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "4617ecd3b51ee059",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/best-laptop-deals-december-2026/",
-   "publishedAt": "2026-12-16T10:45:00.000Z",
-   "originalTitle": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "9463f29e4901c94c",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/N-central-Schadcode-Attacken-auf-verwaltete-Windows-PCs-moeglich-11562934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T10:36:00.000Z",
-   "originalTitle": "N-central: Schadcode-Attacken auf verwaltete Windows-PCs möglich",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "d6a61aac0c7e1589",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-   "publishedAt": "2026-12-16T10:30:00.000Z",
-   "originalTitle": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "a1379e4ec34ccb19",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T10:27:00.000Z",
-   "originalTitle": "BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "598a327dc9c7c108",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T10:22:00.000Z",
-   "originalTitle": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
-   "country": "DE",
-   "lang": "de",
    "fetchedAt": "2026-12-16T23:02:28.111Z"
   }
  ]
