@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:53:10.350Z",
+ "generatedAt": "2026-12-19T07:51:36.423Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 9
+    "new": 6
    }
   },
   {
@@ -33,7 +33,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 3
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 12
+    "new": 4
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 10
+    "new": 4
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 2
+    "new": 1
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 50
+    "new": 6
    }
   },
   {
@@ -123,7 +123,7 @@
    "health": {
     "ok": true,
     "items": 22,
-    "new": 3
+    "new": 0
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 14
+    "new": 2
    }
   },
   {
@@ -153,7 +153,7 @@
    "health": {
     "ok": true,
     "items": 1,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -168,11 +168,1134 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 3
+    "new": 9
    }
   }
  ],
  "items": [
+  {
+   "id": "de97b1334925a822",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+   "publishedAt": "2026-12-19T07:42:22.000Z",
+   "originalTitle": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "NCPCR drafts child social media guidelines, opens comments",
+     "hu": "Az NCPCR gyermekek közösségi média irányelveket tervez, nyílt a hozzászólás"
+    },
+    "lede": {
+     "en": "India's NCPCR issued draft rules for all online services used by under‑18s and invited feedback.",
+     "hu": "Az indiai NCPCR közzétette a 18 év alattiak által használt online szolgáltatásokra vonatkozó tervezetet, és visszajelzést kért."
+    },
+    "facts": {
+     "en": [
+      "The draft guidelines cover social media, gaming, messaging, video‑sharing, AI and education services.",
+      "They apply to any platform accessed by users under 18, including foreign services operating in India.",
+      "The NCPCR is seeking public comments on the draft."
+     ],
+     "hu": [
+      "A tervezet a közösségi médiát, játékot, üzenetküldést, videómegosztást, AI‑t és oktatási szolgáltatásokat fedi le.",
+      "Az irányelvek minden, 18 év alattiak által használt platformra vonatkoznak, beleértve a külföldi, Indiában működő szolgáltatásokat.",
+      "Az NCPCR nyilvános hozzászólásokat kér a tervezetről."
+     ]
+    },
+    "brief": {
+     "en": [
+      "NCPCR releases draft rules for all online services used by minors.",
+      "Guidelines span social media, gaming, messaging, video, AI and education platforms.",
+      "Public feedback is now being solicited to shape final regulations."
+     ],
+     "hu": [
+      "Az NCPCR közzétette a kiskorúak által használt online szolgáltatásokra vonatkozó tervezetet.",
+      "Az irányelvek a közösségi médiát, játékot, üzenetküldést, videót, AI‑t és oktatást érintik.",
+      "Nyilvános visszajelzéseket kérnek a végleges szabályozás kialakításához."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Platforms will need to adjust policies and possibly redesign features to comply with child‑safety rules, increasing compliance costs.",
+       "hu": "A platformoknak módosítaniuk kell a szabályzatokat és esetleg újratervezniük a funkciókat a gyermekvédelmi előírásoknak megfelelően, ami növeli a megfelelési költségeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Children may see stricter age verification and content limits, affecting their online experience.",
+       "hu": "A gyermekek szigorúbb életkor-ellenőrzést és tartalmi korlátozásokat kaphatnak, ami befolyásolja online élményüket."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Compliance requirements could slow market entry for new foreign apps, influencing investment flows into India's digital sector.",
+       "hu": "A megfelelési követelmények lassíthatják az új külföldi alkalmazások piacra lépését, ami befolyásolhatja a befektetéseket az indiai digitális szektorban."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "India's draft may set a precedent, prompting other countries to adopt similar child‑online‑use frameworks.",
+       "hu": "India tervezete precedenst teremthet, és más országok is hasonló gyermek‑online‑használati kereteket hozhatnak létre."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating the draft covers multiple online services for under‑18s and invites public comments.",
+     "hu": "Az alapján, hogy a cikk szerint a tervezet több online szolgáltatást érint 18 év alattiak számára, és nyilvános hozzászólásokat kér."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:51:41.258Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "d377736bb2915b42",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261219_idc-elorejelzes-a-pc-es-mobilpiacrol",
+   "publishedAt": "2026-12-19T07:03:00.000Z",
+   "originalTitle": "Lehet, hogy az ön pénztárcája is megsínyli, hogy történelmi mélypontjára zuhanhat a PC- és mobilpiac",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "IDC predicts historic lows for PC and smartphone markets",
+     "hu": "Az IDC előrejelzi a PC- és okostelefon-piac történelmi mélypontját"
+    },
+    "lede": {
+     "en": "IDC forecasts that PC sales could hit their lowest level since 2005 and smartphone shipments may fall below one billion units in 2027.",
+     "hu": "Az IDC szerint 2027-ban a PC-értékesítés a 2005 óta legmélyebb szintre süllyed, az okostelefon-gyártás pedig először esik egymilliárd darab alá."
+    },
+    "facts": {
+     "en": [
+      "IDC expects PC sales in 2027 to reach a depth not seen since 2005.",
+      "IDC projects smartphone shipments in 2027 to drop below one billion units for the first time since 2012."
+     ],
+     "hu": [
+      "Az IDC szerint 2027-ban a PC-értékesítés olyan mélységbe süllyed, amit 2005 óta nem látott a piac.",
+      "Az IDC előrejelzése szerint 2027-ban az okostelefon-gyártás először esik egymilliárd darab alá 2012 óta."
+     ]
+    },
+    "brief": {
+     "en": [
+      "IDC forecasts record low PC sales for 2027, the deepest since 2005.",
+      "Smartphone shipments are predicted to fall below one billion units, a first since 2012.",
+      "Both trends suggest a broad slowdown in consumer hardware demand."
+     ],
+     "hu": [
+      "Az IDC 2027-ra rekord mély PC-értékesítést jósol, ami 2005 óta a legmélyebb.",
+      "Az okostelefon-gyártás először esik egymilliárd darab alá 2012 óta.",
+      "A két trend a fogyasztói hardver iránti kereslet általános lassulását jelzi."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Manufacturers may cut production capacity and delay new product launches, affecting supply chains.",
+       "hu": "A gyártók csökkenthetik a termelési kapacitást és késleltethetik az új termékek bevezetését, ami a beszállítói láncokra hat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Lower sales could lead to more discounts and older devices staying in use longer.",
+       "hu": "A csökkenő eladások valószínűleg több kedvezményt eredményeznek, és a régebbi eszközök tovább maradhatnak használatban."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Reduced hardware demand may depress revenues for component makers and affect related stock performance.",
+       "hu": "A hardver iránti kereslet csökkenése csökkentheti az alkatrészgyártók bevételeit és befolyásolhatja a részvényárfolyamokat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Slower turnover of devices could lower e‑waste generation in the near term.",
+       "hu": "Az eszközök lassabb cseréje a közeljövőben csökkentheti az elektronikus hulladék mennyiségét."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on IDC's sales forecasts for PCs and smartphones cited in the article.",
+     "hu": "Az IDC PC- és okostelefon-értékesítési előrejelzései alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:52:08.034Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "36a1447a210a8945",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T07:00:00.000Z",
+   "originalTitle": "Licht und Farben halten inne: Die Bilder der Woche 51",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Pictures Pause Time: Week 51 Highlights",
+     "hu": "Képek megállítják az időt: 51. hét kiemelkedői"
+    },
+    "lede": {
+     "en": "A selection of still images from winter peaks, forests and water is presented.",
+     "hu": "Egy válogatás nyugalmas, téli csúcsok, erdők és víz képeiből került bemutatásra."
+    },
+    "facts": {
+     "en": [
+      "The article shows a collection of photographs.",
+      "The pictures depict winter mountains, forests and water.",
+      "They aim to capture quiet moments."
+     ],
+     "hu": [
+      "A cikk egy fotógyűjteményt mutat be.",
+      "A képek téli hegycsúcsokat, erdőket és vizet ábrázolnak.",
+      "A cél a nyugodt pillanatok megragadása."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A photo roundup for week 51 is published.",
+      "Images feature winter landscapes of peaks, woods and water.",
+      "The collection emphasizes still, quiet moments."
+     ],
+     "hu": [
+      "Megjelent a 51. hét képgalériája.",
+      "A képek téli tájakat mutatnak hegyekkel, erdőkkel és vízzel.",
+      "A válogatás a nyugodt, csendes pillanatokra fókuszál."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Culture / Media",
+       "hu": "Kultúra / Média"
+      },
+      "text": {
+       "en": "The gallery offers visual inspiration, potentially influencing photographers and visual storytellers.",
+       "hu": "A galéria vizuális inspirációt nyújt, ami befolyásolhatja a fotósokat és a képtörténetmesélőket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Public mood",
+       "hu": "Közönség hangulata"
+      },
+      "text": {
+       "en": "Seeing calm winter scenes may provide a brief emotional respite for readers.",
+       "hu": "A nyugodt téli jelenetek megtekintése rövid érzelmi szünetet nyújthat az olvasóknak."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tourism interest",
+       "hu": "Turizmus érdeklődés"
+      },
+      "text": {
+       "en": "The images could spark interest in visiting the depicted natural locations.",
+       "hu": "A képek felkelthetik az érdeklődést a bemutatott természeti helyek felkeresése iránt."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the photo selection.",
+     "hu": "Az elemzés a cikkben leírt képválasztáson alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:52:34.483Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "85cf91aa3c098461",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+   "publishedAt": "2026-12-19T06:43:52.000Z",
+   "originalTitle": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Anthropic pledges $100 million for biology conjecture grants",
+     "hu": "Az Anthropic 100 millió dollár támogatást ígér biológiai sejtésekhez"
+    },
+    "lede": {
+     "en": "Anthropic announced a $100 million grant program to test hundreds of biology “Claude Conjectures.”",
+     "hu": "Az Anthropic bejelentett egy 100 millió dolláros támogatási programot a biológiai „Claude sejtések” tesztelésére."
+    },
+    "facts": {
+     "en": [
+      "Anthropic will provide $100 million in grants.",
+      "The grants aim to prove hundreds of biology conjectures.",
+      "Each Claude Conjecture includes a claim, supporting evidence, importance and research ideas."
+     ],
+     "hu": [
+      "Az Anthropic 100 millió dollár támogatást biztosít.",
+      "A támogatás a biológiai sejtések több száz bizonyítását célozza.",
+      "Minden Claude sejtés tartalmaz állítást, bizonyítékot, jelentőséget és kutatási ötleteket."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Anthropic launches a $100 M grant scheme for biology research.",
+      "Hundreds of AI‑generated Claude Conjectures will be targeted.",
+      "Each conjecture details claim, evidence, relevance and next‑step ideas."
+     ],
+     "hu": [
+      "Az Anthropic 100 M dolláros támogatási programot indít biológiai kutatáshoz.",
+      "Több száz AI‑által generált Claude sejtés kerül fókuszba.",
+      "Minden sejtés tartalmazza az állítást, bizonyítékot, jelentőséget és a következő lépéseket."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Science research",
+       "hu": "Tudományos kutatás"
+      },
+      "text": {
+       "en": "The large grant pool can accelerate validation of AI‑generated hypotheses, potentially shortening the time to new biological insights.",
+       "hu": "A jelentős támogatási alap felgyorsíthatja az AI‑által generált hipotézisek validálását, így gyorsabbá téve az új biológiai felfedezéseket."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Technológiai ipar"
+      },
+      "text": {
+       "en": "Success could showcase the value of large language models in scientific discovery, encouraging more AI firms to fund research programs.",
+       "hu": "A siker bemutathatja a nagy nyelvi modellek tudományos felfedezésekben betöltött szerepét, és más AI vállalatokat is ösztönözhet a kutatási programok támogatására."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Funding landscape",
+       "hu": "Finanszírozási környezet"
+      },
+      "text": {
+       "en": "Traditional grant agencies may feel pressure to adopt AI‑driven proposal evaluation to stay competitive.",
+       "hu": "A hagyományos támogatási szervezetek nyomásra kerülhetnek, hogy AI‑alapú értékelést vezessenek be a versenyképesség megőrzése érdekében."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Long‑term biotech",
+       "hu": "Hosszú távú biotechnológia"
+      },
+      "text": {
+       "en": "If many conjectures are proved, it could lead to new drug targets or therapies, impacting healthcare over years.",
+       "hu": "Ha sok sejtést sikerül bizonyítani, új gyógyszercélpontok vagy terápiák alakulhatnak ki, ami hosszú távon befolyásolja az egészségügyet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statement of Anthropic’s $100 M grant program and description of Claude Conjectures.",
+     "hu": "Az cikkben szereplő Anthropic 100 M dolláros támogatási programra és a Claude sejtések leírására épít."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:56:37.656Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "c1a406f315e81ba6",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
+   "publishedAt": "2026-12-19T06:43:52.000Z",
+   "originalTitle": "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "aa5751f1e126f09b",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/vevor-promo-code/",
+   "publishedAt": "2026-12-19T06:00:00.000Z",
+   "originalTitle": "Vevor Coupon Codes & Discounts for January 2027",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "business",
+    "title": {
+     "en": "How to Save on Vevor Machinery and Tools",
+     "hu": "Hogyan spórolj a Vevor gépeken és szerszámokon"
+    },
+    "lede": {
+     "en": "The article explains ways to use Vevor promo codes to lower prices on equipment.",
+     "hu": "A cikk bemutatja, hogyan lehet Vevor kuponkódokkal csökkenteni a berendezések árait."
+    },
+    "facts": {
+     "en": [
+      "The piece lists verified Vevor coupon codes for January 2027.",
+      "It gives checkout strategies to maximize savings on machinery, home tools, and heavy‑duty equipment."
+     ],
+     "hu": [
+      "A cikk felsorolja a 2027. januárra érvényes Vevor kuponkódokat.",
+      "Tippeket ad a pénzmegtakarításra gépek, háztartási szerszámok és nehézgépek vásárlásakor."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Vevor promo codes for early 2027 are compiled.",
+      "Checkout tricks help lower the cost of industrial and home equipment.",
+      "Consumers can achieve bigger discounts by following the guide."
+     ],
+     "hu": [
+      "Összegyűjtötték a 2027. januári Vevor kuponkódokat.",
+      "A fizetésnél alkalmazható trükkök csökkentik a gépek és szerszámok árát.",
+      "A vásárlók nagyobb megtakarítást érhetnek el a leírtak szerint."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Vásárlók"
+      },
+      "text": {
+       "en": "Following the tips can directly reduce out‑of‑pocket costs for buyers of machinery and tools.",
+       "hu": "A tippek alkalmazásával a vásárlók közvetlenül csökkenthetik a gépek és szerszámok költségét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Vevor sales",
+       "hu": "Vevor értékesítés"
+      },
+      "text": {
+       "en": "Promoted discounts may boost short‑term sales volume as shoppers seek the best deals.",
+       "hu": "A népszerű kedvezmények rövid távon növelhetik a Vevor eladásait, mivel a vásárlók a legjobb ajánlatokat keresik."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Online retail competition",
+       "hu": "Online kiskereskedelmi verseny"
+      },
+      "text": {
+       "en": "Wider awareness of coupon strategies could pressure other sellers to offer similar promotions.",
+       "hu": "A kuponstratégiák szélesebb körű ismertsége nyomást gyakorolhat más eladókra, hogy hasonló akciókat kínáljanak."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Market pricing dynamics",
+       "hu": "Piaci árképzés"
+      },
+      "text": {
+       "en": "Frequent discounting may influence perceived value of heavy‑duty equipment over the longer term.",
+       "hu": "A gyakori kedvezmények hosszú távon befolyásolhatják a nehézgépek értékének megítélését."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Vevor promo codes and saving strategies.",
+     "hu": "Az elemzés a Vevor kuponkódok és megtakarítási tippek leírásán alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:53:01.310Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "0072626fc8acfabe",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/dazn-promo-code/",
+   "publishedAt": "2026-12-19T06:00:00.000Z",
+   "originalTitle": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "f8a691f0fff4694d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T06:00:00.000Z",
+   "originalTitle": "Kommentar: Wer programmiert hier wen arbeitslos?",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "b4c3929fb2034522",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Der-optimale-Selbstbau-PC-trotz-Speicherkrise-c-t-uplink-11565258.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T05:30:00.000Z",
+   "originalTitle": "Der optimale Selbstbau-PC – trotz Speicherkrise | c’t uplink",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "15ee484447e3a3ea",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/nvidia-board-consulted-us-national-security-officials-before-jensen-huangs-return/article71833963.ece",
+   "publishedAt": "2026-12-19T05:20:36.000Z",
+   "originalTitle": "Nvidia board consulted U.S. national security officials before Jensen Huang's return",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "885c5a6172c28463",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-sahen-2026-am-besten-aus-11565042.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-19T05:02:00.000Z",
+   "originalTitle": "Heimkino-Jahresrückblick: Diese Filme sahen 2026 am besten aus",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "dd3e1e7a08f6091c",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece",
+   "publishedAt": "2026-12-19T04:57:54.000Z",
+   "originalTitle": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "1768b72b8b3a0b59",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece",
+   "publishedAt": "2026-12-19T04:35:47.000Z",
+   "originalTitle": "Anthropic expands Claude safeguards, to block pretraining research",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "2f4598bbd41c895c",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece",
+   "publishedAt": "2026-12-19T04:22:22.000Z",
+   "originalTitle": "Second Google engineer resigns publicly amid AI concerns",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "18f9dc8c2b1fcce1",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-19T01:00:00.000Z",
+   "originalTitle": "Tech Now",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "BBC's Tech Now looks at GTA's global rise",
+     "hu": "A BBC Tech Now a GTA globális felemelkedését vizsgálja"
+    },
+    "lede": {
+     "en": "Laura Cress examines how Grand Theft Auto became a worldwide gaming phenomenon.",
+     "hu": "Laura Cress azt vizsgálja, hogyan vált a Grand Theft Auto globális játékjelenséggé."
+    },
+    "facts": {
+     "en": [
+      "BBC News Technology aired a programme called Tech Now.",
+      "The episode is presented by Laura Cress.",
+      "It focuses on the rise of Grand Theft Auto as a global gaming phenomenon."
+     ],
+     "hu": [
+      "A BBC News Technology adta a Tech Now című műsort.",
+      "Az epizódot Laura Cress vezeti.",
+      "A Grand Theft Auto globális játékjelenséggé válásának történetét mutatja be."
+     ]
+    },
+    "brief": {
+     "en": [
+      "BBC's Tech Now aired a special on Grand Theft Auto.",
+      "Presenter Laura Cress traces the game's worldwide popularity.",
+      "The show highlights GTA's impact on the gaming market."
+     ],
+     "hu": [
+      "A BBC Tech Now külön epizódot közvetített a Grand Theft Autóról.",
+      "Laura Cress bemutatja a játék globális népszerűségét.",
+      "A műsor kiemeli a GTA piaci hatását."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Gaming industry",
+       "hu": "Játékipar"
+      },
+      "text": {
+       "en": "The programme underscores GTA's role in driving revenue and influencing game design trends.",
+       "hu": "A műsor rámutat, hogy a GTA jelentős bevételt generál és befolyásolja a játéktervezési trendeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Cultural influence",
+       "hu": "Kulturális hatás"
+      },
+      "text": {
+       "en": "Highlighting GTA's global reach may reinforce its status as a cultural reference point.",
+       "hu": "A GTA globális elterjedésének bemutatása erősítheti kulturális referenciaként betöltött szerepét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory scrutiny",
+       "hu": "Szabályozói felügyelet"
+      },
+      "text": {
+       "en": "Increased visibility could prompt further discussion on game content regulation worldwide.",
+       "hu": "A nagyobb láthatóság további vitákat indíthat a játékok tartalmának szabályozásáról globálisan."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Tech media coverage",
+       "hu": "Tech média lefedettség"
+      },
+      "text": {
+       "en": "BBC's focus may encourage other outlets to produce similar deep‑dive features on popular games.",
+       "hu": "A BBC fókusza arra ösztönözheti a többi médiumot, hogy hasonló mélyinterjúkat készítsen népszerű játékokról."
+      },
+      "when": "short",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the BBC Tech Now episode description and its focus on GTA's global phenomenon.",
+     "hu": "A BBC Tech Now epizód leírásán és a GTA globális jelenségére irányuló fókuszán alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:53:27.989Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "92b78ba7f8d59ce7",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+   "publishedAt": "2026-12-18T23:47:42.000Z",
+   "originalTitle": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Linux app support fixes major Googlebooks issue",
+     "hu": "Linux-alkalmazás támogatás orvosolja a Googlebooks fő problémáját"
+    },
+    "lede": {
+     "en": "Googlebooks now run a full desktop Chrome on Linux thanks to the new Apps Lab release.",
+     "hu": "A Googlebooks most már teljes asztali Chrome-ot futtat Linuxon az új Apps Lab kiadással."
+    },
+    "facts": {
+     "en": [
+      "Earlier this year Googlebooks were limited to mobile browsers.",
+      "The Android Chrome version shipped with Googlebooks lacked desktop features such as multiple profiles.",
+      "Apps Lab released a Linux version of Chrome that includes profiles and extensions.",
+      "The author tested it on an Asus Googlebook 14."
+     ],
+     "hu": [
+      "A Googlebooks korábban csak mobil böngészőkkel volt elérhető.",
+      "Az Android Chrome változat nem tartalmazott asztali funkciókat, például több profilt.",
+      "Az Apps Lab kiadta a Linuxos Chrome-ot, amely támogatja a profilokat és a kiegészítőket.",
+      "A szerző egy Asus Googlebook 14-en tesztelte."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Googlebooks now have a full desktop Chrome on Linux.",
+      "The Linux Chrome includes profiles and extensions missing on Android.",
+      "Testing was done on an Asus Googlebook 14."
+     ],
+     "hu": [
+      "A Googlebooks most már teljes asztali Chrome-ot kap Linuxon.",
+      "A Linuxos Chrome tartalmaz profilokat és kiegészítőket, amik hiányoztak Androidon.",
+      "Az Asus Googlebook 14-en történt a tesztelés."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Linux users can now use Googlebooks with a full desktop Chrome, improving productivity and feature access.",
+       "hu": "A Linux felhasználók most teljes asztali Chrome-mal használhatják a Googlebooks-ot, ami növeli a hatékonyságot és a funkciók elérhetőségét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Device makers",
+       "hu": "Eszközgyártók"
+      },
+      "text": {
+       "en": "The availability of a desktop Chrome may make Linux laptops like the Googlebook more attractive to buyers.",
+       "hu": "A teljes asztali Chrome elérhetősége vonzóbbá teheti a Linuxos laptopokat, például a Googlebookot a vásárlók számára."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Chrome ecosystem",
+       "hu": "Chrome ökoszisztéma"
+      },
+      "text": {
+       "en": "Supporting Linux desktop Chrome expands the platform’s reach beyond mobile, potentially increasing extension usage.",
+       "hu": "A Linux asztali Chrome támogatása kiterjeszti a platform elérését a mobilon túl, ami növelheti a kiegészítők használatát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Market perception",
+       "hu": "Piaci megítélés"
+      },
+      "text": {
+       "en": "Positive coverage may improve Googlebooks’ reputation as a fully featured service.",
+       "hu": "A pozitív cikkek javíthatják a Googlebooks megítélését, mint teljes funkcionalitású szolgáltatást."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the Apps Lab Linux Chrome release and testing details.",
+     "hu": "Az cikkben leírt Apps Lab Linux Chrome kiadás és a tesztelés részletei alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:53:54.953Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "c6e2a6e081737f45",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+   "publishedAt": "2026-12-18T23:41:56.000Z",
+   "originalTitle": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "6a4469b64a5fb136",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "publishedAt": "2026-12-18T23:23:02.000Z",
+   "originalTitle": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Chemists make recyclable plastic from air CO₂",
+     "hu": "Kémikusok újrahasznosítható műanyagot készítenek a levegő CO₂‑jából"
+    },
+    "lede": {
+     "en": "Researchers demonstrated a room‑temperature reaction that turns captured CO₂ into a plastic that can be fully reclaimed.",
+     "hu": "A kutatók bemutatták, hogy szobahőmérsékleten a levegőből levett CO₂‑ból teljesen visszanyerhető műanyagot lehet előállítani."
+    },
+    "facts": {
+     "en": [
+      "A new study reports a reaction that forms plastic in seconds at room temperature using only CO₂ from air.",
+      "The process requires no catalyst, heat or pressure and creates supramolecular plastics held together by reversible salt bridges.",
+      "When the plastic is no longer needed, a simple bath converts the captured CO₂ back into limestone."
+     ],
+     "hu": [
+      "Egy új tanulmány szerint a reakció másodpercek alatt, szobahőmérsékleten, kizárólag levegőből származó CO₂‑ból hoz létre műanyagot.",
+      "A módszer nem igényel katalizátort, hőt vagy nyomást, és szupramolekuláris, visszafordítható sóhídak által összekapcsolt műanyagot állít elő.",
+      "A műanyag felhasználása után egy egyszerű fürdőben a bennük lévő CO₂ újra mészkővé alakul."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A room‑temperature, catalyst‑free reaction converts air CO₂ into a new type of plastic.",
+      "The plastic is built from reversible salt‑bridge links, allowing easy disassembly.",
+      "A post‑use bath can reclaim the CO₂ as limestone, enabling full material recycling."
+     ],
+     "hu": [
+      "Szobahőmérsékleten, katalizátor nélkül a levegő CO₂‑jából új típusú műanyagot állítanak elő.",
+      "A műanyagot visszafordítható sóhídak kötik, így könnyen szétbontható.",
+      "Használat után egy fürdőben a CO₂ újra mészkővé alakul, így teljes anyagújrahasznosítás lehetséges."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "If scaled, the method could capture atmospheric CO₂ while producing useful material, reducing net emissions.",
+       "hu": "Ha nagy léptékben alkalmazzák, a módszer a légköri CO₂‑t elnyelheti, miközben hasznos anyagot állít elő, így csökkentve a nettó kibocsátást."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Plastics industry",
+       "hu": "Műanyagipar"
+      },
+      "text": {
+       "en": "The ability to make plastics without heat or pressure may lower production energy use and enable circular designs.",
+       "hu": "A hő és nyomás nélküli gyártás csökkentheti az energiaigényt, és elősegítheti a körkörös tervezést a műanyagiparban."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Recyclable CO₂‑based plastics could create new market segments for carbon‑negative products.",
+       "hu": "A CO₂‑alapú, újrahasznosítható műanyagok új piaci szegmenst hozhatnak létre a szénnegatív termékek számára."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Successful demonstration may encourage subsidies or regulations favoring carbon‑capture plastics.",
+       "hu": "A sikeres bemutató ösztönözheti a támogatásokat vagy szabályozásokat, amelyek a szénelnyelő műanyagokat részesítik előnyben."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing the new CO₂‑to‑plastic reaction and its reversible nature.",
+     "hu": "Az új CO₂‑ból műanyagot előállító reakcióról és annak visszafordítható jellegéről szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:54:22.376Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "2fe628f83eba969f",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "publishedAt": "2026-12-18T23:04:08.000Z",
+   "originalTitle": "ChatGPT’s Skydive voice control is now on Windows",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "c4eafe5620a7d392",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "publishedAt": "2026-12-18T22:55:08.000Z",
+   "originalTitle": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "d2f963af8d6bf8f7",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "publishedAt": "2026-12-18T22:37:33.000Z",
+   "originalTitle": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "6ab0bb55dc567abd",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+   "publishedAt": "2026-12-18T22:30:00.000Z",
+   "originalTitle": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "153fb1ae792cb662",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "publishedAt": "2026-12-18T21:59:31.000Z",
+   "originalTitle": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "1292f17b6fc78a65",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "publishedAt": "2026-12-18T21:06:44.000Z",
+   "originalTitle": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "89e6da27de6d7eae",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "publishedAt": "2026-12-18T20:48:59.000Z",
+   "originalTitle": "State Department takes systems offline amid cybersecurity investigation",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "bd91b46a2a118e79",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+   "publishedAt": "2026-12-18T19:40:03.000Z",
+   "originalTitle": "Foxfire is the key to this wooden necklace's green glow",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "83516bda2f431e34",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261218_fogyokuras-gyogyszer-glp-1-b1-vitamin-hiany",
+   "publishedAt": "2026-12-18T19:03:00.000Z",
+   "originalTitle": "Kómába esett és meghalt egy férfi, miután fogyókúrás gyógyszerrel kezelte magát",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "b600dea6435c5afa",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "publishedAt": "2026-12-18T19:01:12.000Z",
+   "originalTitle": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "6ce5fb37d4f4577c",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+   "publishedAt": "2026-12-18T19:00:01.000Z",
+   "originalTitle": "Powering Progress With Renewable Energy",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "energy",
+    "title": {
+     "en": "Wei Jen Lee Wins IEEE Medal for Renewable Grid Work",
+     "hu": "Wei Jen Lee IEEE díjat kap a megújuló hálózati munkáért"
+    },
+    "lede": {
+     "en": "Professor Wei Jen Lee was honored with the IEEE Medal for Environmental and Safety Technologies for his work integrating renewable energy into U.S. power grids.",
+     "hu": "Wei Jen Lee professzort az IEEE Környezet- és Biztonságtechnológiai Díjjal jutalmazták a megújuló energia hálózatba való integrálásáért."
+    },
+    "facts": {
+     "en": [
+      "Lee is an electrical engineering professor and department chair at the University of Texas at Arlington.",
+      "He has spent almost 30 years integrating renewable energy into U.S. power grids and modernizing them.",
+      "He received this year’s IEEE Medal for Environmental and Safety Technologies, sponsored by Toyota.",
+      "His recent work includes using an artificial neural network to forecast wind capacity for grid stability."
+     ],
+     "hu": [
+      "Lee az egyetemi elektromos mérnöki tanszék vezetője a Texas-i Arlingtoni Egyetemen.",
+      "Közel 30 éve integrálja a megújuló energiát az amerikai villamosenergia-hálózatokba és korszerűsíti azokat.",
+      "Az idei IEEE Környezet- és Biztonságtechnológiai Díjat, amelyet a Toyota szponzorál, megkapta.",
+      "Munkája magában foglalja egy mesterséges neurális hálózat alapú szélenergia-előrejelző rendszer bevezetését a hálózatba."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Lee, a UT Arlington professor, earned the IEEE Medal for his renewable‑grid research.",
+      "He helped Texas meet a 2,000 MW renewable mandate by forecasting wind output with AI.",
+      "His safety‑focused standards work also earned recognition, linking environment and workplace safety."
+     ],
+     "hu": [
+      "Lee, a UT Arlington professzora, IEEE díjat kapott a megújuló hálózati kutatásáért.",
+      "Segített Texasnak a 2 000 MW megújuló kötelezettség teljesítésében AI‑val előrejelző szélenergia‑rendszerrel.",
+      "Biztonsági szabványai is elismerést hoztak, összekapcsolva a környezetet és a munkahelyi biztonságot."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Power industry",
+       "hu": "Energiaipar"
+      },
+      "text": {
+       "en": "Lee’s forecasting tools can improve grid reliability, encouraging utilities to adopt more wind power without risking stability.",
+       "hu": "Lee előrejelző eszközei növelhetik a hálózat megbízhatóságát, így a szolgáltatók bátrabban építhetnek be szélenergiát anélkül, hogy a stabilitást veszélyeztetnék."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Demonstrated success may prompt other states to set similar renewable portfolio standards, using AI‑based forecasts as a compliance tool.",
+       "hu": "A sikeres példák más államokban is hasonló megújuló kötelezettségeket indíthatnak, AI‑alapú előrejelzéseket használva a megfeleléshez."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Education & workforce",
+       "hu": "Oktatás és munkaerő"
+      },
+      "text": {
+       "en": "Lee’s dual focus on renewable integration and safety standards can shape curricula, producing engineers skilled in both clean energy and safety compliance.",
+       "hu": "Lee a megújuló integráció és a biztonsági szabványok együttes hangsúlyozása révén befolyásolhatja a tanterveket, így olyan mérnököket nevelve, akik tisztában vannak a tiszta energia és a biztonsági előírások területével."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Lee’s career, award and recent AI‑based wind forecasting work.",
+     "hu": "Az cikkben leírt Lee pályafutása, díja és a legújabb AI‑alapú szélenergia‑előrejelző munkája alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:54:49.752Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "5c888c8b6ec6a78e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-18T19:00:00.000Z",
+   "originalTitle": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
+  {
+   "id": "0171f814bf920390",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Kartellamt-Oeffentlich-Rechtliche-duerfen-gemeinsame-Streaming-Tochter-gruenden-11566766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-18T18:45:00.000Z",
+   "originalTitle": "Öffentlich-Rechtliche im Weihnachtsstreamingglück",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-19T07:51:36.423Z"
+  },
   {
    "id": "9e2add8012de2a90",
    "sourceId": "ars",
@@ -1862,7 +2985,100 @@
    "originalTitle": "Betörtek az UNAS-hoz",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-18T18:53:10.350Z"
+   "fetchedAt": "2026-12-18T18:53:10.350Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "UNAS webshop service breached",
+     "hu": "UNAS webáruház-szolgáltató betört"
+    },
+    "lede": {
+     "en": "Hungary's largest webshop provider UNAS confirmed a security breach and warned its customers.",
+     "hu": "A legnagyobb magyar webshop-szolgáltató, az UNAS, betörést erősített meg és figyelmeztette ügyfeleit."
+    },
+    "facts": {
+     "en": [
+      "UNAS suffered a security breach",
+      "The company is investigating the incident",
+      "UNAS has warned its customers about the breach"
+     ],
+     "hu": [
+      "UNAS betörést szenvedett el",
+      "A cég vizsgálja az esetet",
+      "UNAS figyelmeztette ügyfeleit a betörésről"
+     ]
+    },
+    "brief": {
+     "en": [
+      "UNAS, Hungary's top webshop platform, reports a breach",
+      "The provider is actively investigating the intrusion",
+      "Customers have been alerted to protect their data"
+     ],
+     "hu": [
+      "Az UNAS, Magyarország legnagyobb webshop platformja betörést jelentett be",
+      "A szolgáltató aktívan vizsgálja a behatolást",
+      "Az ügyfeleket figyelmeztették adataik védelmére"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Customers may tighten their account security and monitor for fraud, because their data could be exposed.",
+       "hu": "Az ügyfelek valószínűleg szigorítják fiókjaik védelmét és figyelik a csalás jeleit, mivel adataik veszélybe kerülhettek."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Other Hungarian e‑commerce services may review their security measures to avoid similar incidents.",
+       "hu": "A többi magyar e‑kereskedelmi szolgáltató felülvizsgálhatja biztonsági intézkedéseit, hogy elkerülje a hasonló eseteket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulators / Policy",
+       "hu": "Szabályozók / Politika"
+      },
+      "text": {
+       "en": "Authorities could consider tighter data‑protection oversight for webshop providers.",
+       "hu": "A hatóságok szigorúbb adatvédelmi felügyeletet fontolhatnak meg a webshop-szolgáltatókra vonatkozóan."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Market & economy",
+       "hu": "Piac és gazdaság"
+      },
+      "text": {
+       "en": "UNAS may face short‑term reputational damage affecting its market share.",
+       "hu": "Az UNAS rövid távú hírnévcsökkenést szenvedhet, ami piaci részesedését befolyásolhatja."
+      },
+      "when": "short",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating UNAS was breached, is investigating and warned customers.",
+     "hu": "Az alapján, hogy a cikk szerint az UNAS betört, vizsgálja az esetet és figyelmeztette ügyfeleit."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:55:16.548Z"
+   },
+   "hidden": false
   },
   {
    "id": "2d850f7a2b6d9def",
@@ -2032,7 +3248,102 @@
    "originalTitle": "Why people aren’t always onboard with longevity research",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-18T18:53:10.350Z"
+   "fetchedAt": "2026-12-18T18:53:10.350Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Alliance for Longevity Science seeks to reshape public view",
+     "hu": "Az Élettartam Tudomány Szövetsége a közvélemény képét akarja átalakítani"
+    },
+    "lede": {
+     "en": "Maria Entraigues Alan and Gary Alan founded ALSAE to portray aging researchers as heroes in film.",
+     "hu": "Maria Entraigues Alan és Gary Alan megalapították az ALSAE‑t, hogy a filmekben hősként ábrázolják az öregedést tanulmányozó kutatókat."
+    },
+    "facts": {
+     "en": [
+      "The Alliance for Longevity Science, Arts & Entertainment (ALSAE) was created by Maria Entraigues Alan and Gary Alan.",
+      "ALSAE connects Hollywood filmmakers with scientists studying the biology of aging.",
+      "The group hopes new movies will depict aging researchers as protagonists, boosting support and funding.",
+      "ARPA‑H program manager Jean Hébert has discussed radical ideas such as brain‑less clones for organ replacement."
+     ],
+     "hu": [
+      "Az ALSAE-t Maria Entraigues Alan és Gary Alan hozta létre.",
+      "Az ALSAE filmkészítőket kapcsolja össze az öregedés biológiájával foglalkozó tudósokkal.",
+      "Céljuk, hogy a filmekben a kutatók hősként jelenjenek meg, ezáltal növelve a támogatást és a finanszírozást.",
+      "Az ARPA‑H Jean Hébert programmenedzsere radikális ötleteket, például agytalan klónokat hozott fel a szervpótlásra."
+     ]
+    },
+    "brief": {
+     "en": [
+      "ALSAE links aging scientists with Hollywood to change narratives.",
+      "Positive portrayals aim to attract public support and funding for longevity research.",
+      "Controversial projects like brain‑less clones raise ethical questions."
+     ],
+     "hu": [
+      "Az ALSAE összekapcsolja az öregedéskutatókat Hollywoodgal a narratívák megváltoztatása érdekében.",
+      "A pozitív ábrázolás a közönség támogatását és a finanszírozást kívánja növelni.",
+      "A vitatott projektek, mint az agytalan klónok, etikai kérdéseket vetnek fel."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Public perception / Funding",
+       "hu": "Közvélemény / Finanszírozás"
+      },
+      "text": {
+       "en": "If filmmakers depict aging researchers as heroes, the public may view longevity science more favorably, leading to increased donations and grant money.",
+       "hu": "Ha a filmek hősként ábrázolják a kutatókat, a közvélemény kedvezőbben állhat a hosszú életkutatáshoz, ami több adományt és támogatást hozhat."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Biotech industry",
+       "hu": "Biotechnológiai ipar"
+      },
+      "text": {
+       "en": "Greater public enthusiasm could spur venture capital into anti‑aging startups, accelerating product development.",
+       "hu": "A közönség lelkesedése a kockázati tőkét a hosszú életre irányuló startupokba terelheti, felgyorsítva a termékfejlesztést."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulation / Ethics",
+       "hu": "Szabályozás / Etika"
+      },
+      "text": {
+       "en": "High‑profile media coverage of radical ideas like brain‑less clones may prompt policymakers to draft stricter oversight rules.",
+       "hu": "A radikális ötletek, például az agytalan klónok médiában való megjelenése szigorúbb szabályozási javaslatokhoz vezethet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Healthcare costs",
+       "hu": "Egészségügyi költségek"
+      },
+      "text": {
+       "en": "If longevity research gains funding and yields therapies that delay age‑related disease, long‑term healthcare expenditures could decline.",
+       "hu": "Ha a hosszú életkutatás több támogatást kap és későbbi betegségeket késleltető terápiákat hoz, a hosszú távú egészségügyi kiadások csökkenhetnek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing ALSAE’s mission, its Hollywood outreach, and cited examples of controversial aging research.",
+     "hu": "Az ALSAE céljairól, hollywoodi kapcsolatairól és a cikkben említett vitatott öregedéskutatásokról szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:55:44.031Z"
+   },
+   "hidden": false
   },
   {
    "id": "687bc979a324d71a",
@@ -3454,7 +4765,84 @@
    "originalTitle": "Feltörtek egy nagy hazai webáruház-szolgáltatót",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-18T06:33:03.789Z"
+   "fetchedAt": "2026-12-18T06:33:03.789Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Large Hungarian e‑commerce provider hacked",
+     "hu": "Nagy hazai webáruház‑szolgáltatót feltörtek"
+    },
+    "lede": {
+     "en": "A major Hungarian online retail service suffered a cyber‑attack.",
+     "hu": "Egy nagy hazai webáruház‑szolgáltatót érintett kibertámadás."
+    },
+    "facts": {
+     "en": [
+      "A large Hungarian e‑commerce provider was breached."
+     ],
+     "hu": [
+      "Egy nagy hazai webáruház‑szolgáltatót feltörtek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A major Hungarian online retailer was hacked, exposing its systems.",
+      "No details on data loss or attackers were provided.",
+      "The incident highlights ongoing cyber risks for e‑commerce in Hungary."
+     ],
+     "hu": [
+      "Egy nagy hazai webáruház‑szolgáltatóhoz sikerült behatolni, így rendszereit veszélyeztették.",
+      "A támadás részleteiről, adatvesztésről vagy a támadók kilétéről nincs információ.",
+      "Az eset a hazai e‑kereskedelem folyamatos kibervédelmi kihívásait mutatja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "The breach underscores the vulnerability of e‑commerce platforms, prompting operators to review and strengthen their defenses.",
+       "hu": "A feltörés rámutat az e‑kereskedelmi platformok sebezhetőségére, ezért a szolgáltatók valószínűleg felülvizsgálják és szigorítják védelmüket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Customers may become wary of shopping online until the provider confirms that their data is safe.",
+       "hu": "A felhasználók óvatosabbá válhatnak az online vásárlásban, amíg a szolgáltató nem erősíti meg az adataik biztonságát."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "A publicized breach could affect the provider’s reputation and sales, potentially influencing the local e‑commerce market.",
+       "hu": "A nyilvános adatvédelmi incidens befolyásolhatja a szolgáltató hírnevét és eladásait, ami hatással lehet a hazai e‑kereskedelmi piacra."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating a hack of a large Hungarian web‑store provider.",
+     "hu": "Az elemzés kizárólag a címre támaszkodik, amely egy nagy hazai webáruház‑szolgáltató feltörését jelzi."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-19T07:56:10.550Z"
+   },
+   "hidden": false
   },
   {
    "id": "fcc1744d1a84735d",
@@ -8134,409 +9522,6 @@
    "originalTitle": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
    "country": "DE",
    "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "5a64b8a53f855f65",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_magyar-kutatok-mesterseges-intelligencia-biologiai-eletkor-meghatarozasa",
-   "publishedAt": "2026-12-16T10:03:00.000Z",
-   "originalTitle": "9,5 millió magyar adatai segítik az AI-t a biológiai életkor megbecsülésében",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "f539c31fd319006b",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-   "publishedAt": "2026-12-16T10:00:00.000Z",
-   "originalTitle": "Introducing AI @ Work",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "f029adfbd8aa1b24",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Xbox-USK-verlaengert-Anerkennung-fuer-Jugendschutzsystem-um-drei-Jahre-11561668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:54:00.000Z",
-   "originalTitle": "Xbox: USK verlängert Anerkennung für Jugendschutzsystem um drei Jahre",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "689187468272786f",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:47:00.000Z",
-   "originalTitle": "Versuch: Kein KI-Modell kann vereinfachte Universen komplett beschreiben",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "677c0b7841272889",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71322/apple-mac-mini-foxconn-houston-gyar-gyartas-local-ai-kliens-agent-platform.html",
-   "publishedAt": "2026-12-16T09:44:17.000Z",
-   "originalTitle": "Már szállítják az USA-ban gyártott Mac mini gépeket",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "53786789d58507ab",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:37:00.000Z",
-   "originalTitle": "Lyria 4: Google baut seine Musik-KI zum Studioassistenten aus",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6728f64958c52247",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Monitoring-Software-Nagios-XI-Angreifer-koennen-auf-Passworthashes-zugreifen-11562631.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:30:00.000Z",
-   "originalTitle": "Monitoring-Software Nagios XI: Angreifer können auf Passworthashes zugreifen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "1ae4fdd23aceadb7",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Bcachefs-jetzt-komplett-in-Rust-11562536.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:21:00.000Z",
-   "originalTitle": "Bcachefs jetzt komplett in Rust",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "7b8eed592d292141",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/blog/Alles-veraendert-nur-nicht-das-Entscheidende-Ein-Rueckblick-auf-2026-11561265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:11:00.000Z",
-   "originalTitle": "Alles verändert, nur nicht das Entscheidende: Ein Rückblick auf 2026",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "86089073610ee327",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_karacsonyi-termekajanlok-webshopok-ai-sap-kutatas",
-   "publishedAt": "2026-12-16T09:03:00.000Z",
-   "originalTitle": "Nincsen mese, utolérte a karácsonyi ajándékvásárlást az AI",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "8bd74388799e69cc",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iX-Workshop-Hochverfuegbares-Proxmox-VE-Cluster-mit-Ceph-Storage-11549471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T09:00:00.000Z",
-   "originalTitle": "heise-Angebot: iX-Workshop: Hochverfügbares Proxmox VE-Cluster mit Ceph Storage",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "468fa0bef1e80c65",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T08:58:00.000Z",
-   "originalTitle": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "e01edfd9bc9c4fee",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T08:44:00.000Z",
-   "originalTitle": "CES: Antwort aufs iPhone Duo: Motorola teasert breites Foldable für die CES 2027 an",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "96ffd377b5649ff2",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T08:40:00.000Z",
-   "originalTitle": "UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "30139b312c1d5944",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71321/kibertamadas-online-ertekesites-woolworths-leallas.html",
-   "publishedAt": "2026-12-16T08:26:19.000Z",
-   "originalTitle": "Súlyos kibertámadás-sorozat érte az ausztrál élelmiszerellátást",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "469ae9fd632e37ce",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T08:15:00.000Z",
-   "originalTitle": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "659c060e3255153b",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/how-india-ubered-2026-delhi-ncr-ubers-busiest-market-in-india/article71821710.ece",
-   "publishedAt": "2026-12-16T08:11:59.000Z",
-   "originalTitle": "How India Ubered 2026? Delhi NCR Uber’s busiest market in India",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "business",
-    "title": {
-     "en": "Delhi NCR sees peak Uber trips on Friday, low on Sunday",
-     "hu": "Delhi NCR-ben pénteken a legtöbb Uber-út, vasárnap a legkevesebb"
-    },
-    "lede": {
-     "en": "Friday recorded the highest average daily Uber trips, while Sunday had the lowest average but the biggest share of late‑night rides.",
-     "hu": "Pénteken a legmagasabb átlagos napi Uber-út, vasárnap a legalacsonyabb átlag, de a legnagyobb késő esti utazási arány."
-    },
-    "facts": {
-     "en": [
-      "Friday logged the highest average daily trips on Uber in Delhi NCR.",
-      "Sunday recorded the lowest overall daily average trips.",
-      "Sunday captured the highest share of late‑night travel across the week."
-     ],
-     "hu": [
-      "Pénteken a legmagasabb átlagos napi Uber-út volt Delhi NCR-ben.",
-      "Vasárnap a legalacsonyabb átlagos napi út száma jelent meg.",
-      "Vasárnap a hét legnagyobb késő esti utazási arányát hozta."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Friday is the busiest day for Uber trips in Delhi NCR.",
-      "Sunday sees the fewest trips overall but dominates late‑night rides.",
-      "The pattern shows a clear weekday‑weekend split in demand."
-     ],
-     "hu": [
-      "Pénteken a legnagyobb a Uber-utasok száma Delhi NCR-ben.",
-      "Vasárnap a legkevesebb út, de a késő esti utazások vezetője.",
-      "A minta egyértelmű hétköznap‑hétvége keresletbeli szétválasztást mutat."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry / Ride‑share operators",
-       "hu": "Tech ipar / Szállítási szolgáltatók"
-      },
-      "text": {
-       "en": "Higher Friday demand may push Uber to allocate more drivers and incentives, while Sunday’s low volume could reduce driver earnings unless late‑night premiums are offered.",
-       "hu": "A pénteki nagyobb kereslet több sofőrt és ösztönzőt igényelhet az Ubertől, míg a vasárnapi alacsony forgalom csökkentheti a sofőrök keresetét, ha nem járnak késő esti pótlékok."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Users / Commuters",
-       "hu": "Felhasználók / Utazók"
-      },
-      "text": {
-       "en": "Commuters may experience longer wait times on Friday and better availability of late‑night rides on Sunday, influencing travel choices.",
-       "hu": "Az utazók hosszabb várakozási időre számíthatnak pénteken, míg vasárnap könnyebben elérhetik a késő esti fuvarokat, ami befolyásolhatja a közlekedési döntéseiket."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Traffic & Environment",
-       "hu": "Közlekedés és környezet"
-      },
-      "text": {
-       "en": "Peak Friday trips could increase road congestion and emissions, whereas Sunday’s lower overall trips may ease traffic but late‑night rides keep some emissions elevated.",
-       "hu": "A pénteki csúcsforgalom növelheti a torlódásokat és a kibocsátásokat, míg a vasárnapi alacsonyabb forgalom csökkentheti a torlódást, de a késő esti utak továbbra is fenntartják a kibocsátást."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Weekly demand patterns can affect Uber’s revenue forecasts and may influence investor sentiment toward ride‑share stocks in India.",
-       "hu": "A heti keresleti minták befolyásolhatják az Uber bevételi előrejelzéseit, és hatással lehetnek a befektetői hangulatra az indiai szállítási részvényeknél."
-      },
-      "when": "months",
-      "confidence": "likely"
-     }
-    ],
-    "basis": {
-     "en": "Based on the weekly chart data described in the article.",
-     "hu": "Az cikkben leírt heti diagram adatai alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:06:43.360Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "a7b7285c21155ced",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_apple-ios-iphone-sebezhetoseg-jelentes-kutato-javitas-keses",
-   "publishedAt": "2026-12-16T08:07:27.000Z",
-   "originalTitle": "Az Apple lassan fél éve nem javít egy durva iPhone-hibát, ami az adatokra is veszélyes lehet",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "0c95bc33b9e5a651",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-16T07:42:40.000Z",
-   "originalTitle": "Australian retail giant Woolworths says hacked websites will be down until next year",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "f080819b6cde6c87",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T07:40:00.000Z",
-   "originalTitle": "Firefox für Linux: Ein Skript für fünf Installationswege",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "7beeeeff1a2cac58",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_dronelight-lezerfegyver-esh-tech",
-   "publishedAt": "2026-12-16T07:03:00.000Z",
-   "originalTitle": "30 drón/perc sebességgel lő, így dolgozhat az új izraeli lézerfegyver",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "11fb8ea7221d4837",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T07:00:00.000Z",
-   "originalTitle": "heise-Angebot: BSI-Fristen im Blick: Webinar zur Migration auf quantensichere Kryptografie",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "72f1b0804ce5e3ea",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T06:53:00.000Z",
-   "originalTitle": "Nvidia-Skandal: Aktienkurs halbiert, Jensen Huang gesteht weitere Affären ein",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ab0ce8be2d8862d5",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Tarifstreit-bei-VW-Werke-auf-dem-Tisch-Warnstreiks-in-Sicht-11562361.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T06:50:00.000Z",
-   "originalTitle": "Tarifstreit bei VW: Werke auf dem Tisch, Warnstreiks in Sicht",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "a9d60f6bbd769b19",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-16T06:21:05.000Z",
-   "originalTitle": "'Deepfake' among 100 new AI terms developed for BSL users",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "50aa3fa6b23d442a",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-in-der-Arztpraxis-Der-Patient-hat-keine-Chance-mehr-Nein-zu-sagen-11562130.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T06:19:00.000Z",
-   "originalTitle": "KI in der Arztpraxis: „Der Patient hat keine Chance mehr, Nein zu sagen“",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "e97e498a36bb1074",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Aufgedeckt-Russische-KI-Rekrutierung-lockt-mit-15-000-Dollar-an-die-Front-11562345.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T06:04:00.000Z",
-   "originalTitle": "Aufgedeckt: Russische KI-Rekrutierung lockt mit 15.000 Dollar an die Front",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "5ac6b41658c32b39",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/max-promo-code/",
-   "publishedAt": "2026-12-16T06:00:00.000Z",
-   "originalTitle": "HBO Max Promo Code: 50% Off | December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "c7874e2c671971cc",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/total-wireless-promo-code/",
-   "publishedAt": "2026-12-16T06:00:00.000Z",
-   "originalTitle": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "a06fb1564f92e474",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/home-depot-promo-code/",
-   "publishedAt": "2026-12-16T06:00:00.000Z",
-   "originalTitle": "Home Depot Promo Codes: 30% Off in December 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "63e5f3c4153a23f6",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/therabody-promo-code/",
-   "publishedAt": "2026-12-16T06:00:00.000Z",
-   "originalTitle": "Therabody Promo Codes: 15% Off December 2026",
-   "country": "US",
-   "lang": "en",
    "fetchedAt": "2026-12-16T23:02:28.111Z"
   }
  ]
