@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:05:36.783Z",
+ "generatedAt": "2026-12-20T12:25:02.809Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 2
+    "new": 1
    }
   },
   {
@@ -48,7 +48,7 @@
    "health": {
     "ok": true,
     "items": 30,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 9
+    "new": 5
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 5
+    "new": 1
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 0
+    "new": 2
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 13
+    "new": 9
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 6
+    "new": 2
    }
   },
   {
@@ -152,8 +152,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 4,
-    "new": 4
+    "items": 3,
+    "new": 0
    }
   },
   {
@@ -173,6 +173,805 @@
   }
  ],
  "items": [
+  {
+   "id": "1542d11f4e0dedfc",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "publishedAt": "2026-12-20T12:05:36.000Z",
+   "originalTitle": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "2026 global temps top 2 °C above pre‑industrial",
+     "hu": "2026-ban a globális hőmérséklet 2 °C‑kal meghaladta az iparosodás előtti szintet"
+    },
+    "lede": {
+     "en": "In November 2026 the world’s average surface temperature exceeded 2 °C above pre‑industrial levels for the first time.",
+     "hu": "2026 novemberében a globális átlagos felszíni hőmérséklet először lépte át a 2 °C‑os előiparosodási határt."
+    },
+    "facts": {
+     "en": [
+      "November 2026 global average surface air temperature was more than 2 °C above pre‑industrial levels.",
+      "This is the first month in modern records to cross that threshold."
+     ],
+     "hu": [
+      "2026 novemberében a globális átlagos felszíni hőmérséklet több mint 2 °C‑al meghaladta az előiparosodási szintet.",
+      "Ez az első hónap a modern adatokban, amely átlépte ezt a határt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "November 2026 set a new climate record, surpassing the 2 °C target.",
+      "Scientists note that this rise intensifies heatwaves and storm activity.",
+      "The finding underscores urgent pressure on mitigation and adaptation policies."
+     ],
+     "hu": [
+      "2026 novemberében új klímarekordot állított fel, átlépve a 2 °C‑os célt.",
+      "A tudósok szerint a hőemelkedés fokozza a hőhullámokat és a viharok intenzitását.",
+      "Ez a megállapítás sürgető nyomást helyez a csökkentési és alkalmazkodási politikákra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Higher average temperatures increase the frequency and severity of heatwaves and extreme storms, accelerating ecosystem stress.",
+       "hu": "A magasabb átlaghőmérséklet növeli a hőhullámok és extrém viharok gyakoriságát, fokozva az ökoszisztémák terhelését."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "More intense weather events raise costs for agriculture, insurance and disaster relief, pressuring global markets.",
+       "hu": "Az intenzívebb időjárási események növelik a mezőgazdaság, a biztosítás és a katasztrófa‑segély költségeit, nyomást gyakorolva a globális piacokra."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Politika"
+      },
+      "text": {
+       "en": "Crossing the 2 °C mark may trigger stricter climate commitments and accelerate implementation of adaptation measures.",
+       "hu": "A 2 °C‑os határ átlépése szigorúbb klímacélokhoz és gyorsabb alkalmazkodási intézkedésekhez vezethet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "The record could strengthen calls for unified emissions targets in international negotiations.",
+       "hu": "A rekord erősítheti az egységes kibocsátási célok iránti igényt a nemzetközi tárgyalásokon."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statement that November 2026 was the first month with global temps >2 °C above pre‑industrial levels.",
+     "hu": "Az alapján, hogy a cikk szerint 2026 novemberében a globális hőmérséklet először haladta meg a 2 °C‑os előiparosodási szintet."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:25:07.073Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "58b7a214e5043836",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+   "publishedAt": "2026-12-20T12:00:00.000Z",
+   "originalTitle": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Screen-Free Camera Simplifies Photo Printing",
+     "hu": "Képernyő nélküli fényképezőgép egyszerűsíti a nyomtatást"
+    },
+    "lede": {
+     "en": "Rolling Square’s Await camera lets users take grainy photos and automatically sends them to a print shop.",
+     "hu": "A Rolling Square Await fényképezőgép lehetővé teszi a felhasználók számára, hogy szemcsés képeket készítsenek, és automatikusan elküldjék őket nyomtatásra."
+    },
+    "facts": {
+     "en": [
+      "The Await camera has no screen.",
+      "It produces grainy, analog‑style images.",
+      "It automatically routes images to a printing service."
+     ],
+     "hu": [
+      "Az Await fényképezőgépnek nincs képernyője.",
+      "Szemcsés, analóg stílusú képeket készít.",
+      "Automatikusan elküldi a képeket nyomtatásra."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Rolling Square released the screen‑free Await camera.",
+      "It captures grainy photos without a display.",
+      "The device automatically sends images to a print shop."
+     ],
+     "hu": [
+      "A Rolling Square kiadta az Await, képernyő nélküli fényképezőt.",
+      "Képernyő nélkül készít szemcsés fotókat.",
+      "Az eszköz automatikusan elküldi a képeket nyomtatásra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "People can get physical prints without editing on a phone, making the process quicker and more nostalgic.",
+       "hu": "Az emberek könnyen szerezhetnek fizikai nyomatokat anélkül, hogy a telefonon szerkesztenék őket, így a folyamat gyorsabb és nosztalgikusabb lesz."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Instant‑photo market",
+       "hu": "Azonnali fotópiac"
+      },
+      "text": {
+       "en": "The camera could boost demand for on‑demand printing services as users seek hassle‑free physical photos.",
+       "hu": "A fényképezőgép növelheti az igényt az igény szerinti nyomtatási szolgáltatások iránt, mivel a felhasználók egyszerűen szeretnének fizikai képeket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "A screen‑free design may inspire other manufacturers to explore minimalist devices that integrate directly with services.",
+       "hu": "A képernyő nélküli kialakítás más gyártókat is ösztönözhet, hogy egyszerűbb, szolgáltatásokkal közvetlenül integrált eszközöket fejlesszenek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the Await camera’s features and its automatic printing workflow.",
+     "hu": "Az elemzés az Await fényképezőgép funkcióiról és az automatikus nyomtatási folyamat leírásából származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:25:34.150Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "9d8b19415fe2750c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/secIT-2027-Workshops-fuer-Security-Einsteiger-von-Bedrohungen-bis-Notfallplan-11564180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T12:00:00.000Z",
+   "originalTitle": "heise-Angebot: secIT 2027: Workshops für Security-Einsteiger – von Bedrohungen bis Notfallplan",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "secIT 2027 offers beginner security workshops",
+     "hu": "secIT 2027 kezdő biztonsági workshopokat kínál"
+    },
+    "lede": {
+     "en": "The March 2027 secIT conference will host workshops for security newcomers covering ransomware, social engineering and AI risks.",
+     "hu": "A 2027 márciusi secIT konferencia kezdő biztonsági workshopokat tart a zsarolóvírusok, a szociális mérnökség és az AI kockázatok témakörében."
+    },
+    "facts": {
+     "en": [
+      "The secIT event is scheduled for March 2027.",
+      "It will include workshops aimed at security beginners.",
+      "Topics will cover ransomware, social engineering and AI risks."
+     ],
+     "hu": [
+      "A secIT esemény 2027 márciusában lesz.",
+      "Kezdőket célzó biztonsági workshopok lesznek.",
+      "A témák a zsarolóvírusok, a szociális mérnökség és az AI kockázatok."
+     ]
+    },
+    "brief": {
+     "en": [
+      "secIT 2027 will take place in March.",
+      "Workshops target newcomers to IT security.",
+      "They will teach basics on ransomware, social engineering and AI threats."
+     ],
+     "hu": [
+      "A secIT 2027 márciusban kerül megrendezésre.",
+      "A workshopok a biztonsági újoncokat célozzák.",
+      "Alapvető tudást adnak a zsarolóvírusok, a szociális mérnökség és az AI fenyegetésekről."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Beginners will gain practical knowledge to recognise and mitigate common threats, reducing their personal risk.",
+       "hu": "A kezdők gyakorlati tudást szereznek a fenyegetések felismeréséhez, ami csökkenti a személyes kockázatukat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "A larger pool of informed users can lower the overall attack surface for cybercriminals.",
+       "hu": "A tájékozott felhasználók száma növekedése csökkentheti a kiberbűnözők által kihasználható felületet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security education",
+       "hu": "Biztonsági oktatás"
+      },
+      "text": {
+       "en": "Successful workshops may encourage more entry‑level training programs, strengthening the talent pipeline.",
+       "hu": "A sikeres workshopok további belépő szintű képzéseket ösztönözhetnek, erősítve a szakemberképzés folyamatát."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the event description stating the date, target audience and covered topics.",
+     "hu": "Az esemény leírásán alapul, amely a dátumot, a célközönséget és a témákat tartalmazza."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:26:00.829Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "c42d35410246bad7",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "publishedAt": "2026-12-20T11:59:15.000Z",
+   "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "OpenAI says it solved a Millennium Prize problem",
+     "hu": "Az OpenAI azt állítja, hogy megoldotta a Millennium-díjas feladatot"
+    },
+    "lede": {
+     "en": "OpenAI announced it has found a solution to the Birch and Swinnerton‑Dyer conjecture.",
+     "hu": "Az OpenAI bejelentette, hogy megoldotta a Birch‑ és Swinnerton‑Dyer‑sejtést."
+    },
+    "facts": {
+     "en": [
+      "OpenAI claims to have solved the Birch and Swinnerton‑Dyer conjecture, one of the seven Millennium Prize problems.",
+      "The claim was made in a casual X post by OpenAI scientist Dan Roberts.",
+      "If the solution is verified, it would join other recent AI breakthroughs in mathematics."
+     ],
+     "hu": [
+      "Az OpenAI azt állítja, hogy megoldotta a Birch‑ és Swinnerton‑Dyer‑sejtést, a hét Millennium‑díjas feladat egyikét.",
+      "A bejelentést Dan Roberts OpenAI‑kutató tette közzé egy laza X‑posztban.",
+      "Ha a megoldást ellenőrzik, az az AI‑alapú matematikai áttörések sorába kerül."
+     ]
+    },
+    "brief": {
+     "en": [
+      "OpenAI says it solved the Birch and Swinnerton‑Dyer conjecture, a Millennium Prize problem.",
+      "The claim was posted by scientist Dan Roberts on X.",
+      "Verification is needed before the result is accepted by the mathematical community."
+     ],
+     "hu": [
+      "Az OpenAI azt állítja, hogy megoldotta a Birch‑ és Swinnerton‑Dyer‑sejtést, egy Millennium‑díjas feladatot.",
+      "A bejelentést Dan Roberts tudós tette közzé az X‑platformon.",
+      "A megoldást ellenőrizni kell, mielőtt a matematikai közösség elfogadná."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "A verified solution would showcase AI's capability to tackle deep theoretical problems, encouraging more investment in AI research.",
+       "hu": "Egy ellenőrzött megoldás azt mutatná, hogy az AI képes mély elméleti problémákat is megoldani, ami több befektetést vonzhat az AI‑kutatásba."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Mathematics community",
+       "hu": "Matematikai közösség"
+      },
+      "text": {
+       "en": "Mathematicians may need to adapt their workflow to incorporate AI‑generated proofs, changing how research is validated.",
+       "hu": "A matematikusoknak valószínűleg át kell alakítaniuk munkafolyamataikat, hogy az AI‑által generált bizonyításokat is beépítsék, ez megváltoztatja a kutatás validálását."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Successes like this could prompt regulators to consider guidelines for AI‑driven scientific discoveries.",
+       "hu": "Az ilyen sikerek arra késztethetik a szabályozókat, hogy AI‑alapú tudományos felfedezésekre vonatkozó irányelveket dolgozzanak ki."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s claim of a solution to the Birch and Swinnerton‑Dyer conjecture and the need for verification.",
+     "hu": "Az cikkben szereplő állításon alapul, miszerint az OpenAI megoldotta a Birch‑ és Swinnerton‑Dyer‑sejtést, és a megoldás ellenőrzésének szükségességén."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:26:27.674Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "99c22ccce1bb43de",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Booking-com-warnt-Kunden-vor-Datenleck-bei-Dienstleister-11567156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T11:31:00.000Z",
+   "originalTitle": "Booking.com warnt Kunden vor Datenleck bei Dienstleister",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "3e1f7dbaee1fbde5",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+   "publishedAt": "2026-12-20T11:30:00.000Z",
+   "originalTitle": "The US Has a Poop Problem, and Congress Just Made It Worse",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "policy",
+    "title": {
+     "en": "US Congress Weakens Factory Farm Waste Regulations",
+     "hu": "Az USA Kongresszusa Lazítja a Farmok Szennyvíz Szabályait"
+    },
+    "lede": {
+     "en": "Congress passed the BAAJA bill, which weakens or removes regulations on how factory farms manage waste.",
+     "hu": "A Kongresszus elfogadta a BAAJA törvényt, amely gyengíti vagy eltörli a nagyüzemi állattenyésztés szennyvíz szabályozását."
+    },
+    "facts": {
+     "en": [
+      "The BAAJA bill was enacted by Congress.",
+      "BAAJA reduces or eliminates certain factory‑farm regulations.",
+      "The changes specifically target waste‑management practices at large farms."
+     ],
+     "hu": [
+      "A Kongresszus elfogadta a BAAJA törvényt.",
+      "A BAAJA csökkenti vagy eltörli a nagyüzemi farmokra vonatkozó szabályokat.",
+      "A módosítások kifejezetten a szennyvíz kezelését érintik a nagy farmokon."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Congress approved BAAJA, loosening rules on factory farm waste.",
+      "Regulations governing massive farm waste handling are weakened or removed.",
+      "The shift may raise environmental and public‑health concerns."
+     ],
+     "hu": [
+      "A Kongresszus elfogadta a BAAJA‑t, lazítva a farmok szennyvíz szabályait.",
+      "A hatalmas farmi szennyvíz kezelését szabályozó előírások gyengülnek vagy megszűnnek.",
+      "Ez növelheti a környezeti és közegészségügyi kockázatokat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment / Ecosystems",
+       "hu": "Környezet / Ökoszisztémák"
+      },
+      "text": {
+       "en": "Weaker waste rules can increase runoff and pollution, harming water bodies and soil health.",
+       "hu": "A gyengébb szennyvíz szabályok növelhetik a szennyeződés és a kifolyás mértékét, károsítva a vizeket és a talajt."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Public health",
+       "hu": "Közegészség"
+      },
+      "text": {
+       "en": "More farm waste entering waterways may raise contamination of drinking water, posing health risks.",
+       "hu": "A farmi szennyvíz fokozott bejutása a vízforrásokba növelheti a ivóvíz szennyeződését, egészségügyi kockázatot jelentve."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Agriculture industry / Farmers",
+       "hu": "Mezőgazdasági ágazat / Gazdák"
+      },
+      "text": {
+       "en": "Looser regulations could lower compliance costs for factory farms, improving short‑term profitability.",
+       "hu": "A lazább szabályozás csökkentheti a nagyüzemi gazdák megfelelési költségeit, javítva a rövid távú nyereségességet."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Regulation",
+       "hu": "Politika / Szabályozás"
+      },
+      "text": {
+       "en": "The bill may set a precedent for further deregulation of environmental protections.",
+       "hu": "A törvény előidézheti a további környezetvédelmi szabályozások lazítását."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating BAAJA will weaken or remove factory farm waste regulations.",
+     "hu": "Az elemzés a cikkben szereplő információkra épül, miszerint a BAAJA gyengíti vagy eltörli a nagyüzemi farmok szennyvíz szabályozását."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:30:05.447Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "9f3c7768044b1763",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T11:26:00.000Z",
+   "originalTitle": "Datenrettung nach Insolvenz: US-Sender sichert wertvolles Archiv",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "46cf6e6091f12e1e",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
+   "publishedAt": "2026-12-20T11:15:00.000Z",
+   "originalTitle": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "a78e5308cc94d423",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-coffee-subscription/",
+   "publishedAt": "2026-12-20T11:06:00.000Z",
+   "originalTitle": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "5a427a3c3948fa55",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261220_adatkozpont-zaj-eszak-korea-lopas-facebook-instagram-limit-verteszt-rak-iphone-duo",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "originalTitle": "Ez történt: 2 500 000 000 000 forintot loptak el úgy, hogy sem Seszták, sem Matolcsy neve nem merült fel",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "other",
+    "title": {
+     "en": "Weekly roundup: Hungary’s tech and science highlights",
+     "hu": "Heti összefoglaló: a legérdekesebb tech‑ és tudományos témák"
+    },
+    "lede": {
+     "en": "HVG Tech compiled the most read technology and science stories of the week.",
+     "hu": "A HVG Tech összegyűjtötte a hét legolvasottabb technológiai és tudományos cikkeit."
+    },
+    "facts": {
+     "en": [
+      "The article lists the week’s most interesting tech and science topics.",
+      "It is presented as a single compiled piece."
+     ],
+     "hu": [
+      "A cikk a hét legérdekesebb technológiai és tudományos témáit sorolja fel.",
+      "Egyetlen összegző írásként jelent meg."
+     ]
+    },
+    "brief": {
+     "en": [
+      "HVG Tech publishes a weekly roundup of top tech and science stories.",
+      "The piece aggregates the most read articles of the week.",
+      "It serves as a quick reference for readers interested in recent developments."
+     ],
+     "hu": [
+      "A HVG Tech heti összefoglalót tesz közzé a legfontosabb tech‑ és tudományos hírekről.",
+      "A cikk a hét legolvasottabb anyagait gyűjti össze.",
+      "Gyors áttekintést nyújt a legújabb fejleményekről."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Readers / Public awareness",
+       "hu": "Olvasók / Tudatosság"
+      },
+      "text": {
+       "en": "The roundup raises public awareness of recent tech and science developments by presenting them in one place.",
+       "hu": "Az összefoglaló növeli a közönség tudatosságát a legújabb tech‑ és tudományos fejleményekről, hiszen egy helyen mutatja be őket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Media landscape",
+       "hu": "Média környezet"
+      },
+      "text": {
+       "en": "Providing a curated list may increase traffic to the outlet and set a standard for similar weekly digests.",
+       "hu": "Az összeállított lista növelheti a forgalmat, és példát mutathat más médiumoknak is a heti összefoglalókra."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry visibility",
+       "hu": "Tech ipar láthatósága"
+      },
+      "text": {
+       "en": "Highlighting specific topics can boost visibility for the featured companies or research, potentially influencing investor interest.",
+       "hu": "A kiemelt témák növelhetik a bemutatott vállalatok vagy kutatások láthatóságát, ami befektetői érdeklődést generálhat."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description as a collection of the week’s most read tech and science topics.",
+     "hu": "Az elemzés a cikk leírásán alapul, miszerint a hét legolvasottabb technológiai és tudományos témáit gyűjti össze."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:26:54.429Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "77f0aee425cbb5da",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "publishedAt": "2026-12-20T10:30:00.000Z",
+   "originalTitle": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "3defb6c5b41e4a3b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T10:20:00.000Z",
+   "originalTitle": "Raspberry Pi Store schließt: Pop-up-Stores sollen die Lücke füllen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "02a43d1181b384b7",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T09:01:00.000Z",
+   "originalTitle": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "2d1ab6641ef4a7e4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "163385d5cd67c9ce",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Ueber-3-Millionen-Batteriespeicher-in-Deutschland-registriert-11567020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T07:08:00.000Z",
+   "originalTitle": "Über 3 Millionen Batteriespeicher in Deutschland registriert",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "e0e5cd19d7644199",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261220_tenku-pico5-teljes-erteku-mini-windows-pc",
+   "publishedAt": "2026-12-20T07:03:00.000Z",
+   "originalTitle": "Ezt a teljes értékű windowsos PC-t tényleg zsebre lehet vágni",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "784d890a028090de",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Missing-Link-Ein-Ring-sie-zu-knechten-25-Jahre-Der-Herr-der-Ringe-im-Kino-11565999.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T06:51:00.000Z",
+   "originalTitle": "Missing Link: Ein Ring, sie zu knechten – 25 Jahre „Der Herr der Ringe“ im Kino",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "c059c57a3b2ebe12",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T05:02:00.000Z",
+   "originalTitle": "Heimkino-Jahresrückblick: Die besten Restaurationen 2026",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
+  {
+   "id": "75b354342bd1f06e",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-20T00:40:33.000Z",
+   "originalTitle": "I asked an AI bot to make my phone calls. Here's what happened",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "AI bots now place millions of phone calls",
+     "hu": "AI botok milliókat hívnak telefonon"
+    },
+    "lede": {
+     "en": "AI bots are making phone calls on behalf of humans in the millions, prompting a warning.",
+     "hu": "AI botok emberek nevében milliókat hívnak, ami figyelmeztetést váltott ki."
+    },
+    "facts": {
+     "en": [
+      "AI bots are placing phone calls for humans.",
+      "The volume of calls is in the millions.",
+      "A warning has been issued about this practice."
+     ],
+     "hu": [
+      "AI botok telefonhívásokat indítanak emberek helyett.",
+      "A hívások száma milliókat tesz ki.",
+      "Figyelmeztetést adtak ki ezzel kapcsolatban."
+     ]
+    },
+    "brief": {
+     "en": [
+      "AI bots are now handling millions of outbound calls for users.",
+      "The scale raises concerns about misuse and spam.",
+      "Authorities have issued a warning about potential risks."
+     ],
+     "hu": [
+      "AI botok milliókat hívnak fel felhasználók nevében.",
+      "A méret aggodalmakat kelt a visszaélés és spam miatt.",
+      "Hatóságok figyelmeztetést adtak ki a lehetséges kockázatokra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "People may receive unwanted calls or be impersonated, increasing annoyance and privacy risk.",
+       "hu": "Az emberek nemkívánatos hívásokat kaphatnak vagy személyazonosságukat felhasználhatják, ami növeli a zavaró hatást és a magánszféra kockázatát."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Telecom industry",
+       "hu": "Telekommunikációs ipar"
+      },
+      "text": {
+       "en": "Carriers could see higher traffic and need to implement new filtering to block AI‑generated spam.",
+       "hu": "A szolgáltatók nagyobb forgalmat tapasztalhatnak, és új szűrőket kell bevezetniük az AI‑generált spam blokkolására."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulation",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Governments may draft rules requiring disclosure when calls are made by AI bots.",
+       "hu": "A kormányok szabályokat hozhatnak, amelyek kötelezik az AI‑hívások feltüntetését."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Malicious actors could exploit AI bots for phishing, prompting broader security measures.",
+       "hu": "Rosszindulatú szereplők kihasználhatják az AI botokat adathalászatra, ami szélesebb körű biztonsági intézkedéseket igényel."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating AI bots are making millions of calls and a warning was issued.",
+     "hu": "Az alapján, hogy a cikk szerint AI botok milliókat hívnak és figyelmeztetést adtak ki."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:27:21.179Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "85b987025d7766b7",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-19T23:05:29.000Z",
+   "originalTitle": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-20T12:25:02.809Z"
+  },
   {
    "id": "4f524aab29b90f00",
    "sourceId": "ars",
@@ -375,7 +1174,100 @@
    "originalTitle": "A biotechnológia Švejkjei kihalt farkas feltámasztását ígérték, de az eredmény a kutyához van közelebb",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-19T22:05:36.783Z"
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Colossal Biosciences' de‑extinction claim falls short",
+     "hu": "A Colossal Biosciences de‑extinkciós ígérete elmaradt"
+    },
+    "lede": {
+     "en": "Investors funded Colossal Biosciences, but its first result resembles a dog, not a wolf.",
+     "hu": "Befektetők pénzt adtak a Colossal Biosciencesnek, de az első eredménye inkább kutyához hasonlít, mint a kihalt farkashoz."
+    },
+    "facts": {
+     "en": [
+      "Investors put millions of dollars into Colossal Biosciences.",
+      "The company promised to resurrect a wolf-like animal.",
+      "Its initial prototype looks more like a dog than a wolf."
+     ],
+     "hu": [
+      "Befektetők milliókat fektettek a Colossal Biosciences-be.",
+      "A cég egy farkasra hasonlító élőlény feltámasztását ígérte.",
+      "Az első prototípus inkább kutyához hasonlít, mint a farkashoz."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Colossal Biosciences raised large private capital for de‑extinction projects.",
+      "The firm pledged to bring back a wolf‑like species.",
+      "Early results look more canine than the targeted extinct wolf."
+     ],
+     "hu": [
+      "A Colossal Biosciences jelentős magánbefektetést kapott de‑extinkciós célokra.",
+      "A cég egy farkasra hasonlító faj feltámasztását ígérte.",
+      "Az első eredmény inkább kutyához hasonlít, mint a kívánt kihalt farkashoz."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Investors / Funding",
+       "hu": "Befektetők / Finanszírozás"
+      },
+      "text": {
+       "en": "The dubious result may make investors wary of further funding for similar biotech ventures.",
+       "hu": "A kétes eredmény befektetői óvatosságra késztetheti a hasonló biotechnológiai projektek további finanszírozásában."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Public perception of de‑extinction",
+       "hu": "A de‑extinkció közvéleménye"
+      },
+      "text": {
+       "en": "Seeing a dog‑like outcome could reduce public enthusiasm for resurrecting extinct species.",
+       "hu": "A kutyához hasonló eredmény csökkentheti a közönség lelkesedését az kihalt fajok visszahozása iránt."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulatory scrutiny",
+       "hu": "Szabályozói felügyelet"
+      },
+      "text": {
+       "en": "Regulators may demand stricter proof standards before approving future de‑extinction trials.",
+       "hu": "A szabályozók szigorúbb bizonyítékokat követelhetnek a jövőbeli de‑extinkciós kísérletek engedélyezése előtt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Scientific community",
+       "hu": "Tudományos közösség"
+      },
+      "text": {
+       "en": "Researchers might reassess the technical feasibility of reviving complex predators like wolves.",
+       "hu": "A kutatók újraértékelhetik a komplex ragadozók, például a farkasok visszahozásának technikai megvalósíthatóságát."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statements about funding, promises, and the dog‑like prototype.",
+     "hu": "Az cikkben szereplő befektetésről, ígéretekről és a kutyához hasonló prototípusról származó információk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:27:48.015Z"
+   },
+   "hidden": false
   },
   {
    "id": "1fbc5d5b7aa4882d",
@@ -1927,7 +2819,98 @@
    "originalTitle": "Nvidia board consulted U.S. national security officials before Jensen Huang's return",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-19T07:51:36.423Z"
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Nvidia board consulted U.S. security officials before Huang's return",
+     "hu": "Az Nvidia igazgatótanácsa biztonsági tisztviselőkkel egyeztetett Huang visszatérése előtt"
+    },
+    "lede": {
+     "en": "Nvidia’s board sought input from U.S. national‑security officials before allowing CEO Jensen Huang to resume duties.",
+     "hu": "Az Nvidia igazgatótanácsa a biztonsági tisztviselőkkel egyeztetett, mielőtt Jensen Huang visszatérhetett volna a vezetői posztra."
+    },
+    "facts": {
+     "en": [
+      "The board consulted U.S. national‑security officials prior to Huang’s return.",
+      "Lawmakers and industry observers are still seeking details about the board’s reversal after Huang’s November 12 exit."
+     ],
+     "hu": [
+      "Az igazgatótanács a visszatérés előtt biztonsági tisztviselőkkel egyeztetett.",
+      "A törvényhozók és az ipari megfigyelők még mindig a részleteket kutatják a november 12‑i távozás utáni döntésről."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nvidia’s board asked U.S. security officials for advice before reinstating its CEO.",
+      "The move follows a sudden board reversal after Huang’s November 12 departure.",
+      "Lawmakers and analysts are still probing the reasons behind the decision."
+     ],
+     "hu": [
+      "Az Nvidia igazgatótanácsa biztonsági tisztviselőktől kért tanácsot a CEO visszatérése előtt.",
+      "A lépés a november 12‑i hirtelen távozás utáni döntésváltozást követi.",
+      "A törvényhozók és elemzők még vizsgálják a döntés okait."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Corporate governance",
+       "hu": "Vállalatirányítás"
+      },
+      "text": {
+       "en": "Consulting security officials signals heightened board scrutiny of executive moves, likely tightening internal approval processes.",
+       "hu": "A biztonsági tisztviselőkkel való egyeztetés fokozott felügyeletet jelez a vezetői döntések felett, ami szigorúbb belső jóváhagyási folyamatokhoz vezethet."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory environment",
+       "hu": "Szabályozási környezet"
+      },
+      "text": {
+       "en": "Lawmakers’ interest may lead to more oversight of semiconductor firms’ ties to national‑security agencies.",
+       "hu": "A törvényhozók érdeklődése nagyobb felügyelethez vezethet a félvezető cégek biztonsági kapcsolatai felett."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Investor confidence",
+       "hu": "Befektetői bizalom"
+      },
+      "text": {
+       "en": "Uncertainty about the board’s motives could cause short‑term stock volatility as investors assess risk.",
+       "hu": "A döntés motivációjával kapcsolatos bizonytalanság rövid távú részvényárfolyam-ingadozást válthat ki, amíg a befektetők a kockázatot mérlegelik."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "U.S.-China tech tensions",
+       "hu": "USA‑Kína technológiai feszültségek"
+      },
+      "text": {
+       "en": "The episode may be cited in broader debates on Chinese‑origin tech leadership and U.S. security reviews.",
+       "hu": "Az esetet felhasználhatják a kínai származású technológiai vezetés és az amerikai biztonsági felülvizsgálatok szélesebb vitájában."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statements about the board’s consultation and ongoing inquiries.",
+     "hu": "Az cikkben szereplő információk alapján, amelyek az igazgatótanács egyeztetéséről és a folyamatos vizsgálatokról szólnak."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:28:15.153Z"
+   },
+   "hidden": false
   },
   {
    "id": "885c5a6172c28463",
@@ -2308,7 +3291,90 @@
    "originalTitle": "PBS station learned “important lessons” after losing access to 50TB of data",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-19T07:51:36.423Z"
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "PBS affiliate recovers 50 TB after cloud provider collapse",
+     "hu": "A PBS helyi csatornája visszaszerezte az 50 TB adatot a felhőszolgáltató összeomlása után"
+    },
+    "lede": {
+     "en": "Nine PBS sued Iron Mountain and regained access to 50 TB of archival media after its former cloud host went out of business.",
+     "hu": "A Nine PBS perrel foglalkozott az Iron Mountain ellen, és visszakapta a 50 TB archív anyagot, miután korábbi felhőszolgáltatója megszűnt működni."
+    },
+    "facts": {
+     "en": [
+      "Nine PBS sued Iron Mountain in Denver District Court for access to 50 TB of shows and videos.",
+      "The data was stored by former cloud provider Open Source Storage (OSS) in an Iron Mountain data center.",
+      "OSS’s contract expired and the company could not be contacted because it was delinquent with the Colorado Secretary of State.",
+      "A judge ruled Nine PBS had the immediate right to possess the data, but Iron Mountain initially refused to hand it over."
+     ],
+     "hu": [
+      "A Nine PBS perrel fordult az Iron Mountain ellen a Denver-i körzeti bíróságon, hogy hozzáférjen az 50 TB-os műsor- és videóarchívumhoz.",
+      "Az adatot az egykori felhőszolgáltató, az Open Source Storage (OSS) tárolta egy Iron Mountain adatközpontban.",
+      "Az OSS szerződése lejárt, a cég pedig a Colorado Állami Titkárság felé elmaradt, ezért nem lehetett vele kapcsolatba lépni.",
+      "A bíró úgy döntött, hogy a Nine PBS-nek azonnali joga van az adatok birtoklásához, de az Iron Mountain először megtagadta az átadást."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nine PBS sued Iron Mountain to retrieve 50 TB of archival media.",
+      "The data was locked after former cloud host OSS vanished and its contract ended.",
+      "A court ruling forced Iron Mountain to release the data to the PBS affiliate."
+     ],
+     "hu": [
+      "A Nine PBS perrel fordult az Iron Mountain ellen, hogy visszaszerezze az 50 TB archív anyagot.",
+      "Az adat hozzáférhetetlenné vált, miután az egykori felhőszolgáltató, az OSS, megszűnt és szerződése lejárt.",
+      "A bírósági döntés arra kötelezte az Iron Mountain-t, hogy átadja az adatokat a PBS csatornának."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The case highlights risks when cloud providers disappear, prompting broadcasters and other customers to demand stronger contractual safeguards and data‑exit clauses.",
+       "hu": "Az ügy rámutat a felhőszolgáltatók eltűnésének kockázataira, ezért a műsorszórók és más ügyfelek erősebb szerződéses védelmet és adat‑kilépési feltételeket követelnek."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Unclear ownership of hardware can delay data recovery, so organizations may adopt multi‑location backups to mitigate loss.",
+       "hu": "A hardver tulajdonjogának bizonytalansága késleltetheti az adatvisszaszerzést, ezért a szervezetek több helyen tárolt mentéseket alkalmazhatnak a veszteség csökkentésére."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Legal disputes over data access can increase costs for cloud providers and drive up pricing for enterprise storage services.",
+       "hu": "Az adat-hozzáférés körüli jogi viták növelhetik a felhőszolgáltatók költségeit, ami az üzleti tárolási szolgáltatások árait emelheti."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing Nine PBS’s lawsuit, the expired OSS contract, and the court ruling.",
+     "hu": "Az elemzés a Nine PBS peréről, az OSS lejárt szerződéséről és a bírósági döntésről szóló cikk alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:29:35.807Z"
+   },
+   "hidden": false
   },
   {
    "id": "d2f963af8d6bf8f7",
@@ -8639,7 +9705,84 @@
    "originalTitle": "Legalább 2035-ig támogatott marad a klasszikus Outlook",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-17T16:31:35.474Z"
+   "fetchedAt": "2026-12-17T16:31:35.474Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "software",
+    "title": {
+     "en": "Classic Outlook Support Extended to At Least 2035",
+     "hu": "A klasszikus Outlook legalább 2035-ig támogatott"
+    },
+    "lede": {
+     "en": "Microsoft announced that classic Outlook will remain supported until at least 2035.",
+     "hu": "A Microsoft bejelentette, hogy a klasszikus Outlook legalább 2035-ig támogatott marad."
+    },
+    "facts": {
+     "en": [
+      "Microsoft will continue supporting classic Outlook until at least 2035."
+     ],
+     "hu": [
+      "A Microsoft legalább 2035-ig folytatja a klasszikus Outlook támogatását."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Microsoft extends classic Outlook support to 2035.",
+      "Enterprise users can rely on long‑term stability.",
+      "No immediate migration pressure for on‑premise Exchange."
+     ],
+     "hu": [
+      "A Microsoft 2035-ig meghosszabbítja a klasszikus Outlook támogatását.",
+      "Vállalati felhasználók hosszú távú stabilitásra számíthatnak.",
+      "Nincs sürgős migrációs nyomás az on‑premise Exchange-re."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users / Enterprises",
+       "hu": "Felhasználók / Vállalatok"
+      },
+      "text": {
+       "en": "Longer support reduces the need for immediate upgrades, saving migration costs and downtime.",
+       "hu": "A hosszabb támogatás csökkenti a sürgős frissítések szükségességét, így kevesebb költség és leállás jár."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Microsoft business",
+       "hu": "A Microsoft üzleti oldala"
+      },
+      "text": {
+       "en": "Extended support can generate continued licensing revenue and improve customer loyalty.",
+       "hu": "A meghosszabbított támogatás folyamatos licencbevételt és nagyobb ügyfélhűséget eredményezhet."
+      },
+      "when": "long",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Competitors may feel pressure to match similar long‑term support promises.",
+       "hu": "A versenytársak nyomásra számíthatnak, hogy hasonló hosszú távú támogatást kínáljanak."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based solely on the title stating support until at least 2035.",
+     "hu": "Csak a \"legalább 2035-ig támogatott\" címből származó információk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-20T12:28:41.663Z"
+   },
+   "hidden": false
   },
   {
    "id": "631af0422023d6a9",
@@ -8679,7 +9822,8 @@
    "originalTitle": "Why is the world so worried about China’s control of rare earths?",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-17T16:31:35.474Z"
+   "fetchedAt": "2026-12-17T16:31:35.474Z",
+   "attempts": 1
   },
   {
    "id": "6b64c34184bb67f6",
@@ -10232,299 +11376,6 @@
    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
    "publishedAt": "2026-12-16T17:49:10.000Z",
    "originalTitle": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6eaa588ae0ff4206",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T17:30:00.000Z",
-   "originalTitle": "Angst vor KI-Katastrophen: Vier US-Bundesstaaten verklagen KI-Konzerne",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "996c5552ab108367",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-   "publishedAt": "2026-12-16T17:26:06.000Z",
-   "originalTitle": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "e8a1876afacb4591",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_laptop-vasarlas-tanacsok",
-   "publishedAt": "2026-12-16T17:03:00.000Z",
-   "originalTitle": "Milyen laptopot vegyek? Mire is akarom használni? Tippek a választáshoz",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "1a4c181f8802b6a0",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T16:55:00.000Z",
-   "originalTitle": "Verbreitung und Risiken von ECC mit 256 Bit",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "b58f395e0bf10354",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "publishedAt": "2026-12-16T16:33:19.000Z",
-   "originalTitle": "OpenAI thinks AI agents need to get simpler",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "7fa96cb2d2a4cc81",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "publishedAt": "2026-12-16T16:30:00.000Z",
-   "originalTitle": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "aaa73d0775ade978",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T16:13:00.000Z",
-   "originalTitle": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "94bf686ccb0ea6e6",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T16:12:00.000Z",
-   "originalTitle": "Ubiquiti stellt UniFi Remote vor",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "064a947e59889752",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T16:08:00.000Z",
-   "originalTitle": "i-Kfz-App: Schon 150.000 digitale Führerscheine",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ba1821b8e2891d3e",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T16:04:00.000Z",
-   "originalTitle": "Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "04eaf1bdfd0b15fd",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-   "publishedAt": "2026-12-16T15:14:56.000Z",
-   "originalTitle": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "b6d52683965e5ef6",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_genetikai-vizsgalat-hajlandosag-egeszsegugyi-kockazatok-stada-kutatas",
-   "publishedAt": "2026-12-16T15:03:00.000Z",
-   "originalTitle": "A magyarok 13%-a egyszerűen nem akar tudni arról, milyen egészségügyi kockázatai lehetnek",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6eaadece68dec327",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T15:00:00.000Z",
-   "originalTitle": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "96f89f1414cd2066",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T14:57:00.000Z",
-   "originalTitle": "KI-Desaster: Prepper rüsten sich für Ausfälle",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "f0eaa93c8b741784",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_kozmikus-horrorleny-cthulhu-atkanemzetseg",
-   "publishedAt": "2026-12-16T14:56:49.000Z",
-   "originalTitle": "Kozmikus horrorlényről nevezett el egy új atkanemzetséget egy magyar kutató",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "af7e9de724f69d75",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-   "publishedAt": "2026-12-16T14:43:16.000Z",
-   "originalTitle": "Everyone's pivoting to military space—except this deep space startup",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "eb887cb657e37891",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-16T14:30:12.000Z",
-   "originalTitle": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "a37920c9222531ee",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-   "publishedAt": "2026-12-16T14:10:00.000Z",
-   "originalTitle": "The Download: The internet’s bot takeover and introducing AI @ Work",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "ai",
-    "title": {
-     "en": "Bots Outnumber Humans Online, AI Training Drives Activity",
-     "hu": "Botok túlsúlyban az interneten, az AI képzés hajtja a forgalmat"
-    },
-    "lede": {
-     "en": "Cloudflare reports that bots now outnumber human users and AI training has become the main source of bot traffic.",
-     "hu": "A Cloudflare szerint a botok száma most meghaladja az emberi felhasználókat, és az AI képzés a botforgalom fő forrása."
-    },
-    "facts": {
-     "en": [
-      "Cloudflare’s yearly review shows bots outnumber humans for the first time.",
-      "AI training has overtaken search engines as the primary driver of bot activity.",
-      "The report also highlights viral trends and a notable pause in browsing this year."
-     ],
-     "hu": [
-      "A Cloudflare éves felülvizsgálata szerint a botok először lépik túl az emberi felhasználókat.",
-      "Az AI képzés felülmúlta a keresőmotorokat, mint a bottevékenység fő hajtóerejét.",
-      "A jelentés említi a globális vírusos trendeket és egy jelentős böngészési szünetet az idei évben."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Cloudflare data shows bots now outnumber human internet users.",
-      "AI model training is now the top cause of bot traffic, surpassing search.",
-      "The findings also note global viral trends and a brief drop in browsing."
-     ],
-     "hu": [
-      "A Cloudflare adatai szerint a botok száma meghaladja az emberi felhasználókat.",
-      "Az AI modellek képzése lett a botforgalom legnagyobb oka, megelőzve a keresőket.",
-      "A jelentés globális vírusos trendeket és egy rövid böngészési visszaesést is említ."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Higher bot volumes driven by AI training increase demand for compute resources and may raise costs for cloud providers.",
-       "hu": "Az AI képzés által generált nagyobb botforgalom növeli a számítási kapacitás iránti igényt, ami felhőszolgáltatók költségeit emelheti."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Security",
-       "hu": "Biztonság"
-      },
-      "text": {
-       "en": "More bots can be used for malicious scraping or attacks, prompting tighter bot mitigation measures.",
-       "hu": "A botok számának növekedése növelheti a rosszindulatú adatgyűjtés vagy támadások kockázatát, így szigorúbb bot-ellenőrzési intézkedéseket igényel."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "If AI training traffic dominates, advertisers may see reduced genuine user impressions, affecting ad revenue models.",
-       "hu": "Ha az AI képzés forgalma uralja a hálózatot, a hirdetők kevesebb valódi felhasználói megjelenést láthatnak, ami befolyásolhatja a hirdetési bevételi modelleket."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global rules",
-       "hu": "Nemzetközi szabályozás"
-      },
-      "text": {
-       "en": "The surge in AI‑driven bots may accelerate discussions on international standards for bot detection and AI training data usage.",
-       "hu": "Az AI‑vezérelt botok növekedése felgyorsíthatja a nemzetközi szabványok kidolgozását a botdetektálás és az AI‑képzési adatok használata terén."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on Cloudflare’s yearly review summary presented in the MIT Technology Review newsletter.",
-     "hu": "A Cloudflare éves felülvizsgálatának összefoglalója alapján, amely a MIT Technology Review hírlevélben jelent meg."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:05:48.465Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "ca130d848dcc424b",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_meta-mesterseges-intelligencia-betanitasa-konyvek-bemasolasa-project-vellum",
-   "publishedAt": "2026-12-16T14:03:00.000Z",
-   "originalTitle": "20 millió könyvet tervezett venni a Meta, hogy azokból tanítsa be az AI-t",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "c2431685fe9b92cf",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "publishedAt": "2026-12-16T14:00:00.000Z",
-   "originalTitle": "Bots have taken over the internet. The data confirms it",
    "country": "US",
    "lang": "en",
    "fetchedAt": "2026-12-16T23:02:28.111Z"
