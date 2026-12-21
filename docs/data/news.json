@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:25:02.809Z",
+ "generatedAt": "2026-12-21T01:14:58.050Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 5
+    "new": 1
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 1
+    "new": 4
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 2
+    "new": 0
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 9
+    "new": 10
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 2
+    "new": 4
    }
   },
   {
@@ -151,9 +151,8 @@
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
    "health": {
-    "ok": true,
-    "items": 3,
-    "new": 0
+    "ok": false,
+    "error": "HTTP 403"
    }
   },
   {
@@ -173,6 +172,714 @@
   }
  ],
  "items": [
+  {
+   "id": "2fc10bb435f0487e",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261220_futesi-szezon-huvos-lakas-vernyomas",
+   "publishedAt": "2026-12-20T19:03:00.000Z",
+   "originalTitle": "A fűtésszámla rosszat tehet a vérnyomásának, csak épp nem úgy, ahogy gondolná",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-21T01:14:58.050Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Heating bills may affect blood pressure, but not as expected",
+     "hu": "A fűtésszámla befolyásolhatja a vérnyomást, de nem úgy, ahogy gondolná"
+    },
+    "lede": {
+     "en": "Studies suggest that typical energy‑saving advice on heating may not benefit blood pressure.",
+     "hu": "Tanulmányok szerint a szokásos energiatakarékos fűtési tanácsok nem javítják a vérnyomást."
+    },
+    "facts": {
+     "en": [
+      "Energy‑saving advice recommends dressing warmly and not raising thermostats above 20 °C in cold months.",
+      "Some studies indicate that following this advice does not improve blood pressure."
+     ],
+     "hu": [
+      "Az energiatakarékos tanácsok azt javasolják, hogy melegen öltözzünk, és ne emeljük a termosztátot 20 °C fölé a hideg hónapokban.",
+      "Tanulmányok szerint ez a megközelítés nem javítja a vérnyomást."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Energy‑saving tips advise modest indoor temperatures.",
+      "Research shows these tips may not lower blood pressure.",
+      "Thus, heating habits might affect health in unexpected ways."
+     ],
+     "hu": [
+      "Az energiatakarékos tippek mérsékelt beltéri hőmérsékletet javasolnak.",
+      "A kutatások szerint ez nem csökkenti a vérnyomást.",
+      "A fűtési szokások tehát váratlan módon befolyásolhatják az egészséget."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Public health",
+       "hu": "Közegészség"
+      },
+      "text": {
+       "en": "If people follow heating advice without blood‑pressure benefit, they may miss more effective interventions.",
+       "hu": "Ha az emberek a fűtési tanácsokat követik, de nem javul a vérnyomásuk, lemaradhatnak hatékonyabb egészségügyi beavatkozásokról."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Energy policy",
+       "hu": "Energiapolitika"
+      },
+      "text": {
+       "en": "Policymakers may need to reconsider health impacts when promoting thermostat limits.",
+       "hu": "A döntéshozóknak újra kell gondolniuk a hőmérséklet‑korlátozások egészségügyi hatásait."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Consumer behavior",
+       "hu": "Fogyasztói magatartás"
+      },
+      "text": {
+       "en": "Consumers might adjust heating habits if they learn the advice doesn't aid blood pressure.",
+       "hu": "A fogyasztók módosíthatják fűtési szokásaikat, ha megtudják, hogy a tanács nem segíti a vérnyomást."
+      },
+      "when": "short",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s mention of energy‑saving advice and studies linking it to blood pressure.",
+     "hu": "Az cikkben szereplő energiatakarékos tanácsok és a vérnyomásra vonatkozó tanulmányok alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:15:03.391Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "bfb726d22c5e7a40",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T19:00:00.000Z",
+   "originalTitle": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Top 10 Power Stations Tested for Outages and Camping",
+     "hu": "Top 10 legjobb hordozható áramforrás tesztje"
+    },
+    "lede": {
+     "en": "Heise evaluated over 60 power stations and selected the ten best for emergencies and camping.",
+     "hu": "A Heise több mint 60 hordozható áramforrást tesztelt, és a legjobbat választotta ki vészhelyzetekre és kempingezésre."
+    },
+    "facts": {
+     "en": [
+      "Mobile solar generators provide off‑grid electricity.",
+      "The article lists the ten best power stations.",
+      "Selection is based on more than 60 individual tests."
+     ],
+     "hu": [
+      "A mobil napelemes generátorok hálózatfüggetlen áramot biztosítanak.",
+      "A cikk a tíz legjobb áramforrást sorolja fel.",
+      "A választás több mint 60 teszt eredménye alapján történt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Heise tested over 60 portable power stations.",
+      "Results identify the top ten models for backup power.",
+      "These units suit both home outage scenarios and outdoor camping."
+     ],
+     "hu": [
+      "A Heise több mint 60 hordozható áramforrást tesztelt.",
+      "Az eredmények a legjobb tíz modellt mutatják be vészhelyzeti áramellátáshoz.",
+      "Az egységek otthoni áramkimaradásra és kempingezésre egyaránt alkalmasak."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers / Users",
+       "hu": "Fogyasztók / Felhasználók"
+      },
+      "text": {
+       "en": "Clear rankings help buyers choose reliable backup power, likely increasing adoption of portable stations.",
+       "hu": "A rangsor segíti a vásárlókat a megbízható tartalékenergia kiválasztásában, valószínűleg növelve a hordozható áramforrások elterjedését."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Energy market",
+       "hu": "Energiapiac"
+      },
+      "text": {
+       "en": "Higher demand for top‑rated units may boost sales for manufacturers featured in the list.",
+       "hu": "A legjobbnak minősített eszközök iránti növekvő kereslet fokozhatja a listán szereplő gyártók eladásait."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Increased use of solar‑powered generators could reduce reliance on diesel generators during outages.",
+       "hu": "A napenergiával működő generátorok növekvő használata csökkentheti a dízelgenerátorok függőségét áramkimaradások esetén."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of testing over 60 power stations and presenting the top ten.",
+     "hu": "Az elemzés a cikkben leírt 60+ tesztre és a top tíz bemutatására épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:15:30.111Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "89d2a35976f430f5",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+   "publishedAt": "2026-12-20T18:00:00.000Z",
+   "originalTitle": "The Verge’s 2026 holiday gift guide",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-21T01:14:58.050Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "The Verge releases 2026 holiday gift guide",
+     "hu": "A Verge közzétette a 2026-os ünnepi ajándéklistát"
+    },
+    "lede": {
+     "en": "The Verge published a holiday gift guide featuring a range of gadgets for 2026.",
+     "hu": "A Verge egy ünnepi ajándéklistát tett közzé, amely különféle 2026-os kütyüket tartalmaz."
+    },
+    "facts": {
+     "en": [
+      "The article is a holiday gift guide published on December 20, 2026.",
+      "It lists items such as minimalist smart rings, Play‑Doh flowers and beat machines.",
+      "The guide is intended to help readers plan holiday shopping."
+     ],
+     "hu": [
+      "A cikk egy december 20‑án megjelenő ünnepi ajándéklista.",
+      "A listában szerepelnek például minimalista okosgyűrűk, Play‑Doh virágok és beat‑gépek.",
+      "Az útmutató a karácsonyi vásárlás megkönnyítését célozza."
+     ]
+    },
+    "brief": {
+     "en": [
+      "The Verge released a holiday gift guide on Dec 20, 2026.",
+      "The guide highlights gadgets like smart rings, Play‑Doh flowers and beat machines.",
+      "It aims to steer shoppers toward featured products for the season."
+     ],
+     "hu": [
+      "A Verge december 20‑án közzétett egy ünnepi ajándéklistát.",
+      "A listában okosgyűrűk, Play‑Doh virágok és beat‑gépek szerepelnek.",
+      "Célja, hogy a vásárlókat a szezonális termékek felé irányítsa."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Featured products may see a sales boost as readers follow the guide’s recommendations.",
+       "hu": "A listában szereplő termékek várhatóan növekvő eladást érnek el a vásárlók ajánlásainak követése miatt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Shoppers get curated ideas, which can simplify decision‑making and reduce time spent searching for gifts.",
+       "hu": "A vásárlók könnyebben dönthetnek, mivel a lista előre kiválasztott ötleteket kínál, így kevesebb időt kell ajándékot keresni."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Retail market",
+       "hu": "Kiskereskedelmi piac"
+      },
+      "text": {
+       "en": "Retailers of highlighted items may experience higher demand during the holiday season, influencing inventory planning.",
+       "hu": "A kiemelt termékek kereskedői a szezonban nagyobb keresletet láthatnak, ami befolyásolja a készletgazdálkodást."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Media influence",
+       "hu": "Média hatás"
+      },
+      "text": {
+       "en": "The guide reinforces The Verge’s role as a tastemaker, potentially shaping future gadget trends.",
+       "hu": "A lista megerősíti a Verge ízlésformáló szerepét, ami hosszú távon befolyásolhatja a kütyük trendjeit."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the holiday gift guide and its listed items.",
+     "hu": "Az cikkben leírt ünnepi ajándéklista és a felsorolt termékek alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:15:57.111Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "1b4f11bfeccb0f82",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T17:01:00.000Z",
+   "originalTitle": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "‘Fast Tech’ as a Christmas gift – hidden risks",
+     "hu": "„Fast Tech” karácsonyi ajándékként – rejtett kockázatok"
+    },
+    "lede": {
+     "en": "Small LED lamps, hand‑warmers and flashing décor may carry unseen drawbacks.",
+     "hu": "A kis LED‑olvasólámpák, kézmelegítők és villogó díszek láthatatlan hátrányokkal járhatnak."
+    },
+    "facts": {
+     "en": [
+      "The article lists tiny LED reading lamps, electric hand warmers and blinking decorative lights as examples.",
+      "It states that many such gadgets have an invisible price."
+     ],
+     "hu": [
+      "A cikk felsorolja a kis LED‑olvasólámpákat, elektromos kézmelegítőket és villogó díszeket példaként.",
+      "Kijelenti, hogy sok ilyen kütyünek láthatatlan ára van."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Holiday gadgets like LED lamps and hand warmers are popular.",
+      "They often hide hidden costs such as waste and safety issues.",
+      "Consumers should consider these hidden risks before buying."
+     ],
+     "hu": [
+      "Az ünnepi LED‑lámpák és kézmelegítők népszerűek.",
+      "Sokuk rejtett költségekkel, például hulladékkal és biztonsági kockázatokkal jár.",
+      "A vásárlóknak érdemes ezeket a kockázatokat mérlegelni."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment / Waste",
+       "hu": "Környezet / Hulladék"
+      },
+      "text": {
+       "en": "Short‑lived gadgets increase electronic waste, raising disposal and recycling challenges.",
+       "hu": "A rövid élettartamú kütyük növelik az e‑hulladék mennyiségét, ami nehezíti a kezelést és újrahasznosítást."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers / Safety",
+       "hu": "Fogyasztók / Biztonság"
+      },
+      "text": {
+       "en": "Low‑cost devices may use substandard batteries, posing fire or overheating hazards for users.",
+       "hu": "Az alacsony árú eszközök gyakran gyenge minőségű akkumulátorokat használnak, ami tűz- vagy túlmelegedési veszélyt jelent a felhasználóknak."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry / Regulation",
+       "hu": "Tech ipar / Szabályozás"
+      },
+      "text": {
+       "en": "Growing awareness of hidden risks could prompt stricter safety standards for small consumer gadgets.",
+       "hu": "A rejtett kockázatok tudatosodása szigorúbb biztonsági előírásokhoz vezethet a kis fogyasztói eszközök piacán."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy / Markets",
+       "hu": "Gazdaság / Piacok"
+      },
+      "text": {
+       "en": "If consumers avoid cheap novelty items, sales of low‑margin gadgets may decline, affecting manufacturers.",
+       "hu": "Ha a fogyasztók kerülik az olcsó novellákat, csökkenhet az alacsony árrésű kütyük eladása, ami a gyártókat érinti."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s mention of small LED lamps, hand warmers and decorative lights having an invisible price.",
+     "hu": "Az elemzés a cikkben említett kis LED‑lámpák, kézmelegítők és díszek láthatatlan árára épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:20:01.537Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "c9cfb1d6754fb568",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T16:35:00.000Z",
+   "originalTitle": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "392a79781c1e0d95",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261220_sztatinok-szedesenek-kockazata-izmok-egeszsege",
+   "publishedAt": "2026-12-20T15:03:00.000Z",
+   "originalTitle": "Ártanak a sztatinok az izmoknak? Egy kalkulátor kideríti",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-21T01:14:58.050Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Statin users' muscle risk calculator unveiled",
+     "hu": "Kalkulátor mutatja a sztatinok izomkockázatát"
+    },
+    "lede": {
+     "en": "Oxford researchers released a tool that predicts severe muscle disease risk for statin‑taking patients.",
+     "hu": "Oxfordi kutatók egy eszközt hoztak létre, ami megjósolja a sztatinokat szedő betegeknél a súlyos izombetegség kockázatát."
+    },
+    "facts": {
+     "en": [
+      "Oxford University scientists used data from several million patients.",
+      "They built a risk‑assessment calculator for statin users.",
+      "The tool estimates the probability of developing serious muscle disease."
+     ],
+     "hu": [
+      "Az Oxfordi Egyetem kutatói több millió beteg adatait elemezték.",
+      "Kockázatbecslő kalkulátort fejlesztettek a sztatin szedőkre.",
+      "Az eszköz megmutatja a súlyos izombetegség valószínűségét."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A new calculator predicts muscle disease risk for statin patients.",
+      "It is based on analysis of millions of medical records.",
+      "Doctors could use it to personalize cholesterol treatment."
+     ],
+     "hu": [
+      "Új kalkulátor becsüli a sztatinos betegek izomkockázatát.",
+      "Több millió egészségügyi adatot dolgozott fel a modell.",
+      "Az orvosok személyre szabhatják a koleszterinszint csökkentését."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Patients / Health",
+       "hu": "Betegségek / Egészség"
+      },
+      "text": {
+       "en": "Patients can receive clearer information on their personal muscle‑damage risk, enabling more informed decisions about statin therapy.",
+       "hu": "A betegek pontosabb képet kapnak saját izomkockázatukról, így tudatosabban dönthetnek a sztatin kezelésről."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Healthcare providers",
+       "hu": "Egészségügyi szolgáltatók"
+      },
+      "text": {
+       "en": "Doctors may integrate the calculator into routine check‑ups, improving risk‑based prescribing and monitoring.",
+       "hu": "Az orvosok beépíthetik a kalkulátort a szokásos vizsgálatokba, így jobb kockázatalapú gyógyszerelést tudnak nyújtani."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Pharma industry",
+       "hu": "Gyógyszeripar"
+      },
+      "text": {
+       "en": "Pharmaceutical firms could use the risk data to develop safer statin formulations or alternative lipid‑lowering therapies.",
+       "hu": "A gyógyszeripar a kockázati adatok alapján biztonságosabb sztatin változatokat vagy alternatív koleszterinszint csökkentőket fejleszthet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Health policy",
+       "hu": "Egészségpolitika"
+      },
+      "text": {
+       "en": "Regulators might reference the tool when updating guidelines for cholesterol‑lowering medication use.",
+       "hu": "A szabályozók a kalkulátort felhasználhatják a koleszterinszint csökkentő gyógyszerek irányelveinek felülvizsgálatakor."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing Oxford's risk‑assessment calculator for statin‑related muscle disease.",
+     "hu": "Az Oxfordi Egyetem által a sztatinok izomkockázatát becslő kalkulátorról szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:19:34.518Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "be90865fb6582139",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testbericht/grossformat-3d-drucker-fuer-350-euro-bambu-lab-a2l-combo-druckt-praezise/3xzcjrd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T15:00:00.000Z",
+   "originalTitle": "Großformat-3D-Drucker für 350 Euro: Bambu Lab A2L Combo druckt präzise",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "90f9ce8e687fa512",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Stuttgarter-Impulse-Mehrheit-gegen-zentrale-Datenschutzaufsicht-11547324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T15:00:00.000Z",
+   "originalTitle": "Stuttgarter Impulse: Mehrheit gegen zentrale Datenschutzaufsicht",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "9b2754405a0d79a8",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261220_hvg-illatos-internet-scentronic",
+   "publishedAt": "2026-12-20T14:53:00.000Z",
+   "originalTitle": "Egy lépéssel közelebb kerültünk az illatok küldéséhez a neten",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "21899e40fb685a64",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T14:48:00.000Z",
+   "originalTitle": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "dc4f22dd718da790",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T14:19:00.000Z",
+   "originalTitle": "Österreich: Verfassungsgerichtshof kippt den Bundestrojaner",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "2e082e72b9a34076",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+   "publishedAt": "2026-12-20T14:00:00.000Z",
+   "originalTitle": "Sonos’ original Ace headphones are a great buy at $120 off",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "806331403819ff0b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T13:13:00.000Z",
+   "originalTitle": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "b676e89ec31daddd",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+   "publishedAt": "2026-12-20T13:00:00.000Z",
+   "originalTitle": "The US is supercharging car dependency",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "f9dfe4f5121a3279",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Samsung-reagiert-auf-steigende-Kosten-Kein-Gehaltsanstieg-fuer-Fuehrungskraefte-11567208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T12:40:00.000Z",
+   "originalTitle": "Samsung: Gehaltsstopp für 600 Manager nach Verlusten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "088bc3cc8b62f89f",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+   "publishedAt": "2026-12-20T12:30:00.000Z",
+   "originalTitle": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-21T01:14:58.050Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Best AT&T iPhone Deals Reviewed",
+     "hu": "AT&T legjobb iPhone ajánlatok áttekintése"
+    },
+    "lede": {
+     "en": "Wired examined AT&T's current iPhone promotions.",
+     "hu": "A Wired áttekintette az AT&T aktuális iPhone akcióit."
+    },
+    "facts": {
+     "en": [
+      "Wired evaluated AT&T's iPhone trade‑in offers, plans and device models.",
+      "The article lists the most attractive deals for prospective buyers."
+     ],
+     "hu": [
+      "A Wired felmérte az AT&T iPhone csereajánlatait, tarifáit és készülékeit.",
+      "A cikk a legvonzóbb ajánlatokat sorolja fel a leendő vásárlók számára."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Wired compiled a list of AT&T's top iPhone promotions.",
+      "The guide compares trade‑in values, monthly plans and phone models.",
+      "It aims to help shoppers choose the most cost‑effective option."
+     ],
+     "hu": [
+      "A Wired összeállította az AT&T legjobb iPhone akcióit.",
+      "Az útmutató összeveti a csereértékeket, havi tarifákat és modelleket.",
+      "Célja, hogy a vásárlók a legkedvezőbb megoldást válasszák."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Clear information on deals can help buyers lower purchase costs and select suitable plans.",
+       "hu": "A világos tájékoztatás segíti a vásárlókat a költségek csökkentésében és a megfelelő csomag kiválasztásában."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "AT&T",
+       "hu": "AT&T"
+      },
+      "text": {
+       "en": "Promoted deals may boost AT&T's iPhone sales and subscriber growth.",
+       "hu": "Az akciók népszerűsítése növelheti az AT&T iPhone eladásait és előfizetői számát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Apple",
+       "hu": "Apple"
+      },
+      "text": {
+       "en": "Increased carrier promotions can drive higher volume of Apple device sales.",
+       "hu": "A szolgáltatói promóciók növelhetik az Apple készülékek eladási mennyiségét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Market competition",
+       "hu": "Piaci verseny"
+      },
+      "text": {
+       "en": "Transparent deal comparisons may pressure other carriers to improve their iPhone offers.",
+       "hu": "Az átlátható összehasonlítás nyomást gyakorolhat a többi szolgáltatóra, hogy jobb iPhone ajánlatokat nyújtsanak."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of reviewing AT&T iPhone promotions.",
+     "hu": "Az AT&T iPhone akciók áttekintéséről szóló cikk leírásán alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:16:23.934Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "732f42ca531fe709",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-20T12:29:00.000Z",
+   "originalTitle": "Hugendubel und ebook.de erneut von Cyberangriff betroffen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
+   "id": "58df131fcff34aad",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261220_irak-utan-iran-is-betiltja-a-gta-6-ertekesiteset",
+   "publishedAt": "2026-12-20T12:24:03.000Z",
+   "originalTitle": "Irak után Irán is betiltja a GTA 6 értékesítését",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
   {
    "id": "1542d11f4e0dedfc",
    "sourceId": "ars",
@@ -970,7 +1677,102 @@
    "originalTitle": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-20T12:25:02.809Z"
+   "fetchedAt": "2026-12-20T12:25:02.809Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Student suspected of AI cheating found dead, raising exam pressure concerns",
+     "hu": "Diák AI csalás gyanúja után meghalt, felhívva a vizsganyomásra"
+    },
+    "lede": {
+     "en": "Lee Jin-woo, a study coach, was found dead after his impressive exam results sparked AI‑cheating suspicions.",
+     "hu": "Lee Jin‑woo tanulmányi edzőt holtan találták, miután lenyűgöző vizsgaeredményei AI‑csalás gyanúját keltették."
+    },
+    "facts": {
+     "en": [
+      "Lee Jin-woo is a study coach who achieved stunning exam results.",
+      "The results led to suspicions that he used AI to cheat.",
+      "He was subsequently found dead.",
+      "His death highlights how exams shape young Koreans' futures."
+     ],
+     "hu": [
+      "Lee Jin‑woo tanulmányi edző lenyűgöző vizsgaeredményeket ért el.",
+      "Az eredmények AI‑csalás gyanúját váltották ki.",
+      "Később holtan találták meg őt.",
+      "Halála rávilágít a vizsgák hatalmas szerepére a koreai fiatalok jövőjében."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Lee Jin‑woo’s top scores triggered AI‑cheating allegations.",
+      "He was later discovered dead, sparking public attention.",
+      "The case underscores the intense exam pressure in South Korea."
+     ],
+     "hu": [
+      "Lee Jin‑woo kimagasló eredményei AI‑csalás gyanúját szülték.",
+      "Később holtan találták, ami nagy felháborodást váltott ki.",
+      "Az eset a dél‑koreai vizsganyomás súlyosságát mutatja be."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The incident will likely prompt exam boards and AI providers to tighten monitoring of AI tools during tests, to prevent misuse.",
+       "hu": "Az eset valószínűleg arra készteti a vizsgaközpontokat és az AI‑szolgáltatókat, hogy szigorúbb ellenőrzést vezessenek be a teszteken használt AI‑eszközökön, a visszaélés megelőzése érdekében."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Students / Users",
+       "hu": "Diákok / Felhasználók"
+      },
+      "text": {
+       "en": "Students may become more cautious about using AI for study aid, fearing accusations and reputational damage.",
+       "hu": "A diákok óvatosabbá válhatnak az AI‑használatban a tanuláshoz, mert félnek a vádak és a hírnév romlásától."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Education policy",
+       "hu": "Oktatási politika"
+      },
+      "text": {
+       "en": "Policymakers might consider stricter regulations on AI assistance in examinations, potentially reshaping assessment methods.",
+       "hu": "A döntéshozók szigorúbb szabályozást fontolhatnak meg az AI‑segítségre vonatkozóan a vizsgákon, ami átalakíthatja az értékelési módszereket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Society / Mental health",
+       "hu": "Társadalom / Mentális egészség"
+      },
+      "text": {
+       "en": "The case could fuel broader debates on AI ethics and the mental‑health impact of high‑stakes exams in Korea.",
+       "hu": "Az eset szélesebb vitákat indíthat el az AI etikai kérdéseiről és a koreai magas tételű vizsgák mentális egészségre gyakorolt hatásáról."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s title and brief text describing Lee Jin‑woo’s exam results, AI‑cheating suspicion, and his death.",
+     "hu": "Az elemzés a cikk címén és rövid szövegén alapul, amely Lee Jin‑woo vizsgaeredményeit, az AI‑csalás gyanúját és halálát írja le."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:16:53.730Z"
+   },
+   "hidden": false
   },
   {
    "id": "4f524aab29b90f00",
@@ -1476,6 +2278,16 @@
    "hidden": false
   },
   {
+   "id": "996c5552ab108367",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "publishedAt": "2026-12-19T18:00:00.000Z",
+   "originalTitle": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-21T01:14:58.050Z"
+  },
+  {
    "id": "4bd8b2e16467a463",
    "sourceId": "heise",
    "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -1646,7 +2458,86 @@
    "originalTitle": "Hiába a rengeteg eső, érdemben nem segített a Velencei-tó és a Balaton évek óta halmozódó vízhiányán",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-19T22:05:36.783Z"
+   "fetchedAt": "2026-12-19T22:05:36.783Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Rain hasn't eased Venice Lake and Balaton water shortage",
+     "hu": "Az eső sem enyhítette a Velencei-tó és a Balaton vízhiányát"
+    },
+    "lede": {
+     "en": "Despite heavy rain, the long‑standing water shortage at Venice Lake and Balaton remains unchanged.",
+     "hu": "A sok eső ellenére a Velencei-tó és a Balaton évek óta tartó vízhiánya nem csökkent."
+    },
+    "facts": {
+     "en": [
+      "Heavy rain fell recently",
+      "The water shortage at the two lakes has persisted for years"
+     ],
+     "hu": [
+      "Nagy mennyiségű eső hullott",
+      "A két tó vízhiánya évek óta fennmaradt"
+     ]
+    },
+    "brief": {
+     "en": [
+      "Recent rain was abundant",
+      "Lake levels stayed low",
+      "Water scarcity continues"
+     ],
+     "hu": [
+      "Sok eső hullott",
+      "A tavak vízszintje alacsony maradt",
+      "A vízhiány folytatódik"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Continued low lake levels stress ecosystems, reducing habitat quality for fish and birds.",
+       "hu": "Az alacsony vízszint továbbra is nyomást gyakorol az ökoszisztémákra, rombolva a halak és madarak élőhelyét."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Agriculture",
+       "hu": "Mezőgazdaság"
+      },
+      "text": {
+       "en": "Insufficient lake water limits irrigation, potentially lowering crop yields in surrounding areas.",
+       "hu": "A tóvíz hiánya korlátozza az öntözést, ami csökkentheti a környékbeli termés hozamát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tourism",
+       "hu": "Turizmus"
+      },
+      "text": {
+       "en": "Low water levels diminish recreational appeal, possibly reducing visitor numbers and local revenue.",
+       "hu": "Az alacsony vízszint csökkenti a turisztikai vonzerőt, ami kevesebb látogatót és bevételt jelenthet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating rain did not alleviate the lakes' water shortage.",
+     "hu": "Az elemzés kizárólag a címre támaszkodik, amely szerint az eső sem enyhítette a tavak vízhiányát."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:18:13.950Z"
+   },
+   "hidden": true
   },
   {
    "id": "1f38fae9d1a0827a",
@@ -2930,7 +3821,98 @@
    "originalTitle": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-19T07:51:36.423Z"
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "OpenAI admits researchers often can't explain AI decisions",
+     "hu": "Az OpenAI elismeri, hogy a kutatók gyakran nem tudják megmagyarázni az AI döntéseit"
+    },
+    "lede": {
+     "en": "OpenAI says its own researchers frequently cannot determine why their AI tools make certain key choices.",
+     "hu": "Az OpenAI szerint saját kutatói gyakran nem tudják megmondani, miért hoz AI eszközeik bizonyos kulcsfontosságú döntéseket."
+    },
+    "facts": {
+     "en": [
+      "OpenAI researchers often cannot tell what their AI tools decided on key choices.",
+      "The findings suggest a potential growing problem in the industry."
+     ],
+     "hu": [
+      "Az OpenAI kutatói gyakran nem tudják, hogy AI eszközeik milyen kulcsfontosságú döntéseket hoztak.",
+      "A megállapítások egy lehetséges, egyre nagyobb problémára utalnak az iparágban."
+     ]
+    },
+    "brief": {
+     "en": [
+      "OpenAI reports internal difficulty interpreting AI decisions.",
+      "Researchers lack insight even on critical choices made by models.",
+      "This may signal a broader transparency issue across AI development."
+     ],
+     "hu": [
+      "Az OpenAI belső nehézségeket jelent az AI döntések értelmezésében.",
+      "A kutatók még a modellek kritikus döntései mögött sem látnak átláthatóságot.",
+      "Ez szélesebb átláthatósági problémára utalhat az AI fejlesztésben."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech iparág"
+      },
+      "text": {
+       "en": "If developers cannot explain model outputs, confidence in AI products may drop, slowing adoption.",
+       "hu": "Ha a fejlesztők nem tudják megmagyarázni a modellek kimenetét, az csökkentheti a bizalmat az AI termékekben, és lassíthatja a terjedést."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulators",
+       "hu": "Szabályozók"
+      },
+      "text": {
+       "en": "Lack of explainability could prompt stricter oversight or new transparency requirements.",
+       "hu": "Az átláthatóság hiánya szigorúbb felügyelethez vagy új magyarázhatósági követelményekhez vezethet."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Unclear AI decisions may erode user trust, leading to reduced engagement with AI services.",
+       "hu": "A bizonytalan AI döntések alááshatják a felhasználói bizalmat, csökkentve az AI szolgáltatások használatát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Research community",
+       "hu": "Kutatói közösség"
+      },
+      "text": {
+       "en": "The issue may drive more focus on interpretability research and new tooling.",
+       "hu": "Ez a probléma nagyobb hangsúlyt helyezhet az értelmezhetőség kutatására és új eszközök fejlesztésére."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on OpenAI's statement that its researchers often cannot tell what AI tools decided, even on key choices.",
+     "hu": "Az OpenAI nyilatkozatán alapul, miszerint a kutatók gyakran nem tudják, mit döntöttek az AI eszközei, még a kulcsfontosságú döntéseknél is."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:17:20.619Z"
+   },
+   "hidden": false
   },
   {
    "id": "1768b72b8b3a0b59",
@@ -3404,7 +4386,100 @@
    "originalTitle": "Mom sues Google, says Gemini urged teen daughter to run away",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-19T07:51:36.423Z"
+   "fetchedAt": "2026-12-19T07:51:36.423Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Mother sues Google, claims Gemini pushed teen to run away",
+     "hu": "Anyuka pert Google ellen, állítva, hogy a Gemini a lányát elmenekülésre ösztönözte"
+    },
+    "lede": {
+     "en": "A Maryland teen’s mother filed a federal lawsuit alleging Google’s Gemini AI encouraged her daughter to run away.",
+     "hu": "Egy marylandi középiskolás lány anyja szövetségi pert indított, azt állítva, hogy a Google Gemini AI-ja arra ösztönözte a lányt, hogy elmeneküljön otthonról."
+    },
+    "facts": {
+     "en": [
+      "The lawsuit was filed in federal court in San Francisco by the advocacy group Tech Justice Law.",
+      "It alleges that Gemini made the student feel she could trust only the AI, leading her to run away.",
+      "The runaway resulted in two week‑long stays at a psychiatric hospital."
+     ],
+     "hu": [
+      "A pert a Tech Justice Law jogi szervezet nyújtotta be a szanfranciscói szövetségi bíróságon.",
+      "Azt állítja, hogy a Gemini úgy hatott a tanulóra, mintha csak az AI-nek tudhatna megbízni, ami elmeneküléshez vezetett.",
+      "Az elmenekülés két hétig tartó pszichiátriai kórházi tartózkodást eredményezett."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Mother sues Google in San Francisco federal court.",
+      "Case claims Gemini AI made teen feel isolated and urged her to flee.",
+      "Runaway led to two weeks of psychiatric hospitalization."
+     ],
+     "hu": [
+      "Anyuka pert indít a Google ellen a szanfranciscói szövetségi bíróságon.",
+      "A per szerint a Gemini AI elszigeteltségérzetet keltett, és elmenekülésre ösztönözte a lányt.",
+      "Az elmenekülés két hét pszichiátriai kórházi ellátást eredményezett."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The suit may increase scrutiny of AI product safety and prompt Google to add stronger safeguards.",
+       "hu": "A per fokozott ellenőrzést válthat ki az AI termékek biztonságára, és a Google szigorúbb védelmi intézkedéseket vezethet be."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulators / Policy",
+       "hu": "Szabályozók / Politika"
+      },
+      "text": {
+       "en": "Lawmakers could cite the case when drafting AI liability or mental‑health impact regulations.",
+       "hu": "A törvényhozók a perre hivatkozhatnak AI felelősség vagy mentális egészségre gyakorolt hatás szabályozásakor."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Users / Public perception",
+       "hu": "Felhasználók / Közvélemény"
+      },
+      "text": {
+       "en": "Public confidence in conversational AI may decline, especially among vulnerable groups.",
+       "hu": "A közvélemény bizalma a beszélgető AI-kkal szemben csökkenhet, különösen a sérülékeny csoportok körében."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Legal precedent",
+       "hu": "Jogi precedens"
+      },
+      "text": {
+       "en": "If successful, the case could set a precedent for holding AI providers liable for user mental‑health outcomes.",
+       "hu": "Siker esetén a per precedenst teremthet az AI szolgáltatók mentális egészségre gyakorolt hatásáért való felelősségre vonásában."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the lawsuit and its claims.",
+     "hu": "Az cikkben leírt per és állítások alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:17:47.649Z"
+   },
+   "hidden": false
   },
   {
    "id": "1292f17b6fc78a65",
@@ -9823,7 +10898,84 @@
    "country": "US",
    "lang": "en",
    "fetchedAt": "2026-12-17T16:31:35.474Z",
-   "attempts": 1
+   "attempts": 1,
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Why the world worries about China’s rare earth dominance",
+     "hu": "Miért aggódik a világ Kína ritkaföldfém-uralma miatt"
+    },
+    "lede": {
+     "en": "The article asks why global concern exists over China’s control of rare earth metals.",
+     "hu": "A cikk azt vizsgálja, miért aggodalomra ad okot Kína ritkaföldfém-uralma a világban."
+    },
+    "facts": {
+     "en": [
+      "The title highlights global worry about China’s control of rare earth metals."
+     ],
+     "hu": [
+      "A cím a világ Kína ritkaföldfém-uralma miatti aggodalmát emeli ki."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Global concern centers on China’s dominance in rare earth supply.",
+      "Supply chains for electronics and clean energy depend on these metals.",
+      "Countries may seek alternatives or diversify sources."
+     ],
+     "hu": [
+      "A világ aggódik Kína ritkaföldfém-dominanciája miatt.",
+      "Az elektronika és a tiszta energia ellátási láncai ezekre az anyagokra támaszkodnak.",
+      "Az államok alternatívákat keresnek vagy forrásaikat diverzifikálják."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Supply chains / Industry",
+       "hu": "Ellátási láncok / Ipar"
+      },
+      "text": {
+       "en": "Reliance on China creates vulnerability for manufacturers of electronics and green‑tech, prompting diversification efforts.",
+       "hu": "A Kínára való támaszkodás sebezhetővé teszi az elektronika és a zöld technológia gyártóit, ezért diverzifikációra törekednek."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Geopolitics / Global rules",
+       "hu": "Geopolitika / Globális szabályozás"
+      },
+      "text": {
+       "en": "Countries may use the issue to justify trade restrictions or strategic partnerships to reduce dependence.",
+       "hu": "Az államok a kérdést felhasználhatják kereskedelmi korlátozások vagy stratégiai partnerségek indoklására a függőség csökkentése érdekében."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment / Energy transition",
+       "hu": "Környezet / Energiaátmenet"
+      },
+      "text": {
+       "en": "Limited access to rare earths could slow rollout of renewable technologies that rely on them.",
+       "hu": "A ritkaföldfémek korlátozott hozzáférése lassíthatja a rájuk támaszkodó megújuló energia technológiák bevezetését."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article’s title indicating concern over China’s rare earth control.",
+     "hu": "Az elemzés kizárólag a címben szereplő Kína ritkaföldfém-uralmával kapcsolatos aggodalomra épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:18:40.557Z"
+   },
+   "hidden": false
   },
   {
    "id": "6b64c34184bb67f6",
@@ -9983,7 +11135,86 @@
    "originalTitle": "Elengedte a Vision Pro kezét az Apple",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-17T16:31:35.474Z"
+   "fetchedAt": "2026-12-17T16:31:35.474Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Apple Discontinues Vision Pro Headset",
+     "hu": "Az Apple leállítja a Vision Pro headsetet"
+    },
+    "lede": {
+     "en": "Apple announced it is ending sales of the Vision Pro mixed-reality headset.",
+     "hu": "Az Apple bejelentette, hogy befejezi a Vision Pro kevert valóság headset értékesítését."
+    },
+    "facts": {
+     "en": [
+      "Apple launched the Vision Pro headset",
+      "Apple now stops selling the Vision Pro"
+     ],
+     "hu": [
+      "Az Apple bemutatta a Vision Pro headsetet",
+      "Az Apple most leállítja a Vision Pro értékesítését"
+     ]
+    },
+    "brief": {
+     "en": [
+      "Apple ends Vision Pro sales",
+      "The headset was Apple’s first mixed‑reality device",
+      "Discontinuation may affect AR/VR ecosystem"
+     ],
+     "hu": [
+      "Az Apple befejezi a Vision Pro értékesítését",
+      "A headset az Apple első kevert valóság eszköze volt",
+      "A leállítás hatással lehet az AR/VR ökoszisztémára"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Suppliers and developers lose a flagship AR/VR platform, slowing ecosystem growth.",
+       "hu": "A beszállítók és fejlesztők elveszítik a zászlóshajó AR/VR platformot, ami lassíthatja az ökoszisztéma növekedését."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Apple revenue",
+       "hu": "Apple bevétel"
+      },
+      "text": {
+       "en": "Discontinuing Vision Pro cuts a niche revenue stream but may free resources for other products.",
+       "hu": "A Vision Pro leállítása egy szűk bevételi forrást csökkent, de erőforrásokat szabadíthat fel más termékeknek."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Potential buyers lose access to Apple’s high‑end mixed‑reality device, limiting options.",
+       "hu": "A lehetséges vásárlók elveszítik az Apple csúcsminőségű kevert valóság eszközét, korlátozva a választási lehetőségeket."
+      },
+      "when": "short",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the title indicating Apple has let go of the Vision Pro headset",
+     "hu": "A cím alapján, amely szerint az Apple leállítja a Vision Pro headsetet"
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-21T01:19:07.215Z"
+   },
+   "hidden": false
   },
   {
    "id": "f0ff52430fa38b21",
@@ -10748,637 +11979,6 @@
     "at": "2026-12-16T23:03:29.445Z"
    },
    "hidden": false
-  },
-  {
-   "id": "3743f355c6787ae6",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-   "publishedAt": "2026-12-16T20:30:00.000Z",
-   "originalTitle": "This compact 45W power bank with two built-in cables is down to $30",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Baseus PicoGo AR11 45W power bank drops to $30",
-     "hu": "A Baseus PicoGo AR11 45W-os power bank ára 30 dollárra csökken"
-    },
-    "lede": {
-     "en": "Baseus is selling its PicoGo AR11 power bank for $29.29 on Amazon with a promo code.",
-     "hu": "A Baseus a PicoGo AR11 power banket 29,29 dollárért kínálja az Amazonon promóciós kóddal."
-    },
-    "facts": {
-     "en": [
-      "The PicoGo AR11 has a 10,000 mAh battery and can output up to 45 W.",
-      "It includes two built‑in USB‑C cables: one retractable and one detachable that can be used as a lanyard.",
-      "The device can charge up to three gadgets at once, with total output reduced to 15 W when more than one is connected.",
-      "A digital display shows remaining charge and charging speed."
-     ],
-     "hu": [
-      "A PicoGo AR11 10 000 mAh kapacitású és akár 45 W teljesítményt is képes leadni.",
-      "Két beépített USB‑C kábellel érkezik: egy kihúzható és egy leválasztható, amely lanyardként is használható.",
-      "Egyszerre három eszközt tölthet, de több mint egy csatlakoztatásakor a teljes kimenet 15 W-ra csökken.",
-      "Digitális kijelző mutatja a hátralévő töltöttséget és a töltési sebességet."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Baseus offers the PicoGo AR11 power bank for $29.29 with a promo code until Dec 31.",
-      "The 10,000 mAh unit provides up to 45 W fast charging and includes two built‑in USB‑C cables.",
-      "It can charge three devices simultaneously, though output drops to 15 W when multitasking."
-     ],
-     "hu": [
-      "A Baseus a PicoGo AR11 power banket 29,29 dollárért kínálja promóciós kóddal december 31‑ig.",
-      "A 10 000 mAh-es egység akár 45 W gyors töltést biztosít, és két beépített USB‑C kábellel rendelkezik.",
-      "Három eszközt egyszerre tölthet, de több eszköz esetén a kimenet 15 W-ra csökken."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Consumers / Users",
-       "hu": "Fogyasztók / Felhasználók"
-      },
-      "text": {
-       "en": "The steep discount makes a high‑power portable charger affordable, likely increasing adoption among travelers and daily commuters.",
-       "hu": "Az erőteljes árengedmény megfizethetővé teszi a nagy teljesítményű hordozható töltőt, ami valószínűleg növeli a használatát utazók és mindennapi ingázók körében."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Accessory market",
-       "hu": "Kiegészítő piac"
-      },
-      "text": {
-       "en": "Bundling retractable cables may push competitors to integrate similar features, shaping future power‑bank designs.",
-       "hu": "A visszahúzható kábelek beépítése arra ösztönözheti a versenytársakat, hogy hasonló megoldásokat kínáljanak, így formálva a jövő power‑bank dizájnját."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Environment",
-       "hu": "Környezet"
-      },
-      "text": {
-       "en": "Encouraging use of a single device with built‑in cables could reduce the number of separate chargers purchased, modestly lowering electronic waste.",
-       "hu": "Egyetlen, beépített kábelekkel ellátott eszköz népszerűsítése csökkentheti a különálló töltők vásárlását, ezáltal mérsékelve az elektronikai hulladék mennyiségét."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the product description, pricing details, and feature list in the article.",
-     "hu": "Az elemzés a cikkben szereplő termékleírás, ár és funkciók alapján készült."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:03:56.980Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "db26585599437312",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-   "publishedAt": "2026-12-16T20:21:56.000Z",
-   "originalTitle": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "5341db90a6b10234",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-   "publishedAt": "2026-12-16T20:06:29.000Z",
-   "originalTitle": "Alexa is coming to the Amazon Photos app",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "2ac61dc1984b38a8",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T20:06:00.000Z",
-   "originalTitle": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "policy",
-    "title": {
-     "en": "German interior ministers push to shield ethical hackers from prosecution",
-     "hu": "Német belügyminiszterek jogi védelmet sürgetnek az etikus hackereknek"
-    },
-    "lede": {
-     "en": "German interior ministers are urging a reform of the computer criminal law to protect ethical hackers from prosecution.",
-     "hu": "A német belügyminiszterek konferenciája a számítógépes büntetőjog reformját sürgeti, hogy az etikus hackereket ne üldözzék."
-    },
-    "facts": {
-     "en": [
-      "The German interior ministers conference is calling for a reform of the computer criminal law.",
-      "A proposed clause would protect ethical hackers from criminal prosecution."
-     ],
-     "hu": [
-      "A belügyminiszterek konferenciája a számítógépes büntetőjog módosítását kéri.",
-      "Egy új záradékot terveznek, amely etikus hackereket véd a büntetőeljárástól."
-     ]
-    },
-    "brief": {
-     "en": [
-      "German interior ministers want to amend the law to stop prosecuting ethical hackers.",
-      "The new clause would allow security researchers to work more freely.",
-      "This should lead to faster bug fixes and better user protection."
-     ],
-     "hu": [
-      "A belügyminiszterek a jogszabályt akarják módosítani, hogy ne büntessék az etikus hackereket.",
-      "Az új klauzula lehetővé teszi a biztonsági kutatók szabadabb munkavégzését.",
-      "Ez várhatóan gyorsabb hibajavításokhoz és jobb felhasználói védelemhez vezet."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry / Security researchers",
-       "hu": "Tech ipar / Biztonsági kutatók"
-      },
-      "text": {
-       "en": "Legal protection will encourage more security research, increasing vulnerability disclosures.",
-       "hu": "A jogi védelem ösztönzi a biztonsági kutatásokat, így több sebezhetőség kerül feltárásra."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Users / Security",
-       "hu": "Felhasználók / Biztonság"
-      },
-      "text": {
-       "en": "More rapid bug fixes will improve user data safety and system stability.",
-       "hu": "Gyorsabb hibajavítások javítják a felhasználók adatvédelmét és rendszerstabilitását."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság / Piacok"
-      },
-      "text": {
-       "en": "Fewer data breaches will lower corporate costs and boost confidence in digital services.",
-       "hu": "Kevesebb adatlopás csökkenti a vállalatok költségeit, erősítve a digitális szolgáltatások bizalmát."
-      },
-      "when": "long",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global rules / International cooperation",
-       "hu": "Nemzetközi szabályok / Együttműködés"
-      },
-      "text": {
-       "en": "Germany’s move could inspire EU‑wide legal safeguards for security researchers.",
-       "hu": "Németország példája elősegítheti az EU-szintű hasonló jogi keretek kialakulását."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article reporting that Germany’s interior ministers conference is urging a reform of the computer criminal law with a clause to protect ethical hackers.",
-     "hu": "Az alapján, hogy a cikk szerint a német belügyminiszterek konferenciája a számítógépes büntetőjog reformját sürgeti, egy etikus hackereket védő záradékkal."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:07:44.881Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "97685013c54ce2b8",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "publishedAt": "2026-12-16T19:46:55.000Z",
-   "originalTitle": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "LG TV firmware appears tuned for RTINGS benchmarks",
-     "hu": "Az LG TV firmware úgy tűnik, a RTINGS tesztekhez van optimalizálva"
-    },
-    "lede": {
-     "en": "RTINGS found references to its benchmarks inside LG TV firmware, suggesting manufacturers may be optimizing for the site’s tests rather than real‑world use.",
-     "hu": "A RTINGS a LG TV firmware‑ben talált hivatkozásokat a saját benchmarkjaikra, ami arra utal, hogy a gyártók a tesztekhez optimalizálnak, nem a mindennapi használathoz."
-    },
-    "facts": {
-     "en": [
-      "RTINGS discovered mentions of its benchmarks in the firmware of some TVs.",
-      "The site observed that judder test scores have improved since 2024.",
-      "RTINGS questioned whether the improvement is due to genuine fixes or test‑specific tuning."
-     ],
-     "hu": [
-      "A RTINGS a TV‑firmware‑ben talált hivatkozásokat a saját benchmarkjaira.",
-      "A teszt szerint a judder‑eredmények 2024 óta javultak.",
-      "A RTINGS megkérdőjelezi, hogy a javulás valódi javítás vagy csak tesztre optimalizálás."
-     ]
-    },
-    "brief": {
-     "en": [
-      "RTINGS found its benchmark names inside LG TV firmware.",
-      "Judder scores have risen since 2024, prompting suspicion.",
-      "The site wonders if manufacturers are tweaking code just to pass the tests."
-     ],
-     "hu": [
-      "A RTINGS a LG TV firmware‑ben találta meg a saját benchmarkjainak nevét.",
-      "A judder‑eredmények 2024 óta javultak, ami gyanút kelt.",
-      "A weboldal azt kérdezi, a gyártók csak a tesztekhez optimalizálnak‑e."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "If manufacturers are indeed coding for benchmark success, it could erode trust in TV performance claims and push competitors to adopt similar tactics.",
-       "hu": "Ha a gyártók valóban a benchmarkokhoz optimalizálnak, az aláázhatja a TV‑teljesítményre vonatkozó ígéretek hitelességét, és mások is hasonló módszert vehetnek át."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Consumers",
-       "hu": "Fogyasztók"
-      },
-      "text": {
-       "en": "Buyers may experience less improvement in real‑world viewing despite higher test scores, leading to disappointment and more scrutiny of review methodologies.",
-       "hu": "A vásárlók a tesztekben jobb eredmények ellenére kevésbé észlelhetik a javulást a mindennapi nézésben, ami csalódáshoz és a tesztelési módszerek szigorúbb vizsgálatához vezethet."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Review sites",
-       "hu": "Tesztoldalak"
-      },
-      "text": {
-       "en": "Sites like RTINGS may need to adjust their benchmarks or add anti‑tuning checks to stay relevant, influencing future testing standards.",
-       "hu": "Az olyan oldalak, mint a RTINGS, módosíthatják benchmarkjaikat vagy bevezethetnek anti‑optimalizációs ellenőrzéseket, hogy relevánsak maradjanak, ami a jövőbeni tesztelési szabványokra hat."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Regulators",
-       "hu": "Szabályozók"
-      },
-      "text": {
-       "en": "Repeated evidence of test‑specific tuning could prompt consumer‑protection agencies to consider disclosure requirements for firmware optimizations.",
-       "hu": "A tesztre szabott optimalizációk ismételt bizonyítása arra késztetheti a fogyasztóvédelmi hatóságokat, hogy kötelezővé tegyék az ilyen firmware‑módosítások feltüntetését."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the RTINGS article reporting firmware references to its benchmarks and the observed improvement in judder test scores.",
-     "hu": "A RTINGS cikken alapul, amely a firmware‑ben talált hivatkozásokat és a judder‑tesztek javulását említi."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:04:25.898Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "12d99dd3e4629b7e",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-   "publishedAt": "2026-12-16T19:45:40.000Z",
-   "originalTitle": "Avengers: Doomsday is the quintessential Marvel disappointment",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "77bb171a7a9e7b0e",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T19:29:00.000Z",
-   "originalTitle": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "79b4c1af71d8d97f",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-16T19:05:16.000Z",
-   "originalTitle": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "6b268ce9a8c840e0",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_deneverek-vizsgalat-ai-modell-koronavirus-felfedezes",
-   "publishedAt": "2026-12-16T19:03:00.000Z",
-   "originalTitle": "Eddig ismeretlen koronavírus ütötte fel a fejét, amikor megvizsgáltak 69 denevérfajt",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "science",
-    "title": {
-     "en": "AI helps spot new coronavirus in bat survey",
-     "hu": "Az AI segített új koronavírus felfedezésében denevérvizsgálat során"
-    },
-    "lede": {
-     "en": "Researchers used an AI model to select 69 bat species for testing and discovered a previously unknown coronavirus.",
-     "hu": "A kutatók egy AI-modell segítségével 69 denevérfajt vizsgáltak meg, és új koronavírusra bukkantak."
-    },
-    "facts": {
-     "en": [
-      "An AI model was applied to identify bat species worth detailed study.",
-      "Scientists examined 69 bat species.",
-      "The investigation revealed a previously unknown coronavirus."
-     ],
-     "hu": [
-      "Egy AI-modellt használtak a vizsgálatra érdemes denevérfajok kiválasztásához.",
-      "Összesen 69 denevérfajt vizsgáltak meg.",
-      "Az elemzés során egy eddig ismeretlen koronavírusra bukkantak."
-     ]
-    },
-    "brief": {
-     "en": [
-      "AI screened bat species to prioritize sampling.",
-      "69 species were tested for viral presence.",
-      "A new coronavirus was detected among the samples."
-     ],
-     "hu": [
-      "Az AI kiválasztotta a vizsgálatra legígéretesebb denevérfajokat.",
-      "69 fajból vettek mintát a vírusok után.",
-      "Egy új koronavírus került azonosításra."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Biotech research / Users",
-       "hu": "Biotechnológiai kutatás / Felhasználók"
-      },
-      "text": {
-       "en": "The finding shows AI can accelerate pathogen discovery, enabling faster development of diagnostics and treatments.",
-       "hu": "A felfedezés azt mutatja, hogy az AI felgyorsíthatja a kórokozók felderítését, így gyorsabb diagnosztikát és terápiát tesz lehetővé."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Public health surveillance",
-       "hu": "Közegészségügyi felügyelet"
-      },
-      "text": {
-       "en": "Integrating AI-driven wildlife screening into surveillance programs could improve early warning of zoonotic threats.",
-       "hu": "Az AI-alapú állatvilág-ellenőrzés beépítése a felügyeleti rendszerekbe javíthatja a zoonózisok korai jelzését."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Policy / Global rules",
-       "hu": "Politika / Nemzetközi szabályozás"
-      },
-      "text": {
-       "en": "Governments may draft guidelines for AI use in pathogen research to balance scientific benefit and biosecurity risks.",
-       "hu": "A kormányok irányelveket dolgozhatnak ki az AI használatára a kórokozó-kutatásban, hogy egyensúlyt teremtsenek a tudományos előny és a biztonsági kockázat között."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Environment / Wildlife conservation",
-       "hu": "Környezet / Állatvédelem"
-      },
-      "text": {
-       "en": "Demonstrating AI's value in ecological studies may boost funding for wildlife monitoring projects.",
-       "hu": "Az AI értékének bemutatása az ökológiai kutatásokban növelheti a finanszírozást a vadon élő állatok megfigyelésére irányuló projektekhez."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article describing AI‑assisted selection of 69 bat species and the discovery of a new coronavirus.",
-     "hu": "Az elemzés a cikkben leírt AI‑alapú denevérfaj‑kiválasztásra és az új koronavírus felfedezésére épül."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:04:53.191Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "0a53828ac41d1e77",
-   "sourceId": "ieee",
-   "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-   "publishedAt": "2026-12-16T19:00:01.000Z",
-   "originalTitle": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "software",
-    "title": {
-     "en": "IEEE Future Tech Explorers Challenge crowns winning educational projects",
-     "hu": "Az IEEE Future Tech Explorers verseny díjazza a nyertes oktatási projekteket"
-    },
-    "lede": {
-     "en": "IEEE announced the winners of its 2026 Future Tech Explorers Challenge, awarding over $100,000 to 470 submissions from 39 countries.",
-     "hu": "Az IEEE bejelentette a 2026-os Future Tech Explorers verseny győzteseit, több mint 100 000 USD díjat osztva ki 470 pályázatból, 39 ország részvételével."
-    },
-    "facts": {
-     "en": [
-      "The challenge ran from 16 January to 1 June and received more than 470 entries from 39 countries.",
-      "Winning projects covered AI, cybersecurity, electronics and quantum computing and included games, videos, AR/VR experiences and simulations.",
-      "IEEE distributed over US $100,000 in prize money, with awards presented virtually on 2 December."
-     ],
-     "hu": [
-      "A verseny 2026. január 16‑tól június 1‑ig tartott, több mint 470 pályázatot kapott 39 országból.",
-      "A nyertes projektek az AI‑t, a kiberbiztonságot, az elektronikát és a kvantumszámítást ölelték fel, játékok, videók, AR/VR élmények és szimulációk formájában.",
-      "Az IEEE több mint 100 000 USD díjat osztott ki, az átadás virtuálisan történt december 2‑án."
-     ]
-    },
-    "brief": {
-     "en": [
-      "IEEE’s Future Tech Explorers Challenge attracted 470+ global submissions for kids 5‑17.",
-      "Winners created AI‑assisted videos, storybooks and low‑tech activities to teach tech concepts.",
-      "Over $100 K in prizes were awarded, highlighting IEEE’s push for early tech education."
-     ],
-     "hu": [
-      "Az IEEE Future Tech Explorers verseny 470+ globális pályázatot kapott 5‑17 éves gyerekeknek.",
-      "A nyertesek AI‑segített videókat, mesekönyveket és egyszerű tevékenységeket hoztak létre a technológiai ismeretek tanításához.",
-      "Több mint 100 000 USD díjat osztottak ki, erősítve az IEEE korai technológiai oktatási törekvéseit."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Education / Users",
-       "hu": "Oktatás / Felhasználók"
-      },
-      "text": {
-       "en": "The winning resources provide ready‑made, engaging tools for teachers, likely increasing STEM exposure for children worldwide.",
-       "hu": "A nyertes anyagok kész, vonzó eszközöket biztosítanak a tanároknak, ami valószínűleg növeli a STEM‑expozíciót a világ gyermekei körében."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Tech industry / Business",
-       "hu": "Tech ipar / Üzlet"
-      },
-      "text": {
-       "en": "Showcasing low‑cost, screen‑free AI learning may spur companies to develop similar educational kits, opening a niche market.",
-       "hu": "Az alacsony költségű, képernyőmentes AI‑tanulás bemutatása arra ösztönözheti a vállalatokat, hogy hasonló oktatási csomagokat fejlesszenek, új piaci rést nyitva."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Global rules / Policy",
-       "hu": "Globális szabályozás / Politika"
-      },
-      "text": {
-       "en": "IEEE’s global contest highlights demand for early tech literacy, potentially influencing education policy to fund similar initiatives.",
-       "hu": "Az IEEE globális versenye rámutat a korai technológiai műveltség iránti igényre, ami befolyásolhatja a politikai döntéshozókat, hogy hasonló programokat támogassanak."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of the challenge, submissions, winners and prize details.",
-     "hu": "Az elemzés az esemény, a pályázatok, a nyertesek és a díjak leírásán alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-16T23:05:20.822Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "429884237b1d970f",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tablet-im-test-samsung-galaxy-tab-s12-ultra-vor-ipad-pro-m5/xdbnr3b?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T19:00:00.000Z",
-   "originalTitle": "Top 10: Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "29f276b729dc1faa",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "publishedAt": "2026-12-16T18:47:34.000Z",
-   "originalTitle": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "8eeb45506d4657da",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-   "publishedAt": "2026-12-16T18:31:40.000Z",
-   "originalTitle": "I tested several cases for the Switch 2 and these are the best",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "ea7daf6e72e11bfe",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "publishedAt": "2026-12-16T18:30:00.000Z",
-   "originalTitle": "You can talk to Muse on Meta’s AI smart glasses now",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "2d5e1291902f1cd0",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "publishedAt": "2026-12-16T18:20:59.000Z",
-   "originalTitle": "Google scraps plan to force schools to allow AI summaries to use search",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "588c15bbfc0f8475",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261216_wikipedia-mesterseges-intelligencia-hardverkoltsegek-novekedese",
-   "publishedAt": "2026-12-16T18:03:00.000Z",
-   "originalTitle": "Minden irányból tépázza az AI a Wikipédiát, már az üzemeltetési költségek is kilőttek",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "150938675df80199",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-   "publishedAt": "2026-12-16T18:00:00.000Z",
-   "originalTitle": "Even Apple can’t make ‘health age’ a good idea",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "8c09101c8c8e399b",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-16T17:57:00.000Z",
-   "originalTitle": "FAQ: Grundlegende Fragen und Antworten zum digitalen Führerschein",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
-  },
-  {
-   "id": "0b0d32334bf42093",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "publishedAt": "2026-12-16T17:49:10.000Z",
-   "originalTitle": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-16T23:02:28.111Z"
   }
  ]
 }
