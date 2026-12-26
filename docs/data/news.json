@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:43:08.674Z",
+ "generatedAt": "2026-12-26T09:52:58.825Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -18,7 +18,7 @@
    "health": {
     "ok": true,
     "items": 20,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -33,7 +33,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -48,7 +48,7 @@
    "health": {
     "ok": true,
     "items": 30,
-    "new": 0
+    "new": 1
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 6
+    "new": 0
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 3
+    "new": 0
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 11
+    "new": 8
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 7
+    "new": 3
    }
   },
   {
@@ -152,8 +152,8 @@
    "enabled": true,
    "health": {
     "ok": true,
-    "items": 4,
-    "new": 4
+    "items": 5,
+    "new": 2
    }
   },
   {
@@ -173,6 +173,587 @@
   }
  ],
  "items": [
+  {
+   "id": "2269a7546709f300",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/26/japan-kutatok-arra-jutottak-hogy-szen-dioxidbol-is-lehet-muanyagot-gyartani",
+   "publishedAt": "2026-12-26T09:09:08.000Z",
+   "originalTitle": "Tele van vele a légkör, árt is az embereknek, legyen inkább műanyag belőle",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-26T09:52:58.825Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Japanese researchers make plastic from CO₂",
+     "hu": "Japán kutatók CO₂‑ból műanyagot állítanak elő"
+    },
+    "lede": {
+     "en": "Japanese scientists produced plastic using carbon dioxide.",
+     "hu": "Japán kutatók szén-dioxidból állítottak elő műanyagot."
+    },
+    "facts": {
+     "en": [
+      "Researchers in Japan created a polymer from captured CO₂.",
+      "The method could be scaled up to treat atmospheric CO₂.",
+      "If adopted, it may address several environmental issues."
+     ],
+     "hu": [
+      "Japán kutatók szén-dioxidból állítottak elő egy polimert.",
+      "A módszer nagyobb léptékben is alkalmazható a légköri CO₂ kezelésére.",
+      "Elterjedése több környezetvédelmi problémát is enyhíthet."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Japanese scientists turned CO₂ into a usable plastic.",
+      "The process could be expanded to capture atmospheric CO₂.",
+      "Widespread use may reduce plastic waste and greenhouse gases."
+     ],
+     "hu": [
+      "Japán kutatók CO₂‑ból alakítottak ki használható műanyagot.",
+      "A folyamat nagyobb léptékben is képes a légköri CO₂ megkötésére.",
+      "Elterjedése csökkentheti a műanyaghulladékot és az üvegházhatású gázok kibocsátását."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Converting CO₂ to plastic directly removes greenhouse gas from the air, lowering climate impact.",
+       "hu": "A CO₂‑ból műanyagot készítő eljárás közvetlenül csökkenti a légköri üvegházhatású gáz mennyiségét, ezáltal mérsékelve a klímaváltozást."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Plastic industry",
+       "hu": "Műanyagipar"
+      },
+      "text": {
+       "en": "If the technology scales, manufacturers could source raw material from waste CO₂ instead of fossil feedstocks.",
+       "hu": "Ha a technológia méretarányosan működik, a gyártók a hulladék‑CO₂‑t használhatják nyersanyagként a fosszilis alapanyagok helyett."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "New supply chains for carbon‑derived plastics could create market opportunities and affect petrochemical prices.",
+       "hu": "A szén‑alapú műanyagok új ellátási láncai piaci lehetőségeket teremthetnek és befolyásolhatják a kőolajtermékek árát."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Japanese researchers made plastic from CO₂ and its potential environmental benefits.",
+     "hu": "Az alapján, hogy a cikk szerint japán kutatók CO₂‑ból állítottak elő műanyagot, és ez több környezetvédelmi problémát orvosolhat."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:53:04.665Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "65dafd80387ad192",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_japan-szabalyozas-iphone-es-harmadik-fel-okosorainak-kapcsolatarol",
+   "publishedAt": "2026-12-26T09:03:00.000Z",
+   "originalTitle": "Egyre több helyen bontogatják az Apple digitális kerítését",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-26T09:52:58.825Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Apple expands iPhone pairing beyond Apple Watch",
+     "hu": "Az Apple kibővíti az iPhone párosítási lehetőségeit"
+    },
+    "lede": {
+     "en": "Apple will allow non‑Apple smartwatches to fully connect with iPhones in Europe and Japan.",
+     "hu": "Az Apple engedélyezi, hogy nem‑Apple okosórák is teljesen csatlakozhassanak iPhone-hoz Európában és Japánban."
+    },
+    "facts": {
+     "en": [
+      "Previously only Apple Watch could fully cooperate with an iPhone.",
+      "Apple is changing this rule in Europe and Japan.",
+      "Huawei, Samsung, Garmin and other smartwatch brands will gain full iPhone compatibility."
+     ],
+     "hu": [
+      "Korábban csak az Apple Watch tudott teljesen együttműködni iPhone-nal.",
+      "Az Apple megváltoztatja ezt a szabályt Európában és Japánban.",
+      "A Huawei, a Samsung, a Garmin és más okosóra-gyártók teljes iPhone‑kompatibilitást kapnak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Apple lifts restriction limiting iPhone pairing to Apple Watch.",
+      "The change applies to European and Japanese markets first.",
+      "Huawei, Samsung, Garmin and other smartwatch makers will now work fully with iPhones."
+     ],
+     "hu": [
+      "Az Apple feloldja a korlátozást, amely csak az Apple Watch‑ot engedte párosítani iPhone‑nal.",
+      "A változás először Európára és Japánra vonatkozik.",
+      "A Huawei, a Samsung, a Garmin és más okosóra-gyártók most teljesen működnek iPhone‑nal."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "iPhone owners can now choose from a wider range of smartwatches, increasing convenience and choice.",
+       "hu": "Az iPhone‑tulajdonosok szélesebb okosóra választékot kapnak, ami kényelmesebb és nagyobb választási lehetőséget jelent."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Competing smartwatch makers gain access to Apple’s large iPhone user base, potentially boosting their sales.",
+       "hu": "A versenytárs okosóra-gyártók hozzáférnek az Apple iPhone felhasználói bázisához, ami növelheti eladásaikat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Apple ecosystem",
+       "hu": "Apple ökoszisztéma"
+      },
+      "text": {
+       "en": "Opening the ecosystem may reduce lock‑in effects but could also increase overall device usage.",
+       "hu": "Az ökoszisztéma megnyitása csökkentheti a zártságot, de növelheti a készülékek általános használatát."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulatory landscape",
+       "hu": "Szabályozási környezet"
+      },
+      "text": {
+       "en": "The move aligns with European and Japanese pressure for interoperability, setting a precedent for other regions.",
+       "hu": "A lépés összhangban áll az európai és japán interoperabilitási nyomással, és példát mutathat más régiók számára."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Apple’s policy change allowing non‑Apple smartwatches to fully connect with iPhones in Europe and Japan.",
+     "hu": "Az alapján, hogy a cikk szerint az Apple megváltoztatja szabályát, és nem‑Apple okosórák teljesen csatlakozhatnak iPhone‑hoz Európában és Japánban."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:53:31.506Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "af966ad6669e3d76",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "iX Workshop Teaches Building Multi‑Agent AI Systems",
+     "hu": "iX workshop: hogyan építsünk többügynökös AI rendszert"
+    },
+    "lede": {
+     "en": "Heise offers a workshop where participants code their own multi‑agent AI system.",
+     "hu": "A heise egy workshopot kínál, ahol a résztvevők saját többügynökös AI rendszert programoznak."
+    },
+    "facts": {
+     "en": [
+      "The workshop is part of Heise's iX series.",
+      "Attendees will work directly with code.",
+      "The goal is to build a multi‑agent system from specialized AI agents.",
+      "The system is intended to automate complex tasks."
+     ],
+     "hu": [
+      "A workshop a heise iX sorozat része.",
+      "A résztvevők közvetlenül a kóddal dolgoznak.",
+      "Cél egy többügynökös rendszer építése specializált AI ügynökökből.",
+      "A rendszer komplex feladatok automatizálására szolgál."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Heise launches an iX workshop focused on multi‑agent AI development.",
+      "Participants code specialized agents and integrate them into a single system.",
+      "The resulting system aims to automate complex workflows."
+     ],
+     "hu": [
+      "A heise iX workshop a többügynökös AI fejlesztésre fókuszál.",
+      "A résztvevők kódolják a specializált ügynököket és egy rendszerbe integrálják őket.",
+      "A rendszer komplex munkafolyamatok automatizálását célozza."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Hands‑on training can accelerate adoption of multi‑agent architectures in software projects.",
+       "hu": "A gyakorlati képzés felgyorsíthatja a többügynökös architektúrák elterjedését a szoftverfejlesztésben."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "More developers familiar with such systems may lead to applications that automate complex tasks for end‑users.",
+       "hu": "Több fejlesztő ismerni fogja ezeket a rendszereket, ami a felhasználók számára komplex feladatok automatizálását eredményezheti."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Increased competence could boost demand for AI‑agent platforms and related services.",
+       "hu": "A megnövekedett kompetencia növelheti az AI‑ügynök platformok és kapcsolódó szolgáltatások keresletét."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Wider use of autonomous agents may prompt regulators to consider standards for safety and accountability.",
+       "hu": "Az autonóm ügynökök szélesebb körű használata szabályozókat ösztönözhet biztonsági és felelősségi standardok kidolgozására."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the workshop description in the Heise article.",
+     "hu": "A heise cikkben szereplő workshop leírása alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:53:58.327Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "5c506345efecb624",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T09:00:00.000Z",
+   "originalTitle": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "5242dff40b0a6ac3",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Skulpturen-aus-Holz-Licht-und-Rauch-Die-Bilder-der-Woche-52-11570483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T08:00:00.000Z",
+   "originalTitle": "Skulpturen aus Holz, Licht und Rauch: Die Bilder der Woche 52",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "a48255cc1d9ad1fe",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_szen-dioxid-kivonasa-a-legkorbol-energia-globalis-felmelegedes",
+   "publishedAt": "2026-12-26T07:03:00.000Z",
+   "originalTitle": "Itt a rendszer, ami kivonja a légkörből a szén-dioxidot",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "7a3dc52cf790d49e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T07:00:00.000Z",
+   "originalTitle": "#FamilyAdminDay 2026 – Heute feiern wir die Technikhelfer mit Familiensinn",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "493e23a5084b6525",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T07:00:00.000Z",
+   "originalTitle": "Virtual Reality läuft die Zeit davon",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "390f34a080c9b7a8",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T05:30:00.000Z",
+   "originalTitle": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "2397f176f273e44c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T00:39:00.000Z",
+   "originalTitle": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "6541381428d1eb41",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-26T00:15:05.000Z",
+   "originalTitle": "German voice actors who fear being dubbed out of existence by AI",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-26T09:52:58.825Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "German dubbing actors fear AI replacement",
+     "hu": "Német szinkronszínészek aggódnak az AI helyettesítés miatt"
+    },
+    "lede": {
+     "en": "Hundreds of German dubbing actors have protested a contract they say could lead to AI replacing them.",
+     "hu": "Százak német szinkronszínésze tiltakoznak egy szerződés ellen, amelyetől az AI általi helyettesítéstől tartanak."
+    },
+    "facts": {
+     "en": [
+      "Hundreds of dubbing actors have objected to a contract.",
+      "The actors fear the contract could eventually see them replaced by AI."
+     ],
+     "hu": [
+      "Százak szinkronszínész tiltakoznak egy szerződés ellen.",
+      "Félelmeik szerint a szerződés hosszú távon AI-val helyettesítheti őket."
+     ]
+    },
+    "brief": {
+     "en": [
+      "German dubbing actors are protesting a new contract.",
+      "They claim the terms could enable AI to replace human voices.",
+      "The dispute highlights tensions between creative labor and automation."
+     ],
+     "hu": [
+      "Német szinkronszínészek tiltakoznak egy új szerződés ellen.",
+      "A feltételek szerint az AI helyettesítheti az emberi hangot.",
+      "A vita a kreatív munka és az automatizáció közti feszültséget mutatja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Creative industry",
+       "hu": "Kreatív ipar"
+      },
+      "text": {
+       "en": "If the contract is adopted, dubbing studios may shift to AI-generated voices, reducing demand for human actors.",
+       "hu": "Ha a szerződés életbe lép, a szinkronstúdiók AI-generált hangokra válthatnak, csökkentve az emberi színészek iránti keresletet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Labor market",
+       "hu": "Munkaerőpiac"
+      },
+      "text": {
+       "en": "Wider adoption could set a precedent, prompting other voice‑over sectors to consider similar AI contracts.",
+       "hu": "Az általános elterjedés precedenst teremthet, és más hangátviteli ágazatok is hasonló AI-szerződéseket fontolhatnak meg."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulation",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "The dispute may trigger calls for legal safeguards on AI use in media production.",
+       "hu": "A vita jogi védelmi intézkedéseket szorgalmazhat az AI médiahasználatára vonatkozóan."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the actors’ protest and their fear of AI replacement.",
+     "hu": "Az cikkben leírt színészek tiltakozásán és az AI helyettesítéstől való félelmükön alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:54:24.886Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "aca3d20076d13a61",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/25/olasz-telepules-mehek-onallo-joga-erzo-lenyek-peru",
+   "publishedAt": "2026-12-25T19:48:06.000Z",
+   "originalTitle": "Egy kis olasz település lehet az első Európában, amely önálló jogokat ad a méheknek mint érző lényeknek",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-26T09:52:58.825Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Italian town may grant legal rights to bees",
+     "hu": "Olasz település adhat jogot a méheknek"
+    },
+    "lede": {
+     "en": "A small Italian municipality is considering giving bees independent legal rights as sentient beings.",
+     "hu": "Egy kis olasz település azt fontolgatja, hogy önálló jogokat adjon a méheknek, mint érző lényeknek."
+    },
+    "facts": {
+     "en": [
+      "The proposal comes from a municipality in Italy.",
+      "It would make bees legal subjects with rights.",
+      "Peru previously granted similar rights to bees."
+     ],
+     "hu": [
+      "A kezdeményezés egy olasz településből származik.",
+      "A méhek önálló jogi személyiséget és jogokat kapnának.",
+      "Peru már korábban hasonló jogokat adott a méheknek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "An Italian town plans to recognize bees as legal persons.",
+      "The move follows Peru's earlier bee‑rights law.",
+      "If adopted, it could reshape wildlife protection frameworks."
+     ],
+     "hu": [
+      "Egy olasz település a méheket jogi személynek kívánja nyilvánítani.",
+      "A lépés Peruban már bevezetett méjogok után jön.",
+      "Elfogadása újraírhatja a természetvédelmi szabályokat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Policy / Wildlife protection",
+       "hu": "Jog / Vadvédelmi szabályozás"
+      },
+      "text": {
+       "en": "Granting bees legal rights could prompt other jurisdictions to revise animal welfare laws, extending protections beyond mammals.",
+       "hu": "A méhek jogi személyisége más országokban is ösztönözheti a vadvédelmi jogszabályok átdolgozását, a védelmet kiterjesztve a nem emlős állatokra is."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Stronger legal status may lead to stricter habitat preservation measures, benefiting pollinator populations.",
+       "hu": "A szigorúbb jogi státusz szigorúbb élőhelyvédelmi intézkedéseket hozhat, ami a beporzók számának növekedését segíti."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Improved pollination could boost agricultural yields, indirectly affecting food prices and related sectors.",
+       "hu": "A jobb beporzás növelheti a mezőgazdasági terméshozamot, ami közvetve befolyásolja az élelmiszerárakat és a kapcsolódó iparágakat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "If the Italian case succeeds, it may inspire EU-wide discussions on extending legal personhood to other invertebrates.",
+       "hu": "Ha az olasz példa sikeres, az EU-szintű vitákat indíthat a jogi személyiség kiterjesztéséről más gerinctelen állatokra."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article describing the Italian municipality's proposal and reference to Peru's earlier bee rights law.",
+     "hu": "Az elemzés az olasz település javaslatát és a Peruban korábban bevezetett méjogokat bemutató cikk alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:58:04.404Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "b4b9dec696ab648b",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261225_stressz-mentalis-egeszseg-kutatas-termeszet-fu-erintese",
+   "publishedAt": "2026-12-25T19:03:00.000Z",
+   "originalTitle": "Stresszel? Csinálja ezt 5 percig, garantáltan nyugodtabb lesz",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
+  {
+   "id": "649d63ca73870f5d",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-25T19:00:00.000Z",
+   "originalTitle": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-26T09:52:58.825Z"
+  },
   {
    "id": "48a6a67bfde636cd",
    "sourceId": "heise",
@@ -920,7 +1501,102 @@
    "originalTitle": "Jensen Huang and the dark side of the founder myth",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-25T17:43:08.674Z"
+   "fetchedAt": "2026-12-25T17:43:08.674Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Jensen Huang’s return sparks board and employee backlash",
+     "hu": "Jensen Huang visszatérése felháborítja a vezetőséget és a munkatársakat"
+    },
+    "lede": {
+     "en": "Nvidia reinstated Jensen Huang as CEO, prompting mixed reactions and a controversial congressional testimony.",
+     "hu": "Az Nvidia visszahelyezte Jensen Huangot vezérigazgatónak, ami vegyes reakciókat és vitatott kongresszusi vallomást váltott ki."
+    },
+    "facts": {
+     "en": [
+      "The board voted to put Jensen Huang back in charge of Nvidia.",
+      "Huang posted publicly that he was willing to return, expressing regret over his resignation.",
+      "Employees gave him a hero’s welcome on his first day back.",
+      "His subsequent congressional testimony was widely criticized as disconnected from reality."
+     ],
+     "hu": [
+      "A vezetőség úgy döntött, hogy Jensen Huangot újra a cég élére állítja.",
+      "Huang nyilvánosan jelezte, hogy szívesen visszatér, és sajnálja lemondását.",
+      "Munkatársai hősnek üdvözölték az első napján.",
+      "Kongresszusi vallomása széles körben kritizálták, mint a valóságtól elrugaszkodott."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nvidia’s board reinstated founder Jensen Huang as CEO.",
+      "Huang announced his willingness to return and was celebrated by staff.",
+      "His recent congressional testimony drew sharp criticism for being out of touch."
+     ],
+     "hu": [
+      "Az Nvidia vezetősége visszahelyezte alapítót, Jensen Huangot, vezérigazgatónak.",
+      "Huang nyilvánosan jelezte, hogy visszatér, és a dolgozók ünnepelték.",
+      "Legutóbbi kongresszusi vallomása erős kritikát kapott a valóságtól való eltérés miatt."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Investors / Economy & markets",
+       "hu": "Befektetők / Gazdaság és piacok"
+      },
+      "text": {
+       "en": "The board’s decision and the controversial testimony may raise concerns about governance, potentially affecting Nvidia’s stock volatility.",
+       "hu": "A vezetőség döntése és a vitatott vallomás kormányzási aggályokat vet fel, ami növelheti az Nvidia részvényárfolyam ingadozását."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Employees / Company culture",
+       "hu": "Munkatársak / Céges kultúra"
+      },
+      "text": {
+       "en": "A hero’s welcome signals strong internal support for Huang, but the backlash may create internal tension between loyalty and criticism.",
+       "hu": "A hősnek való üdvözlés erős belső támogatást mutat, ugyanakkor a kritika belső feszültséget generálhat a lojalitás és a kritika között."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulators / Policy",
+       "hu": "Szabályozók / Politika"
+      },
+      "text": {
+       "en": "Congressional scrutiny of Huang’s statements could lead to tighter oversight of Nvidia’s AI initiatives.",
+       "hu": "A kongresszusi vizsgálat Huang kijelentései miatt szigorúbb felügyeletet eredményezhet az Nvidia AI tevékenységei felett."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Industry perception / Security",
+       "hu": "Iparági megítélés / Biztonság"
+      },
+      "text": {
+       "en": "Perceived delusion at the top may cause partners and customers to reassess risk when integrating Nvidia technology.",
+       "hu": "A felső vezetés esetleges tévedésének érzékelése miatt partnerek és ügyfelek újraértékelhetik a kockázatot az Nvidia technológia integrálásakor."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the board’s action, Huang’s public statements, employee reaction, and congressional testimony.",
+     "hu": "Az cikkben leírt vezetői döntés, Huang nyilvános nyilatkozata, a munkatársak reakciója és a kongresszusi vallomás alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:54:52.334Z"
+   },
+   "hidden": false
   },
   {
    "id": "24bf34fe365c0d9d",
@@ -950,7 +1626,100 @@
    "originalTitle": "Element Roku TV Smart Projector Review: Simply Budget",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-25T17:43:08.674Z"
+   "fetchedAt": "2026-12-25T17:43:08.674Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Element Roku TV Smart Projector Review: Budget Option",
+     "hu": "Az Element Roku TV okos projektor tesztje: költségvetési választás"
+    },
+    "lede": {
+     "en": "Wired reviews the entry‑level Element Roku TV Smart Projector, noting its modest specs and decent ease of use.",
+     "hu": "A Wired áttekinti az alapvető Element Roku TV okos projektort, kiemelve szerény specifikációit és a könnyű kezelhetőséget."
+    },
+    "facts": {
+     "en": [
+      "The Element Roku TV Smart Projector is positioned as an entry‑level device.",
+      "It offers minimal features and only average performance.",
+      "Roku’s operating system provides a simple user experience."
+     ],
+     "hu": [
+      "Az Element Roku TV okos projektor belépő szintű termék.",
+      "Kevés funkcióval és átlagos teljesítménnyel rendelkezik.",
+      "A Roku operációs rendszer egyszerű használatot biztosít."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Wired reviews the budget‑focused Element Roku TV projector.",
+      "The device has limited specs and just‑okay performance.",
+      "Roku’s OS makes navigation straightforward for users."
+     ],
+     "hu": [
+      "A Wired a költségvetésre tervezett Element Roku TV projektort teszteli.",
+      "A készülék korlátozott specifikációkkal és átlagos teljesítménnyel bír.",
+      "A Roku operációs rendszer egyszerű navigációt biztosít."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers / Users",
+       "hu": "Fogyasztók / Felhasználók"
+      },
+      "text": {
+       "en": "The easy‑to‑use Roku interface may attract budget‑conscious buyers who want a simple home‑theater solution.",
+       "hu": "A könnyen kezelhető Roku felület vonzó lehet a költségérzékeny vásárlók számára, akik egyszerű otthoni szórakozási megoldást keresnek."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Device market",
+       "hu": "Eszközpiac"
+      },
+      "text": {
+       "en": "Limited features could keep the projector in the low‑price segment, limiting its impact on premium projector sales.",
+       "hu": "A korlátozott funkciók a projektort alacsony árkategóriában tartják, így kevésbé befolyásolja a prémium projektorok eladását."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Roku ecosystem",
+       "hu": "Roku ökoszisztéma"
+      },
+      "text": {
+       "en": "Positive reviews of the OS may encourage Roku to expand its platform onto more low‑cost display devices.",
+       "hu": "Az operációs rendszer pozitív visszajelzései arra ösztönözhetik a Rokut, hogy további alacsony költségű kijelzőkre terjessze platformját."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environmental impact",
+       "hu": "Környezeti hatás"
+      },
+      "text": {
+       "en": "Entry‑level projectors often have shorter lifespans, potentially increasing electronic waste if replaced frequently.",
+       "hu": "Az alacsonyabb kategóriás projektorok gyakran rövidebb élettartamúak, ami gyakori cseréjük esetén növelheti az elektronikai hulladékot."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based on Wired's review summary describing the projector's positioning, performance and OS.",
+     "hu": "Az elemzés a Wired áttekintésének összefoglalóján alapul, amely a projektor helyzetét, teljesítményét és operációs rendszerét írja le."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:55:19.199Z"
+   },
+   "hidden": false
   },
   {
    "id": "e3fcbefc4f0085ee",
@@ -1386,6 +2155,111 @@
     },
     "provider": "groq:openai/gpt-oss-120b",
     "at": "2026-12-24T22:50:31.408Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "1f76b7fe38f63886",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "publishedAt": "2026-12-24T19:00:03.000Z",
+   "originalTitle": "IEEE Commemorates 150 Years of the Telephone",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-26T09:52:58.825Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "other",
+    "title": {
+     "en": "IEEE Marks 150 Years Since Bell’s First Phone Call",
+     "hu": "Az IEEE megünnepli a telefon feltalálásának 150. évfordulóját"
+    },
+    "lede": {
+     "en": "IEEE co‑hosted an event at the USPTO to commemorate the 150th anniversary of Alexander Graham Bell’s first telephone call.",
+     "hu": "Az IEEE a USPTO-ban rendezett eseményt a telefon feltalálásának 150. évfordulójának megünneplésére."
+    },
+    "facts": {
+     "en": [
+      "The event was held at the U.S. Patent and Trademark Office headquarters in Washington, D.C.",
+      "Panelists discussed the history and ongoing importance of patents.",
+      "IEEE debuted virtual museum exhibits and documentary shorts about Bell and the first telephone call.",
+      "Bell’s 1876 patent is recognized as an IEEE Milestone."
+     ],
+     "hu": [
+      "Az eseményt a Washingtonban, a Szabadalmi és Védjegy Hivatal (USPTO) székhelyén tartották.",
+      "A panelbeszélgetéseken a szabadalmak történetéről és jelentőségéről esett szó.",
+      "Az IEEE virtuális kiállításokat és rövid dokumentumfilmeket mutatott be Bellről és az első telefonhívásról.",
+      "Bell 1876-os szabadalma IEEE Milestone‑ként van elismerve."
+     ]
+    },
+    "brief": {
+     "en": [
+      "IEEE held a half‑day event at the USPTO to celebrate Bell’s 150th anniversary.",
+      "Speakers highlighted patent history and its role in modern communications.",
+      "Virtual exhibits linked Bell’s work to today’s Internet and AI technologies."
+     ],
+     "hu": [
+      "Az IEEE fél napos eseményt szervezett a USPTO-ban Bell 150. évfordulójának tiszteletére.",
+      "Az előadók a szabadalmak történetét és a modern kommunikációban betöltött szerepét mutatták be.",
+      "A virtuális kiállítások Bell munkáját a mai internethez és mesterséges intelligenciához kapcsolták."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Technológiai ipar"
+      },
+      "text": {
+       "en": "Highlighting the patent’s legacy reinforces the value of intellectual property for ongoing innovation in communications.",
+       "hu": "A szabadalom örökségének kiemelése erősíti a szellemi tulajdon értékét a kommunikációs innovációkban."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Connecting Bell’s work to modern Internet and AI shows users the long‑term impact of early inventions on everyday digital life.",
+       "hu": "Bell munkájának a mai internethez és AI‑hez való kapcsolása a felhasználók számára mutatja a korai találmányok mindennapi digitális életre gyakorolt hosszú távú hatását."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Education",
+       "hu": "Politika / Oktatás"
+      },
+      "text": {
+       "en": "The event’s focus on patent history may influence policymakers and educators to emphasize historical patent education.",
+       "hu": "Az esemény a szabadalomtörténetre való fókusza befolyásolhatja a döntéshozókat és oktatókat, hogy nagyobb hangsúlyt fektessenek a szabadalmak történeti oktatására."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Showcasing past patent disputes underscores the need for clear international IP frameworks.",
+       "hu": "A múltbeli szabadalmi viták bemutatása hangsúlyozza a világméretű szellemi tulajdon szabályozásának szükségességét."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the event description, panel topics, and IEEE’s statements in the article.",
+     "hu": "Az esemény leírása, a panelbeszélgetések témái és az IEEE nyilatkozatai alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:55:46.175Z"
    },
    "hidden": false
   },
@@ -2124,7 +2998,102 @@
    "originalTitle": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-24T22:50:26.848Z"
+   "fetchedAt": "2026-12-24T22:50:26.848Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "NASA tests ocean detection on Earth for exoplanet imaging",
+     "hu": "A NASA teszteli az óceánok kimutatását a Földön az exobolygók megfigyeléséhez"
+    },
+    "lede": {
+     "en": "NASA used a spacecraft to observe Earth as a distant crescent and identified ocean glint signatures.",
+     "hu": "A NASA egy űreszközzel a Földet távoli félholdként figyelte, és az óceáni fényvisszaverést azonosította."
+    },
+    "facts": {
+     "en": [
+      "Voyager 1 photographed Earth from six billion kilometres in 1990, showing it as less than a pixel.",
+      "NASA plans the Habitable Worlds Observatory for the 2040s to image Earth‑like planets.",
+      "A Nature study used OSIRIS‑APEX to view Earth as a distant crescent and recorded spectra with ocean glint.",
+      "The glint signature could indicate liquid water on distant exoplanets."
+     ],
+     "hu": [
+      "1990‑ben a Voyager 1 határozottan a Földet fényképezte hat milliárd kilométer távolságból, kevesebb mint egy pixel méretben.",
+      "A NASA a 2040‑as években a Habitable Worlds Observatory nevű űrtávcsövet tervezi, hogy Föld‑szerű bolygókat képezzen.",
+      "Egy Nature‑cikkben az OSIRIS‑APEX űrhajóval a Földet távoli félholdként figyelték, és spektrumban óceáni fényvisszaverést találtak.",
+      "Ez a glint aláírás jelezheti a folyékony vizet távoli exobolygókon."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Voyager’s 1990 image showed Earth as a tiny dot from billions of kilometres.",
+      "NASA’s upcoming Habitable Worlds Observatory aims to image Earth‑like exoplanets.",
+      "OSIRIS‑APEX observed Earth’s ocean glint, offering a method to detect water on distant worlds."
+     ],
+     "hu": [
+      "A Voyager 1990‑as felvétele a Földet apró pontként mutatta milliárd kilométer távolságból.",
+      "A NASA Habitable Worlds Observatory projektja a 2040‑as években kíván Föld‑szerű exobolygókat képezni.",
+      "Az OSIRIS‑APEX megfigyelte a Föld óceáni glintjét, ami módszert adhat a víz kimutatására távoli bolygókon."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Technológiai ipar"
+      },
+      "text": {
+       "en": "Demonstrating ocean glint detection will drive development of high‑precision spectrographs for future space telescopes.",
+       "hu": "Az óceáni glint kimutatása ösztönözni fogja a nagy pontosságú spektrografok fejlesztését a jövőbeli űrtávcsövekhez."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Science",
+       "hu": "Tudomány"
+      },
+      "text": {
+       "en": "The method provides a concrete observational signature for confirming liquid water on exoplanets, advancing habitability studies.",
+       "hu": "A módszer konkrét megfigyelési aláírást ad a folyékony víz exobolygókon való megerősítéséhez, elősegítve a lakhatósági kutatásokat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Successful detection techniques could attract funding for large‑scale space observatories, boosting aerospace investment.",
+       "hu": "A sikeres detektálási technikák vonzhatnak finanszírozást nagy léptékű űrtávcsövekhez, növelve az űripari befektetéseket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Nemzetközi szabályozás"
+      },
+      "text": {
+       "en": "Identifying habitable worlds may intensify discussions on planetary protection and data sharing among nations.",
+       "hu": "A lakható világok azonosítása fokozhatja a bolygóvédelem és az adatmegosztás nemzetközi vitáit."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the OSIRIS‑APEX observations and the planned Habitable Worlds Observatory.",
+     "hu": "Az OSIRIS‑APEX megfigyeléseiről és a tervezett Habitable Worlds Observatory‑ról szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:56:13.450Z"
+   },
+   "hidden": false
   },
   {
    "id": "5fa96028da5bdf5d",
@@ -3120,7 +4089,100 @@
    "originalTitle": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-24T10:16:33.100Z"
+   "fetchedAt": "2026-12-24T10:16:33.100Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Nothing delays flagship, plans mid‑range Phone 4c for India",
+     "hu": "A Nothing elhalasztja a zászlóshajót, Indiai középkategóriás Phone 4c-t tervez"
+    },
+    "lede": {
+     "en": "Nothing said it will not launch a flagship in 2026 and will focus on a sub‑₹25,000 Phone 4c in India on Dec 28.",
+     "hu": "A Nothing bejelentette, hogy 2026-ban nem hoz zászlóshajót, hanem egy 25 000 rupia alatti Phone 4c‑t indít Indiában december 28‑án."
+    },
+    "facts": {
+     "en": [
+      "Nothing will not launch any flagship phone in 2026.",
+      "The company will concentrate on mid‑segment devices.",
+      "It plans to release Phone 4c for under ₹25,000 buyers in India on Dec 28."
+     ],
+     "hu": [
+      "A Nothing 2026-ban nem hoz zászlóshajó telefont.",
+      "A cég a középkategóriás termékekre összpontosít.",
+      "Indiai 25 000 rupia alatti Phone 4c‑t tervez december 28‑án."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nothing skips a flagship in 2026, citing rising memory costs.",
+      "Mid‑range Phone 4c targets Indian buyers under ₹25K.",
+      "Launch set for Dec 28, aiming to capture price‑sensitive market."
+     ],
+     "hu": [
+      "A Nothing 2026-ban nem hoz zászlóshajót, a memóriaköltségek emelkedése miatt.",
+      "A középkategóriás Phone 4c 25 000 rupia alatti áron célozza az indiai vásárlókat.",
+      "A december 28‑i bevezetés a költségérzékeny piacot célozza."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Indian consumers get a new affordable option, potentially increasing smartphone adoption among budget‑conscious buyers.",
+       "hu": "Az indiai felhasználók új, megfizethető lehetőséget kapnak, ami növelheti a okostelefon-elfogadást a költségérzékeny vásárlók körében."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Nothing’s shift to mid‑range may pressure rivals to expand low‑cost line‑ups in India.",
+       "hu": "A Nothing középkategóriára való átállása nyomást gyakorolhat a versenytársakra, hogy bővítsék alacsony árú termékeiket Indiában."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "A sub‑₹25K launch could boost sales volumes, supporting local supply chains and retailers.",
+       "hu": "Az 25 000 rupia alatti bevezetés növelheti az eladási mennyiségeket, támogatva a helyi ellátási láncokat és kiskereskedőket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Focusing on cost‑sensitive markets may lead Nothing to lobby for lower component tariffs in India.",
+       "hu": "A költségérzékeny piacokra való fókusz miatt a Nothing az indiai komponensvámok csökkentését támogathatja."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating Nothing’s 2026 flagship pause and the planned Phone 4c launch under ₹25K in India.",
+     "hu": "Az alapján, hogy a cikk szerint a Nothing 2026-ban nem hoz zászlóshajót, és egy 25 000 rupia alatti Phone 4c‑t tervez Indiában."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:56:40.505Z"
+   },
+   "hidden": false
   },
   {
    "id": "8e0f524c03e2cbeb",
@@ -3986,7 +5048,102 @@
    "originalTitle": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-24T10:16:33.100Z"
+   "fetchedAt": "2026-12-24T10:16:33.100Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Border surveillance video rarely reviewed in migrant death cases",
+     "hu": "A határmegfigyelő felvételeket ritkán vizsgálják a migránsok halálakor"
+    },
+    "lede": {
+     "en": "Investigations into migrant deaths near US‑Mexico border towers rarely use the federal surveillance footage that could clarify what happened.",
+     "hu": "A migránsok halálát vizsgáló határközeli esetekben ritkán használják a szövetségi megfigyelőkamerák felvételeit, amelyek tisztázhatnák a körülményeket."
+    },
+    "facts": {
+     "en": [
+      "A MIT Technology Review investigation found local authorities seldom request or review border tower video in death investigations.",
+      "Over 800 surveillance towers span the 2,000‑mile border, many overlooking sites where migrants die.",
+      "Autopsy reports for more than 100 recent migrant deaths show no review of tower footage.",
+      "Border‑Patrol‑controlled cameras include long‑range lenses, optical sensors and AI tracking equipment."
+     ],
+     "hu": [
+      "A MIT Technology Review vizsgálata szerint a helyi hatóságok ritkán kérik vagy nézik meg a határtorony felvételeit halálesetek vizsgálatakor.",
+      "Több mint 800 megfigyelőtorony fekszik a 2 000 mérföldes határon, sok közülük a migránsok halálhelyeit felügyeli.",
+      "Több mint 100 közelmúltbeli migráns halál autopszi jelentésében nincs említés a toronyvideók felülvizsgálatáról.",
+      "A határőrség által irányított kamerák hosszú távú lencséket, optikai érzékelőket és AI‑követő rendszereket tartalmaznak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Local investigators rarely access federal border‑camera footage in migrant death cases.",
+      "The towers cost billions and cover hundreds of miles, yet footage is seldom reviewed.",
+      "Without video, families and authorities lack crucial evidence about deaths."
+     ],
+     "hu": [
+      "A helyi nyomozók ritkán férnek hozzá a szövetségi határkamerák felvételeihez migránsok halála esetén.",
+      "A toronyhálózat milliárdos beruházás, de a felvételeket alig vizsgálják.",
+      "A videó hiánya nélkül a családok és hatóságok fontos bizonyítékok nélkül maradnak."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Legal / Civil rights",
+       "hu": "Jog / Polgári jogok"
+      },
+      "text": {
+       "en": "Lack of video evidence hampers accountability for possible misconduct, increasing civil‑rights concerns over border enforcement.",
+       "hu": "A videóhiány akadályozza a felelősségre vonást esetleges visszaélések esetén, fokozva a polgári jogi aggályokat a határőrség tevékenységével kapcsolatban."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Oversight",
+       "hu": "Politika / Ellenőrzés"
+      },
+      "text": {
+       "en": "The gap between surveillance investment and its use may prompt calls for stricter oversight and data‑access rules.",
+       "hu": "A megfigyelő beruházás és a felhasználás közti szakadék szigorúbb felügyeleti és adat‑hozzáférési szabályozásra ösztönözhet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Public trust / Community relations",
+       "hu": "Közbizalom / Közösségi kapcsolatok"
+      },
+      "text": {
+       "en": "Families left without answers may lose trust in law‑enforcement, worsening community tensions near the border.",
+       "hu": "A családok válaszok hiányában elveszíthetik a bizalmukat a rendőrségben, ami fokozza a közösségi feszültségeket a határ közelében."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Technology deployment justification",
+       "hu": "Technológiai bevetés indoklása"
+      },
+      "text": {
+       "en": "Demonstrated underuse could challenge the justification for billions spent on border surveillance systems.",
+       "hu": "A technológia alulhasználata megkérdőjelezheti a határmegfigyelő rendszerek milliárdos költségvetésének indokoltságát."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the investigation’s findings about video review practices and tower deployment.",
+     "hu": "Az elemzés az újságcikkben leírt vizsgálati eredményekre és a toronyrendszer leírására épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:57:08.095Z"
+   },
+   "hidden": false
   },
   {
    "id": "c952b67478d9b337",
@@ -8347,7 +9504,86 @@
    "originalTitle": "Az Nvidia kínai meghátrálásából profitálhat az Intel",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-22T21:26:55.550Z"
+   "fetchedAt": "2026-12-22T21:26:55.550Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Intel could gain from Nvidia's pullback in China",
+     "hu": "Az Intel profitálhat az Nvidia Kínai visszavonulásából"
+    },
+    "lede": {
+     "en": "Nvidia is scaling back its operations in China, opening an opportunity for Intel.",
+     "hu": "Az Nvidia visszavonul Kínában, ami lehetőséget ad az Intelnek."
+    },
+    "facts": {
+     "en": [
+      "Nvidia is retreating from the Chinese market.",
+      "Intel may benefit from Nvidia's retreat."
+     ],
+     "hu": [
+      "Az Nvidia visszavonul a kínai piacról.",
+      "Az Intel profitálhat az Nvidia visszavonulásából."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nvidia reduces its presence in China.",
+      "Intel sees a chance to expand its Chinese sales.",
+      "The shift could reshape the local chip market."
+     ],
+     "hu": [
+      "Az Nvidia csökkenti jelenlétét Kínában.",
+      "Az Intel lehetőséget lát a kínai értékesítés növelésére.",
+      "A változás átalakíthatja a helyi chippiacot."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Intel's increased sales in China could intensify competition among chipmakers, pressuring margins.",
+       "hu": "Az Intel növekvő kínai értékesítése fokozhatja a versenyt a chipgyártók között, nyomást gyakorolva a haszonkulcsokra."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "A shift in market share may boost Intel's revenue while reducing Nvidia's exposure to Chinese growth.",
+       "hu": "A piaci részesedés átrendeződése növelheti az Intel bevételét, miközben csökkenti az Nvidia kínai növekedési kilátásait."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "The move reflects ongoing geopolitical tech tensions, possibly prompting further export controls.",
+       "hu": "A lépés a geopolitikai technológiai feszültségek folytatását mutatja, ami további exportkorlátozásokhoz vezethet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the title stating Nvidia's retreat from China and Intel's potential benefit.",
+     "hu": "A cím alapján, amely az Nvidia Kínai visszavonulását és az Intel lehetséges előnyét említi."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-26T09:57:37.309Z"
+   },
+   "hidden": false
   },
   {
    "id": "3a7f922e9bcd55d3",
@@ -11045,512 +12281,6 @@
    "originalTitle": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "1d5a3701ea470a4d",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-21T14:53:39.000Z",
-   "originalTitle": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "01fddde17a79da32",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T14:48:00.000Z",
-   "originalTitle": "Jolla kündigt Google-freies Sailfish-OS-Tablet mit optionalem E-Ink-Cover an",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "73975e0abadcaa95",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T14:43:00.000Z",
-   "originalTitle": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "0f46d47e2b102225",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-   "publishedAt": "2026-12-21T14:41:07.000Z",
-   "originalTitle": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "369c30238f488e01",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/CarPlay-Ultra-Immer-noch-nicht-angekommen-11568194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T14:40:00.000Z",
-   "originalTitle": "CarPlay Ultra: Immer noch nicht angekommen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "ae42f96e180ca340",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/in-rajya-sabha-raghav-chadha-pushes-for-easy-cancellations-for-online-subscriptions/article71841553.ece",
-   "publishedAt": "2026-12-21T14:14:32.000Z",
-   "originalTitle": "In Rajya Sabha, Raghav Chadha pushes for easy cancellations for online subscriptions",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "policy",
-    "title": {
-     "en": "Rajya Sabha debate on easy online subscription cancellations",
-     "hu": "A Rajya Sabha vitája az online előfizetések egyszerű lemondásáról"
-    },
-    "lede": {
-     "en": "MP Raghav Chadha urged the Rajya Sabha to simplify cancellation of online subscriptions, while a BJP MP warned of fake copyright strikes on Indian creators.",
-     "hu": "Raghav Chadha képviselő arra szorgalmazta a Rajya Sabhát, hogy egyszerűsödjenek az online előfizetések lemondása, míg egy BJP képviselő hamis szerzői jogi tiltakozásokról beszélt indiai alkotók ellen."
-    },
-    "facts": {
-     "en": [
-      "Raghav Chadha raised the issue of easy cancellations for online subscriptions in the Rajya Sabha.",
-      "A BJP MP highlighted instances of fake copyright strikes targeting Indian content creators."
-     ],
-     "hu": [
-      "Raghav Chadha felvetette az online előfizetések egyszerű lemondásának kérdését a Rajya Sabhában.",
-      "Egy BJP képviselő hamis szerzői jogi tiltakozásokról beszélt, amelyek indiai alkotókat érintenek."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Chadha called for consumer‑friendly cancellation mechanisms for digital services.",
-      "BJP member warned that creators face fraudulent copyright claims.",
-      "Parliamentary discussion may prompt regulatory review of subscription terms."
-     ],
-     "hu": [
-      "Chadha a digitális szolgáltatások felhasználóbarát lemondási lehetőségét követeli.",
-      "A BJP képviselő hamis szerzői jogi igényekkel fenyegetett alkotókat említ.",
-      "A parlamenti vita szabályozási felülvizsgálatot indíthat az előfizetési feltételekben."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "If easier cancellation rules are adopted, consumers will face fewer hurdles when ending unwanted services, reducing frustration and potential churn costs.",
-       "hu": "Ha egyszerűbb lemondási szabályok lépnek életbe, a fogyasztók kevesebb akadályba ütköznek a nem kívánt szolgáltatások megszüntetésekor, ami csökkenti a frusztrációt és a lemondási költségeket."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Policy",
-       "hu": "Szabályozás"
-      },
-      "text": {
-       "en": "Parliamentary attention could lead to new consumer‑protection guidelines for digital platforms, setting a precedent for other sectors.",
-       "hu": "A parlamenti figyelem új fogyasztóvédelmi irányelvekhez vezethet a digitális platformok számára, ami precedenst teremthet más ágazatokban is."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Industry",
-       "hu": "Ipar"
-      },
-      "text": {
-       "en": "Platforms may need to redesign subscription flows, incurring compliance costs but also opening opportunities for transparent pricing models.",
-       "hu": "A platformoknak át kell alakítaniuk az előfizetési folyamatokat, ami megfelelési költségeket jelent, de átláthatóbb árazási modelleket is lehetővé tehet."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Content creators",
-       "hu": "Tartalomkészítők"
-      },
-      "text": {
-       "en": "Highlighting fake copyright strikes may push platforms to improve claim verification, protecting creators from wrongful takedowns.",
-       "hu": "A hamis szerzői jogi tiltakozások kiemelése arra ösztönözheti a platformokat, hogy javítsák a panaszok ellenőrzését, és megvédjék a készítőket a jogosulatlan eltávolításoktól."
-      },
-      "when": "long",
-      "confidence": "likely"
-     }
-    ],
-    "basis": {
-     "en": "Based on the reported statements in the Rajya Sabha debate and the BJP MP's remarks about fake copyright strikes.",
-     "hu": "A Rajya Sabha vitában elhangzott állítások és a BJP képviselő hamis szerzői jogi tiltakozásokra vonatkozó megjegyzései alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:56:59.903Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "90c60b4f66a89691",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_elte-kutatas-bosznia-prokosko-to-rovarmaradvanyok-16-ezer-ev-atlaghomerseklet",
-   "publishedAt": "2026-12-21T14:03:00.000Z",
-   "originalTitle": "16 000 év emlékét őrizték meg a rovarok egy boszniai tó mélyén",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "96dc5e10ac3d4ac5",
-   "sourceId": "ieee",
-   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "publishedAt": "2026-12-21T14:00:01.000Z",
-   "originalTitle": "Companies Race to Make Their Cochlear Implants Invisible",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Companies Race to Make Their Cochlear Implants Invisible",
-     "hu": "Cégverseny a láthatatlan cochleáris implantátumokért"
-    },
-    "lede": {
-     "en": "Several firms are competing to develop fully implantable, invisible cochlear implants.",
-     "hu": "Több vállalat verseng a teljesen beültethető, láthatatlan cochleáris implantátumok fejlesztéséért."
-    },
-    "facts": {
-     "en": [
-      "Companies are working on cochlear implants that can be placed entirely under the skin",
-      "The goal is to make the devices invisible to observers"
-     ],
-     "hu": [
-      "Cégek olyan cochleáris implantátumok fejlesztésén dolgoznak, amelyek teljesen a bőr alá helyezhetők",
-      "A cél, hogy a készülékek láthatatlanok legyenek a környezet számára"
-     ]
-    },
-    "brief": {
-     "en": [
-      "Firms aim for fully implantable cochlear implants",
-      "Invisible design could improve user comfort and aesthetics",
-      "Competition may accelerate product rollout"
-     ],
-     "hu": [
-      "A vállalatok teljesen beültethető cochleáris implantátumokat céloznak",
-      "A láthatatlan kialakítás javíthatja a felhasználói kényelmet és esztétikát",
-      "A verseny felgyorsíthatja a termék bevezetését"
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Patients / Users",
-       "hu": "Beteg / Felhasználó"
-      },
-      "text": {
-       "en": "Invisible implants could reduce stigma and increase acceptance among hearing‑impaired individuals, encouraging wider adoption.",
-       "hu": "A láthatatlan implantátumok csökkenthetik a megbélyegzést és növelhetik a halláskárosultak elfogadását, így szélesebb körű használatra ösztönözhetik őket."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Medical device market",
-       "hu": "Orvosi eszköz piac"
-      },
-      "text": {
-       "en": "Racing development may spur faster product launches, intensifying competition and potentially lowering prices.",
-       "hu": "A gyors fejlesztés felgyorsíthatja a termékbevezetést, fokozva a versenyt és esetleg csökkentve az árakat."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Regulatory environment",
-       "hu": "Szabályozási környezet"
-      },
-      "text": {
-       "en": "New fully implantable designs will require regulatory review, possibly prompting updated safety guidelines.",
-       "hu": "Az új teljesen beültethető kialakítások szabályozói felülvizsgálatot igényelnek, ami új biztonsági irányelvekhez vezethet."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Tech industry innovation",
-       "hu": "Technológiai ipar innováció"
-      },
-      "text": {
-       "en": "Success could inspire similar invisible‑device approaches in other implantable technologies.",
-       "hu": "A siker más implantálható technológiákban is láthatatlan megoldásokra ösztönözheti az ipart."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Analysis based solely on the article title indicating a competitive push for invisible cochlear implants.",
-     "hu": "Az elemzés kizárólag a cikk címén alapul, amely a láthatatlan cochleáris implantátumok iránti versenyt jelzi."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-25T17:47:42.565Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "130099018c78206b",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "publishedAt": "2026-12-21T14:00:00.000Z",
-   "originalTitle": "Instinct is the first AI agent given access to Amazon listings",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "793299c8ba231612",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/tests/Vergleichstest-Wasserkuehler-Noctua-Purist-gegen-Asus-Showman-11408700.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "publishedAt": "2026-12-21T14:00:00.000Z",
-   "originalTitle": "heise+ | Vergleichstest Wasserkühler: Noctua-Purist gegen Asus-Showman",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "8a1386730969d402",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-Update-kompakt-Mistral-Datenschutz-Claude-Conjectures-PIN-Diebstahl-11566133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T14:00:00.000Z",
-   "originalTitle": "KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, PIN-Diebstahl",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "47dd5444199b16df",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Deal-mit-Micron-Apple-kauft-Modemspeicher-fuer-Milliarden-made-in-USA-11568223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T13:40:00.000Z",
-   "originalTitle": "Deal mit Micron: Apple kauft Modemspeicher für Milliarden – made in USA",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "9282192775af8173",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/daralo/71342/dune-part-iii-mozi-ai-film-hollywood-blockbuster.html",
-   "publishedAt": "2026-12-21T13:39:35.000Z",
-   "originalTitle": "Villeneuve: nincs AI a Dune harmadik részében",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "ai",
-    "title": {
-     "en": "Villeneuve says Dune Part III contains no AI",
-     "hu": "Villeneuve: nincs AI a Dune harmadik részében"
-    },
-    "lede": {
-     "en": "Director Denis Villeneuve states that the upcoming Dune sequel was made without artificial‑intelligence tools.",
-     "hu": "Rendező, Denis Villeneuve kijelenti, hogy a Dune harmadik részét nem AI‑eszközökkel készítették."
-    },
-    "facts": {
-     "en": [
-      "Villeneuve claims no AI was used in the production of Dune Part III.",
-      "He acknowledges that CGI is present in the film.",
-      "He argues that prompt‑based AI does not generate anything truly new."
-     ],
-     "hu": [
-      "Villeneuve szerint a Dune III gyártásában nem használtak AI‑t.",
-      "Elismeri, hogy a filmben CGI van.",
-      "Úgy véli, a promptolás nem hoz létre semmi újat."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Villeneuve denies AI use in Dune III, despite heavy CGI.",
-      "He says AI prompts only remix existing content.",
-      "His comment may shape industry attitudes toward AI tools."
-     ],
-     "hu": [
-      "Villeneuve tagadja az AI használatát a Dune III‑ban, bár sok a CGI.",
-      "Szerinte a promptolás csak meglévő anyagokat újrahasznosít.",
-      "Megjegyzése befolyásolhatja az ipar AI‑hoz való hozzáállását."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Film industry",
-       "hu": "Filmkészítő ipar"
-      },
-      "text": {
-       "en": "Villeneuve’s statement may encourage other directors to limit AI, keeping traditional VFX workflows dominant.",
-       "hu": "Villeneuve nyilatkozata más rendezőket is ösztönözhet az AI korlátozására, így a hagyományos VFX folyamatok maradhatnak uralkodóak."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "AI technology adoption",
-       "hu": "AI technológia elterjedése"
-      },
-      "text": {
-       "en": "If high‑profile filmmakers echo this view, AI tool vendors could see slower uptake in Hollywood.",
-       "hu": "Ha a hollywoodi vezető filmkészítők hasonlóan gondolkodnak, az AI‑eszközök piaci elfogadása lassabb lehet."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Public perception of AI",
-       "hu": "Közvélemény az AI‑ról"
-      },
-      "text": {
-       "en": "Public statements from respected creators may reinforce skepticism about AI’s creative value.",
-       "hu": "Elismert alkotók nyilatkozatai erősíthetik a szkepticizmust az AI kreatív értékével kapcsolatban."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on Villeneuve’s comments that no AI was used, CGI is present, and prompt‑based AI adds no novelty.",
-     "hu": "Villeneuve megjegyzései alapján, miszerint nem használtak AI‑t, CGI jelen van, és a promptolás nem hoz újat."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:57:26.704Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "2fdaa79060309c10",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-   "publishedAt": "2026-12-21T13:10:00.000Z",
-   "originalTitle": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "energy",
-    "title": {
-     "en": "Data centers may boost methane emissions with reciprocating engines",
-     "hu": "Adatközpontok metánkibocsátást növelhetnek visszaforduló motorokkal"
-    },
-    "lede": {
-     "en": "Developers planning AI data centers are considering reciprocating engines that could raise methane emissions dramatically.",
-     "hu": "Az AI‑adatközpontok fejlesztői visszaforduló motorok használatát fontolgatják, ami jelentősen növelheti a metánkibocsátást."
-    },
-    "facts": {
-     "en": [
-      "Big tech firms need AI computing power and some data center projects plan to use reciprocating engines.",
-      "These engines release significant unburned methane, causing about 70% more greenhouse‑gas pollution than grid‑powered facilities.",
-      "If all proposed projects run near full capacity, they could add hundreds of millions of tons of extra climate pollution each year."
-     ],
-     "hu": [
-      "Nagy technológiai cégek AI‑számítási kapacitást keresnek, és néhány adatközpont-projekt visszaforduló motorok használatát tervezi.",
-      "Az ilyen motorok jelentős mennyiségű, elégetetlen metánt bocsátanak ki, ami körülbelül 70 %-kal több üvegházhatású gázt eredményez, mint a hálózatról működő létesítmények.",
-      "Ha minden tervezett projekt közel teljes kapacitással üzemel, évente több száz millió tonna extra klímakárosodást okozhatnak."
-     ]
-    },
-    "brief": {
-     "en": [
-      "AI data centers may use reciprocating engines that emit high levels of methane.",
-      "Methane emissions could be 70% higher than conventional grid‑powered sites.",
-      "Full‑scale deployment might add hundreds of millions of tons of climate pollution annually."
-     ],
-     "hu": [
-      "Az AI‑adatközpontok visszaforduló motorokat használhatnak, amelyek nagy metánkibocsátással járnak.",
-      "A metánkibocsátás akár 70 %-kal is magasabb lehet a hagyományos hálózati energiaforrásokhoz képest.",
-      "A teljes körű üzembe helyezés évente több száz millió tonna klímakárosodást eredményezhet."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Environment",
-       "hu": "Környezet"
-      },
-      "text": {
-       "en": "Higher methane output will accelerate global warming, undermining climate‑mitigation goals.",
-       "hu": "A megnövekedett metánkibocsátás felgyorsítja a globális felmelegedést, aláássa a klímavédelmi célokat."
-      },
-      "when": "months",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Companies may face regulatory pressure or carbon‑pricing schemes as emissions rise.",
-       "hu": "A vállalatok szabályozási nyomásra vagy szén-díjakra számíthatnak a kibocsátás növekedése miatt."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Increased climate costs could affect investor sentiment and raise operational expenses for data‑center operators.",
-       "hu": "A megnövekedett klímaköltségek befolyásolhatják a befektetői hangulatot és növelhetik az adatközpont‑üzemeltetők költségeit."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Policy",
-       "hu": "Politika"
-      },
-      "text": {
-       "en": "Governments may tighten emissions standards for data centers, prompting a shift to cleaner power sources.",
-       "hu": "A kormányok szigoríthatják az adatközpontok kibocsátási előírásait, ami a tisztább energiaforrások felé tereli a fejlesztéseket."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Analysis based on the newsletter’s description of planned data‑center engine use and its estimated emission impact.",
-     "hu": "Az elemzés a hírlevélben leírt adatközpont‑motorhasználatról és a becsült kibocsátási hatásról származik."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:57:53.975Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "494919fd73cc34cf",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_adatkozpont-gazeromu-karosanyag-kibocsatas-legszennyezes",
-   "publishedAt": "2026-12-21T13:03:00.000Z",
-   "originalTitle": "Akkora környezetszennyezők lehetnek az amerikai adatközpontok, mint teljes Kanada",
-   "country": "HU",
-   "lang": "hu",
    "fetchedAt": "2026-12-21T17:53:45.250Z"
   }
  ]
