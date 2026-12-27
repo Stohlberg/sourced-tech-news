@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:52:58.825Z",
+ "generatedAt": "2026-12-27T00:43:29.988Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -48,7 +48,7 @@
    "health": {
     "ok": true,
     "items": 30,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 0
+    "new": 9
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 0
+    "new": 2
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 1
+    "new": 0
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 8
+    "new": 7
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 3
+    "new": 5
    }
   },
   {
@@ -151,9 +151,8 @@
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
    "health": {
-    "ok": true,
-    "items": 5,
-    "new": 2
+    "ok": false,
+    "error": "HTTP 403"
    }
   },
   {
@@ -173,6 +172,877 @@
   }
  ],
  "items": [
+  {
+   "id": "8c95d35c474f80aa",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/VR-Brillen-im-Jahresrueckblick-Was-die-Generation-2026-leistet-11570269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T23:00:00.000Z",
+   "originalTitle": "VR-Brillen im Jahresrückblick – Was die Generation 2026 leistet",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "VR headsets in 2026: performance and price trends",
+     "hu": "VR szemüvegek 2026-ban: teljesítmény és ártrendek"
+    },
+    "lede": {
+     "en": "The article reviews what current VR and mixed‑reality headsets can do, noting Valve’s mobile‑chip port of Half‑Life: Alyx and Pimax’s high‑cost graphics cards.",
+     "hu": "A cikk áttekinti a jelenlegi VR‑ és mixed‑reality szemüvegek képességeit, kiemelve a Valve mobil chipre átkészített Half‑Life: Alyx‑ét és a Pimax drága grafikus kártyáit."
+    },
+    "facts": {
+     "en": [
+      "Valve has ported Half‑Life: Alyx to run on a mobile chip.",
+      "Pimax released graphics cards that are priced higher than typical consumer GPUs.",
+      "The article surveys the capabilities of today’s VR and mixed‑reality headsets."
+     ],
+     "hu": [
+      "A Valve a Half‑Life: Alyx játékot mobil chipre átkészítette.",
+      "A Pimax drága grafikus kártyákat hozott piacra, amelyek ára meghaladja a szokásos fogyasztói GPU‑kat.",
+      "A cikk áttekinti a jelenlegi VR‑ és mixed‑reality szemüvegek teljesítményét."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Valve runs a flagship VR title on a mobile processor, showing lower‑cost hardware can handle demanding games.",
+      "Pimax’s expensive graphics cards push the performance ceiling but raise price barriers for consumers.",
+      "Overall headset capabilities are improving, yet cost remains a key factor for wider adoption."
+     ],
+     "hu": [
+      "A Valve egy csúcskategóriás VR‑játékot mobil processzorra helyez, bizonyítva, hogy alacsonyabb költségű hardver is képes nagy igényű játékokra.",
+      "A Pimax drága grafikus kártyái a teljesítmény csúcsát emelik, de a fogyasztók számára magas árat jelentenek.",
+      "A szemüvegek teljesítménye javul, de az ár még mindig akadály a széles körű elterjedésben."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "VR developers",
+       "hu": "VR fejlesztők"
+      },
+      "text": {
+       "en": "Valve’s mobile‑chip port demonstrates that high‑quality VR experiences can be built for cheaper hardware, encouraging developers to target a broader device base.",
+       "hu": "A Valve mobil chipre készített portja azt mutatja, hogy magas színvonalú VR‑élmény is megvalósítható olcsóbb hardveren, ami a fejlesztőket arra ösztönzi, hogy szélesebb eszközkörre célozzanak."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Pimax’s premium graphics cards raise the performance ceiling but may limit adoption because of their high price, keeping VR a niche for many users.",
+       "hu": "A Pimax prémium grafikus kártyái a teljesítmény csúcsát emelik, de magas áruk miatt a VR még mindig szűkebb felhasználói körben maradhat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "VR market",
+       "hu": "VR piac"
+      },
+      "text": {
+       "en": "Improved headset capabilities combined with divergent price strategies could lead to a split market: affordable mobile‑chip devices on one side, high‑end premium rigs on the other.",
+       "hu": "A fejlettebb szemüvegek és a különböző árstratégiák egy megosztott piacot eredményezhetnek: az egyik oldalon megfizethető mobil‑chipes eszközök, a másikon pedig prémium magas végű rendszerek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s mention of Valve’s mobile‑chip Half‑Life: Alyx port, Pimax’s expensive graphics cards, and the overall review of current VR/MR headset performance.",
+     "hu": "Az elemzés a cikkben említett Valve mobil‑chipes Half‑Life: Alyx port, a Pimax drága grafikus kártyák és a jelenlegi VR/MR szemüvegek teljesítményének áttekintése alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:43:35.147Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "a169ceeacc745afa",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_memoriaarak-alakulasa-elorejelzes",
+   "publishedAt": "2026-12-26T19:03:00.000Z",
+   "originalTitle": "Jó hírek érkeztek az árak emelkedéséről: talán hamarabb enyhülhet a memóriahiány, mint gondolták",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "AI demand may ease memory shortage sooner than expected",
+     "hu": "Az AI-kereslet enyhítheti a memóriahiányt hamarabb"
+    },
+    "lede": {
+     "en": "Rising AI demand has driven up memory component prices, but signs suggest the shortage could improve faster than anticipated.",
+     "hu": "Az AI iránti növekvő kereslet felborította a memóriapiacot, de jelek mutatják, hogy a hiány hamarabb enyhülhet."
+    },
+    "facts": {
+     "en": [
+      "AI demand has sharply increased, disrupting the memory market.",
+      "Higher component prices have hurt ordinary users.",
+      "Recent indicators suggest the shortage may not last as long as previously thought."
+     ],
+     "hu": [
+      "Az AI iránti kereslet drámaian nőtt, felborítva a memóriapiacot.",
+      "A magasabb alkatrészárak egyszerű felhasználókat érintik.",
+      "Új jelek arra utalnak, hogy a memóriahiány nem tarthat olyan sokáig, mint korábban gondolták."
+     ]
+    },
+    "brief": {
+     "en": [
+      "AI boom pushes memory prices up, hurting consumers.",
+      "Market disruption caused by unprecedented demand.",
+      "Emerging signs point to a quicker resolution of the shortage."
+     ],
+     "hu": [
+      "Az AI-boom memóriákat drágábbá tette, a fogyasztókat érintve.",
+      "A piacot a korábban nem látott kereslet zavarja.",
+      "Új jelek a memóriahiány gyorsabb enyhülését jelzik."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "If prices stabilize, everyday users will face lower costs for devices and upgrades.",
+       "hu": "Ha az árak stabilizálódnak, a hétköznapi felhasználók alacsonyabb költségekkel vásárolhatnak eszközöket és frissítéseket."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "A faster easing of the shortage lets manufacturers resume normal production schedules.",
+       "hu": "A hiány gyorsabb enyhülése lehetővé teszi a gyártók számára a normál termelési ütem visszaállítását."
+      },
+      "when": "months",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Stabilized memory prices could reduce inflationary pressure on electronics.",
+       "hu": "A memóriák árának stabilizálása csökkentheti az inflációs nyomást az elektronikai szektorban."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Less acute shortages may lower urgency for emergency supply chain interventions.",
+       "hu": "A kevésbé súlyos hiány csökkentheti a sürgős ellátási lánc beavatkozások szükségességét."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of AI‑driven memory price spikes and emerging signs of a quicker market recovery.",
+     "hu": "Az AI által okozott memóriaár-emelkedés és a gyorsabb helyreállás jeleiről szóló cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:44:02.082Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "112b4340b36460a2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-6-der-beste-elektrische-handwaermer-mit-akku-und-usb-warme-finger-ab-15-euro/9lw15kg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T19:00:00.000Z",
+   "originalTitle": "Top 6: Der beste elektrische Handwärmer mit Akku und USB – warme Finger ab 15 €",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Top 6 electric hand warmers with battery and USB",
+     "hu": "Top 6 akkumulátoros és USB-s elektromos kézmelegítő"
+    },
+    "lede": {
+     "en": "Heise presents its six best electric hand warmers tested for battery and USB use.",
+     "hu": "A Heise bemutatja a legjobb, akkumulátoros és USB-s elektromos kézmelegítőket."
+    },
+    "facts": {
+     "en": [
+      "Heise tested multiple electric hand and pocket warmers.",
+      "The article lists the six best models based on those tests.",
+      "All listed devices can be powered by a built‑in battery and USB."
+     ],
+     "hu": [
+      "A Heise több elektromos kéz‑ és táska‑melegítőt tesztelt.",
+      "A cikk a tesztek alapján a hat legjobb modellt sorolja fel.",
+      "Az összes modell beépített akkumulátorral és USB‑csatlakozással működik."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Heise evaluated a range of electric hand warmers.",
+      "Six top models were selected for battery and USB capability.",
+      "The guide includes buying tips and price range starting at €15."
+     ],
+     "hu": [
+      "A Heise különböző elektromos kézmelegítőket tesztelt.",
+      "Hat legjobb modellt választott ki akkumulátor és USB funkció alapján.",
+      "A vásárlási tippek és a 15 €-tól induló árak is szerepelnek."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "The ranking helps buyers choose efficient, portable warmers, likely increasing sales of the listed models.",
+       "hu": "A rangsor segíti a vásárlókat a hatékony, hordozható melegítők kiválasztásában, ami valószínűleg növeli a felsorolt termékek eladását."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Manufacturers",
+       "hu": "Gyártók"
+      },
+      "text": {
+       "en": "Positive coverage may prompt other brands to improve battery life or USB features to compete for similar rankings.",
+       "hu": "A pozitív megjelenés arra ösztönözheti a többi gyártót, hogy javítsák az akkumulátor- és USB‑funkciókat a verseny érdekében."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Retail market",
+       "hu": "Kiskereskedelmi piac"
+      },
+      "text": {
+       "en": "Increased consumer awareness could expand the niche market for portable electric warmers, influencing inventory decisions.",
+       "hu": "A fogyasztói tudatosság növekedése bővítheti a hordozható elektromos melegítők piaci szegmensét, ami befolyásolja a készletgazdálkodást."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Energy consumption",
+       "hu": "Energiafogyasztás"
+      },
+      "text": {
+       "en": "Wider adoption of battery‑powered warmers may modestly raise small‑scale electricity use, but remains limited compared to heating systems.",
+       "hu": "A akkumulátoros melegítők szélesebb körű használata enyhén növelheti a kis léptékű energiafogyasztást, de a fűtési rendszerekhez képest korlátozott marad."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of test results and the list of six top electric hand warmers.",
+     "hu": "Az elemzés a cikkben szereplő teszteredmények és a hat legjobb elektromos kézmelegítő leírása alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:47:36.161Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "15060486478ba4da",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_fogaskereku-meghosszabbitasa-mernokok-interju-xii-kerulet",
+   "publishedAt": "2026-12-26T17:00:00.000Z",
+   "originalTitle": "Miért nem kell meghosszabbítani a fogaskerekűt?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "other",
+    "title": {
+     "en": "Why the gear railway need not be extended",
+     "hu": "Miért nem kell meghosszabbítani a fogaskerekűt?"
+    },
+    "lede": {
+     "en": "Experts discuss renovation options for Budapest's mountain railway instead of extending it.",
+     "hu": "Szakértők a budai hegyi vasút felújítási lehetőségeiről beszélnek a meghosszabbítás helyett."
+    },
+    "facts": {
+     "en": [
+      "Engineers prepared proposals for the XII. district council.",
+      "BKV runs a study group on the railway's future.",
+      "The article reports interviews with two engineers."
+     ],
+     "hu": [
+      "Mérnökök javaslatokat állítottak össze a XII. kerületi önkormányzatnak.",
+      "A BKV szakértői csoport tanulmányt készít a vasútról.",
+      "Az írás két mérnök interjúját tartalmazza."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Budapest's mountain railway is under review for renovation, not extension.",
+      "Two engineers gave recommendations to the local council.",
+      "BKV's expert group is also studying the line's future."
+     ],
+     "hu": [
+      "A budai hegyi vasút felújításra, nem meghosszabbításra kerül vizsgálatra.",
+      "Két mérnök javaslatot nyújtott be a helyi önkormányzatnak.",
+      "A BKV szakértői csoport is tanulmányt készít a vonalra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Local transport planning",
+       "hu": "Helyi közlekedés tervezés"
+      },
+      "text": {
+       "en": "If renovation is chosen, funds will be allocated to upgrade existing infrastructure rather than new construction, shaping future transit options.",
+       "hu": "Ha felújítást választanak, a források a meglévő infrastruktúra fejlesztésére irányulnak, nem új építésre, így befolyásolva a jövőbeli közlekedési lehetőségeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Budget and municipal spending",
+       "hu": "Költségvetés és önkormányzati kiadások"
+      },
+      "text": {
+       "en": "Renovation is likely cheaper than extending the line, potentially freeing municipal funds for other projects.",
+       "hu": "A felújítás valószínűleg olcsóbb, mint a meghosszabbítás, így felszabadíthatja az önkormányzati költségvetést más projektekre."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tourism and local economy",
+       "hu": "Turizmus és helyi gazdaság"
+      },
+      "text": {
+       "en": "Improved service on the existing route could attract more visitors without the disruption of new construction.",
+       "hu": "A meglévő vonalon javuló szolgáltatás több látogatót vonzhat anélkül, hogy új építkezés zavarja a környéket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environmental impact",
+       "hu": "Környezeti hatás"
+      },
+      "text": {
+       "en": "Avoiding extension reduces land disturbance and preserves surrounding natural areas.",
+       "hu": "A meghosszabbítás mellőzése csökkenti a terület megzavarását és megőrzi a környező természeti területeket."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of expert interviews and proposals regarding the railway’s renovation versus extension.",
+     "hu": "Az cikkben leírt szakértői interjúk és javaslatok alapján, amelyek a vasút felújítását a meghosszabbítás helyett tárgyalják."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:48:03.078Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "5f2eddc3d4a33e61",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T15:07:00.000Z",
+   "originalTitle": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "87115f18b9fb2c5b",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_szuvas-tejfogak-kezelese-fajdalommentes-ecsetelessel",
+   "publishedAt": "2026-12-26T15:03:00.000Z",
+   "originalTitle": "Fúró helyett fájdalommentes ecsettel is lehet kezelni a szuvas tejfogakat",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "61b0dc05378bc9fe",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T15:02:00.000Z",
+   "originalTitle": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "a13f6c8b3eabccd2",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T14:07:00.000Z",
+   "originalTitle": "Speicherkrise könnte durch noch längere Rahmenverträge anhalten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "4a2e0fcc20e1eb62",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Auf-gefragte-E-Autos-gibt-es-weniger-Rabatt-11571893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T13:05:00.000Z",
+   "originalTitle": "Auf gefragte E-Autos gibt es weniger Rabatt",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "fc26cc6e813bfb7e",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_kanadai-bankok-keszpenz-kormany-felhivasa-ai",
+   "publishedAt": "2026-12-26T13:03:00.000Z",
+   "originalTitle": "Kifogytak a készpénzből a bankok az AI-figyelmeztetés miatt Kanadában",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "b53fef626f0302ad",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "publishedAt": "2026-12-26T13:00:00.000Z",
+   "originalTitle": "One company says Congress just gave it a green light for deep-sea mining",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Company claims Congress approved deep‑sea mining permit",
+     "hu": "Cég azt állítja, hogy a Kongresszus jóváhagyta a mélytengeri bányászat engedélyét"
+    },
+    "lede": {
+     "en": "The Trump administration certified The Metals Company’s deep‑sea mining plan after bipartisan infrastructure legislation.",
+     "hu": "A Trump‑kormányzat tanúsította a The Metals Company mélytengeri bányászati tervét a kétpárti infrastruktúra‑törvény után."
+    },
+    "facts": {
+     "en": [
+      "The Trump administration certified The Metals Company’s deep‑sea mining plans.",
+      "Democrats and foreign lawmakers criticized the move as unilateral.",
+      "The Metals Company says new bipartisan infrastructure law makes future permit revocation harder."
+     ],
+     "hu": [
+      "A Trump‑kormányzat tanúsította a The Metals Company mélytengeri bányászati tervét.",
+      "Demokraták és külföldi politikusok kritikát fogalmaztak meg a lépés egyoldalúsága miatt.",
+      "A The Metals Company azt állítja, hogy az új kétpárti infrastruktúra‑törvény nehezíti a jövőbeni engedélyvisszavonást."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Trump admin certifies The Metals Company’s deep‑sea mining plan.",
+      "Critics say the approval bypasses ongoing international rule‑making.",
+      "Company argues new infrastructure law protects its permit from reversal."
+     ],
+     "hu": [
+      "A Trump‑kormányzat tanúsítja a The Metals Company mélytengeri bányászati tervét.",
+      "A kritikusok szerint az engedély megkerüli a nemzetközi szabályalkotást.",
+      "A cég azt állítja, hogy az új infrastruktúra‑törvény megvédi az engedélyt a visszavonástól."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Policy / Regulatory landscape",
+       "hu": "Politika / Szabályozási környezet"
+      },
+      "text": {
+       "en": "The certification may set a precedent for future deep‑sea mining permits, influencing how quickly governments can approve projects before international standards are finalized.",
+       "hu": "A tanúsítás precedenst teremthet a jövőbeli mélytengeri bányászati engedélyekhez, befolyásolva, hogy a kormányok mennyire gyorsan hagyhatnak jóvá projekteket a nemzetközi szabványok előtt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Industry / Investment",
+       "hu": "Ipar / Befektetés"
+      },
+      "text": {
+       "en": "Seeing a permit secured, other mining firms may increase investment in deep‑sea projects, expecting similar legal protection.",
+       "hu": "Az engedély meglétével más bányászati vállalatok is növelhetik befektetéseiket a mélytengeri projektekbe, hasonló jogi védelmet várva."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment / NGOs",
+       "hu": "Környezet / Civil szervezetek"
+      },
+      "text": {
+       "en": "Environmental groups may intensify campaigns against deep‑sea mining, citing the unilateral U.S. action as a threat to global marine ecosystems.",
+       "hu": "A környezetvédő szervezetek fokozhatják kampányaikat a mélytengeri bányászat ellen, az egyoldalú amerikai lépést a tengeri ökoszisztémák veszélyeként említve."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "International relations / Standards",
+       "hu": "Nemzetközi kapcsolatok / Szabványok"
+      },
+      "text": {
+       "en": "The move could strain diplomatic talks on global mining standards, prompting other nations to push back or seek separate agreements.",
+       "hu": "A lépés feszültséget okozhat a nemzetközi bányászati szabványok tárgyalásában, más országok visszavonulhatnak vagy külön megállapodásokat kereshetnek."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the certification, criticism, and the company’s claim about the infrastructure law.",
+     "hu": "Az elemzés a cikkben leírt tanúsításról, a kritikáról és a cég infrastrukturális törvényre vonatkozó állításáról származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:44:29.210Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "bdef70e4a061c5de",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-26T12:02:00.000Z",
+   "originalTitle": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "0932c97655ab47e0",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "publishedAt": "2026-12-26T12:00:00.000Z",
+   "originalTitle": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Apple Pencil works with new folding iPhone, but isn’t essential",
+     "hu": "Apple Pencil működik az új hajtogatott iPhone-nal, de nem kötelező"
+    },
+    "lede": {
+     "en": "Apple’s first folding phone supports the $79 Apple Pencil USB‑C, yet the article advises against buying it.",
+     "hu": "Az Apple első hajtogatott telefonja támogatja a 79 dolláros Apple Pencil USB‑C‑t, de a cikk nem javasolja a vásárlást."
+    },
+    "facts": {
+     "en": [
+      "Apple released its first folding phone, called iPhone Duo.",
+      "The device is compatible with the Apple Pencil USB‑C accessory priced at $79.",
+      "The article argues that the Pencil is not a necessary purchase for Duo owners."
+     ],
+     "hu": [
+      "Az Apple kiadta első hajtogatott telefonját, az iPhone Duo‑t.",
+      "A készülék kompatibilis a 79 dolláros Apple Pencil USB‑C kiegészítővel.",
+      "A cikk szerint a Pencil nem feltétlenül szükséges a Duo használatához."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Apple’s iPhone Duo is the company’s first foldable phone.",
+      "It supports the $79 Apple Pencil USB‑C accessory.",
+      "The article recommends not buying the Pencil unless you have a specific need."
+     ],
+     "hu": [
+      "Az iPhone Duo az Apple első hajtogatott telefonja.",
+      "Támogatja a 79 dolláros Apple Pencil USB‑C kiegészítőt.",
+      "A cikk csak speciális igény esetén javasolja a vásárlást."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Apple’s support for the Pencil may encourage accessory makers to design more foldable‑phone accessories, but low demand could limit production.",
+       "hu": "Az Apple Pencil támogatása ösztönözheti a kiegészítőgyártókat, hogy hajtogatott telefonokhoz tervezzenek termékeket, bár a korlátozott kereslet csökkentheti a gyártást."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Consumers may skip buying the Pencil, reducing their accessory spend and keeping the Duo’s price appeal.",
+       "hu": "A felhasználók valószínűleg nem vásárolják meg a Pencil‑t, így kevesebbet költenek kiegészítőkre, és a Duo ár-érték aránya megmarad."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If demand for the Pencil stays low, Apple’s accessory revenue from the Duo may be modest, affecting quarterly earnings forecasts.",
+       "hu": "Ha a Pencil iránti kereslet alacsony marad, az Apple kiegészítői bevétele a Duo‑tól szerény lesz, ami befolyásolhatja a negyedéves eredményelőrejelzéseket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Fewer unnecessary accessories mean less electronic waste from unused Pencil units.",
+       "hu": "Kevesebb felesleges kiegészítő kevesebb elektronikus hulladékot eredményez, ha a Pencil-t nem vásárolják meg."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statement that the iPhone Duo supports the $79 Apple Pencil USB‑C but the author advises against purchasing it.",
+     "hu": "Az alapján, hogy a cikk szerint az iPhone Duo támogatja a 79 dolláros Apple Pencil USB‑C‑t, de a szerző nem javasolja a vásárlást."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:44:56.098Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "588894669ce23ab8",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "publishedAt": "2026-12-26T12:00:00.000Z",
+   "originalTitle": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Europe builds world‑class EVs, US buyers may pay more",
+     "hu": "Európa világszínvonalú elektromos autókat gyárt, az amerikaiak többet fizethetnek"
+    },
+    "lede": {
+     "en": "The Verge reviews the 2027 BMW iX3 and Mercedes‑Benz GLC, noting strong range and luxury but hinting at higher US costs.",
+     "hu": "A Verge a 2027‑es BMW iX3‑at és Mercedes‑Benz GLC‑t teszteli, kiemelve a jó hatótávolságot és luxust, de arra utal, hogy az USA‑ban drágábbak lehetnek."
+    },
+    "facts": {
+     "en": [
+      "The 2027 BMW iX3 50 xDrive achieved about 430 miles real‑world range.",
+      "The BMW’s range is roughly 130 miles more than a Tesla Model Y Performance.",
+      "The 2027 Mercedes‑Benz GLC 400 4Matic delivered about 340 miles per charge.",
+      "The reviewer found the Mercedes to be the more balanced luxury compact SUV."
+     ],
+     "hu": [
+      "A 2027‑es BMW iX3 50 xDrive körülbelül 430 mérföldes valós hatótávolságot ért el.",
+      "Ez 130 mérfölddel több, mint a Tesla Model Y Performance.",
+      "A 2027‑es Mercedes‑Benz GLC 400 4Matic körülbelül 340 mérföldet tesz meg egy töltéssel.",
+      "A teszt szerint a Mercedes a kiegyensúlyozottabb luxus kompakt SUV."
+     ]
+    },
+    "brief": {
+     "en": [
+      "BMW iX3 reaches 430 mi, beating Tesla Y by 130 mi.",
+      "Mercedes GLC offers 340 mi and superior overall balance.",
+      "European EV quality is high, but US buyers may face higher prices."
+     ],
+     "hu": [
+      "A BMW iX3 430 mérföldet ér el, 130 mérfölddel több, mint a Tesla Y.",
+      "A Mercedes GLC 340 mérföldet kínál és jobb összhangú.",
+      "Az európai EV‑ek minősége magas, de az amerikaiak valószínűleg többet fizetnek."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers / Users",
+       "hu": "Fogyasztók / Felhasználók"
+      },
+      "text": {
+       "en": "Longer range models give drivers more flexibility and reduce charging stops, improving daily usability.",
+       "hu": "A nagyobb hatótávolságú modellek több rugalmasságot biztosítanak, kevesebb töltést igényelnek, így a mindennapi használat kényelmesebb."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "US market / Economy & markets",
+       "hu": "US‑piac / Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If European EVs are priced higher in the US due to tariffs, American buyers may face increased costs, potentially slowing adoption.",
+       "hu": "Ha az európai EV‑k magasabb áron érkeznek az USA‑ba a vámok miatt, az amerikai vásárlók többet fizetnek, ami lassíthatja a felvételt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Automotive industry",
+       "hu": "Autóipar"
+      },
+      "text": {
+       "en": "Strong European offerings could pressure US manufacturers to improve range and luxury features to stay competitive.",
+       "hu": "Az erős európai modellek nyomást gyakorolhatnak az amerikai gyártókra, hogy jobb hatótávolságot és luxust biztosítsanak."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global trade / Policy",
+       "hu": "Globális kereskedelem / Politika"
+      },
+      "text": {
+       "en": "Higher US tariffs on European EVs may trigger trade discussions, influencing future policy on automotive imports.",
+       "hu": "A magasabb amerikai vámok az európai EV‑kre kereskedelmi vitákat indíthatnak, befolyásolva a jövőbeli autóimport szabályozást."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s range figures, model comparisons, and the mention of potential US price impact.",
+     "hu": "Az elemzés a cikkben szereplő hatótávolság adatokon, modell összehasonlításokon és az esetleges amerikai árcsökkenés említésén alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:48:30.347Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "dd0a0f39ea450e8c",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+   "publishedAt": "2026-12-26T11:31:00.000Z",
+   "originalTitle": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "e9030cee76467214",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261226_beni-fotozo-terepjaro-robot",
+   "publishedAt": "2026-12-26T11:03:00.000Z",
+   "originalTitle": "Robot otthonra: Beni, a fürge házi operatőr",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "3dcf06424102e833",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+   "publishedAt": "2026-12-26T11:00:00.000Z",
+   "originalTitle": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "9130b681f3ee7457",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+   "publishedAt": "2026-12-26T11:00:00.000Z",
+   "originalTitle": "Social Media Is Experiencing Its Big Tobacco Moment",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "32245929b9446c2e",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+   "publishedAt": "2026-12-26T11:00:00.000Z",
+   "originalTitle": "Prediction Markets Are Ruining Reality TV",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "c2ac9fa1e6e7099d",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "publishedAt": "2026-12-26T10:30:00.000Z",
+   "originalTitle": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "521c5681cc8f9c7d",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+   "publishedAt": "2026-12-26T10:30:00.000Z",
+   "originalTitle": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "bd3d10a16edcce3a",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/att-vs-tmobile/",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "originalTitle": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "cca13ec831814188",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "originalTitle": "You’ll Need to Update Your Phone More Often Now",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
   {
    "id": "2269a7546709f300",
    "sourceId": "telex",
@@ -1616,7 +2486,70 @@
    "originalTitle": "Annyit sütött a nap 2026-ban, mintha négy nyári hónapunk lett volna",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-25T17:43:08.674Z"
+   "fetchedAt": "2026-12-25T17:43:08.674Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Sunshine in 2026 equivalent to four summer months",
+     "hu": "A 2026-os napfény mennyisége négy nyári hónapnak felel meg"
+    },
+    "lede": {
+     "en": "2026 saw sunshine levels comparable to four summer months.",
+     "hu": "2026-ban a napfény mennyisége négy nyári hónapnak felelt meg."
+    },
+    "facts": {
+     "en": [
+      "The title states that sunshine in 2026 was as much as four summer months."
+     ],
+     "hu": [
+      "A cím szerint 2026-ban a napfény mennyisége négy nyári hónapnak felelt meg."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Sunshine in 2026 matched four summer months.",
+      "No further details provided."
+     ],
+     "hu": [
+      "2026-ban a napfény mennyisége négy nyári hónapnak felelt meg.",
+      "További információ nem áll rendelkezésre."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Higher sunshine could affect climate patterns, potentially increasing temperatures and influencing agriculture.",
+       "hu": "A nagyobb napfény befolyásolhatja az éghajlati mintákat, hőmérséklet-emelkedést és a mezőgazdaságot."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Energy",
+       "hu": "Energia"
+      },
+      "text": {
+       "en": "More sunlight may boost solar power generation, benefiting renewable energy output.",
+       "hu": "A több napfény növelheti a napenergia termelését, javítva a megújuló energia hozzájárulását."
+      },
+      "when": "short",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title.",
+     "hu": "Az elemzés kizárólag a cím alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:46:15.962Z"
+   },
+   "hidden": true
   },
   {
    "id": "ed78a8617eefe67b",
@@ -3278,7 +4211,88 @@
    "originalTitle": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-24T22:50:26.848Z"
+   "fetchedAt": "2026-12-24T22:50:26.848Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "2026 tech felt pricey and unnecessary",
+     "hu": "2026-as technológia drága és feleslegesnek tűnt"
+    },
+    "lede": {
+     "en": "The author finds most new hardware in 2026 too expensive and offering little real benefit.",
+     "hu": "A szerző szerint a 2026‑os új hardverek túl drágák és kevés valódi előnyt nyújtanak."
+    },
+    "facts": {
+     "en": [
+      "Hobbyists and PC enthusiasts feel priced out as the market focuses on enterprise needs.",
+      "New products often have interesting features but are not priced attractively for consumers.",
+      "The Microsoft Surface Laptop Ultra cost $4,300 and was rarely used by the author."
+     ],
+     "hu": [
+      "A hobbi‑ és PC‑rajongók úgy érzik, hogy a piac az üzleti ügyfelekre koncentrál, ezért ki vannak árazva.",
+      "Az új termékek érdekes funkciókkal rendelkeznek, de a fogyasztók számára nem vonzó áron.",
+      "A Microsoft Surface Laptop Ultra 4 300 dollárba került, és a szerző alig használta."
+     ]
+    },
+    "brief": {
+     "en": [
+      "2026 hardware targets enterprises, leaving hobbyists unaffordable.",
+      "Many new devices add novelty features without clear life‑improvement.",
+      "High‑priced flagship like Surface Laptop Ultra sees little personal use."
+     ],
+     "hu": [
+      "A 2026‑os hardver az üzleti szektort célozza, a hobbi‑rajongókat pedig megfizethetetlenné teszi.",
+      "Sok új eszköz újdonságot kínál, de kevés valódi életjavítással.",
+      "A drága Surface Laptop Ultra szinte nem kerül használatra."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "High prices and limited practical benefits may push hobbyists to delay upgrades or seek cheaper alternatives.",
+       "hu": "A magas árak és a kevés gyakorlati előny valószínűleg a hobbi‑rajongókat arra késztetik, hogy halasszák a frissítést vagy olcsóbb megoldásokat keressenek."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Manufacturers may reassess pricing strategies to retain enthusiast market share, possibly introducing more budget‑friendly lines.",
+       "hu": "A gyártók felülvizsgálhatják árazási stratégiáikat, hogy megtartsák a hobbi‑piacot, például kedvezőbb árú termékcsaládok bevezetésével."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Enterprise market",
+       "hu": "Vállalati szegmens"
+      },
+      "text": {
+       "en": "Continued focus on enterprise features could reinforce the divide between business and consumer hardware development.",
+       "hu": "A vállalati funkciókra való folyamatos fókusz mélyítheti a szakadékot az üzleti és a fogyasztói hardverfejlesztés között."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of pricing, target audience, and the author’s experience with the Surface Laptop Ultra.",
+     "hu": "Az elemzés az árak, a célközönség és a szerző Surface Laptop Ultra‑val kapcsolatos tapasztalatainak leírásán alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:45:22.966Z"
+   },
+   "hidden": false
   },
   {
    "id": "cb7abed354f4bdb0",
@@ -4303,7 +5317,100 @@
    "originalTitle": "How major smartphone brands weathered 2026 amid memory chip crunch",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-24T10:16:33.100Z"
+   "fetchedAt": "2026-12-24T10:16:33.100Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Smartphone makers navigate 2026 memory chip crunch",
+     "hu": "Okostelefon-gyártók a 2026-os memóriachip válságot kezelik"
+    },
+    "lede": {
+     "en": "Major phone brands adjusted to higher memory prices and component costs in 2026, with foldables performing better in India.",
+     "hu": "A főbb telefonmárkák 2026-ban alkalmazkodtak a magasabb memóriaárakhoz és alkatrészköltségekhez, míg a hajlítható modellek Indiában jobban teljesítettek."
+    },
+    "facts": {
+     "en": [
+      "Smartphone market faced headwinds from rising memory prices in 2026.",
+      "Component costs also increased during the year.",
+      "Foldable phones showed relative strength in the Indian market."
+     ],
+     "hu": [
+      "A 2026-os okostelefon-piacot a memóriaárak emelkedése nehezítette.",
+      "Az alkatrészköltségek is nőnek az év során.",
+      "A hajlítható telefonok Indiában viszonylag erősek maradtak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Memory prices surged, raising smartphone production costs.",
+      "Brands cut margins or shifted to higher‑priced models to stay profitable.",
+      "Foldable devices saw better demand in India, offsetting some losses."
+     ],
+     "hu": [
+      "A memóriaárak emelkedése növelte a telefonok gyártási költségét.",
+      "A márkák csökkentették a haszonkulcsot vagy drágább modellekre váltottak.",
+      "A hajlítható készülékek Indiában erősebb keresletet élveztek, részben ellensúlyozva a veszteségeket."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Higher memory costs pressure profit margins, prompting manufacturers to redesign bill of materials or raise prices.",
+       "hu": "A magas memóriaárak nyomást gyakorolnak a profitmargóra, ezért a gyártók átalakítják a költségszerkezetet vagy áremelnek."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Price increases may slow adoption of mid‑range phones, while premium foldables could become more attractive.",
+       "hu": "Az áremelések lassíthatják a középkategóriás telefonok elterjedését, míg a prémium hajlítható modellek vonzóbbá válhatnak."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Supply chain",
+       "hu": "Ellátási lánc"
+      },
+      "text": {
+       "en": "Chip manufacturers may invest in capacity expansion to ease the crunch, affecting long‑term pricing.",
+       "hu": "A chipgyártók befektethetnek kapacitásbővítésbe a válság enyhítésére, ami hosszú távon befolyásolja az árakat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Market dynamics",
+       "hu": "Piaci dinamika"
+      },
+      "text": {
+       "en": "Strong foldable sales in India could encourage more brands to launch premium devices locally.",
+       "hu": "Az erős hajlítható eladások Indiában arra ösztönözhetik a márkákat, hogy több prémium készüléket vezessenek be a helyi piacon."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of memory price pressure and foldable segment performance.",
+     "hu": "Az cikkben leírt memóriaárnyomás és a hajlítható szegmens teljesítménye alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:45:49.891Z"
+   },
+   "hidden": false
   },
   {
    "id": "4f7344eaf57af82a",
@@ -7000,7 +8107,84 @@
    "originalTitle": "This astrophysicist’s techniques could reveal the very first stars",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
+   "fetchedAt": "2026-12-23T16:35:47.527Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "Astrophysicist’s techniques could reveal the very first stars",
+     "hu": "Az asztrofizikus módszerei felfedhetik az első csillagokat"
+    },
+    "lede": {
+     "en": "New observational methods may allow detection of the universe’s earliest stars.",
+     "hu": "Új megfigyelési módszerek segíthetnek az univerzum legkorábbi csillagainak felfedezésében."
+    },
+    "facts": {
+     "en": [
+      "A new set of techniques is being developed to detect the first generation of stars."
+     ],
+     "hu": [
+      "Új módszerek kidolgozásán dolgoznak az első generációs csillagok felderítésére."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Techniques aim to spot primordial stars.",
+      "Potential to study early cosmic history.",
+      "Could refine models of star formation."
+     ],
+     "hu": [
+      "A módszerek az ősi csillagok észlelését célozzák.",
+      "Lehetőséget adnak a korai kozmikus történelem tanulmányozására.",
+      "Finomíthatják a csillagképződés modelleit."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Science",
+       "hu": "Tudomány"
+      },
+      "text": {
+       "en": "Detecting first stars would provide direct evidence about conditions shortly after the Big Bang, improving cosmological theories.",
+       "hu": "Az első csillagok felderítése közvetlen bizonyítékot adna a Nagy Bumm utáni körülményekről, ezáltal javítva a kozmológiai elméleteket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Technológiai ipar"
+      },
+      "text": {
+       "en": "Developing the required instrumentation may drive advances in high‑sensitivity detectors and data analysis tools.",
+       "hu": "A szükséges műszerek fejlesztése előrelépést hozhat a nagy érzékenységű detektorok és adatfeldolgozó eszközök terén."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Education & public interest",
+       "hu": "Oktatás és közérdeklődés"
+      },
+      "text": {
+       "en": "Results could spark public fascination with early universe research, influencing curricula and outreach programs.",
+       "hu": "Az eredmények növelhetik a közérdeklődést a korai univerzum kutatásában, befolyásolva az oktatási programokat és a tájékoztatást."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating new techniques to detect the first stars.",
+     "hu": "Az elemzés kizárólag a cím alapján készült, amely új módszereket jelez az első csillagok felderítésére."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:46:42.535Z"
+   },
+   "hidden": false
   },
   {
    "id": "2ad36a7fec68a938",
@@ -7030,7 +8214,86 @@
    "originalTitle": "Why new US chip controls will be all but impossible to enforce",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
+   "fetchedAt": "2026-12-23T16:35:47.527Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Why new US chip controls will be all but impossible to enforce",
+     "hu": "Miért lesz szinte lehetetlen a new US chip szabályozás érvényesítése"
+    },
+    "lede": {
+     "en": "The United States is introducing new chip export controls that are expected to be very hard to enforce.",
+     "hu": "Az Egyesült Államok új chip-export szabályokat vezet be, amelyeknek a végrehajtása nehéznek ígérkezik."
+    },
+    "facts": {
+     "en": [
+      "The United States plans new controls on chip exports",
+      "Enforcement of these controls is described as almost impossible"
+     ],
+     "hu": [
+      "Az Egyesült Államok új chip-export szabályokat tervez",
+      "Ezeknek a szabályoknak a végrehajtása szinte lehetetlennek tűnik"
+     ]
+    },
+    "brief": {
+     "en": [
+      "US announces new chip export controls",
+      "Experts say enforcement will be extremely difficult",
+      "Potential impact on global chip supply chains"
+     ],
+     "hu": [
+      "Az USA új chip-export szabályokat jelent be",
+      "Szakértők szerint a végrehajtás rendkívül nehéz lesz",
+      "Lehetséges hatás a globális chip-ellátási láncokra"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Companies may face uncertainty about compliance, leading to slower product launches or shifts to alternative suppliers.",
+       "hu": "A vállalatok bizonytalansággal nézhetnek szembe a megfelelésről, ami lassabb termékbevezetéseket vagy alternatív beszállítók felé mozdulást eredményezhet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Unclear enforcement could cause volatility in semiconductor market prices as traders price in regulatory risk.",
+       "hu": "A végrehajtás bizonytalansága volatilitást okozhat a félvezetőpiaci árakban, mivel a kereskedők a szabályozási kockázatot árazzák be."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "If enforcement fails, it may weaken future US attempts to control technology exports, affecting international trade norms.",
+       "hu": "Ha a végrehajtás nem sikerül, gyengítheti az USA jövőbeli technológiai exportszabályozási kísérleteit, befolyásolva a nemzetközi kereskedelmi normákat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based solely on the article title indicating new US chip controls and their expected enforcement difficulty",
+     "hu": "Csak a cikk címén alapul, amely új amerikai chip-szabályozásról és a várható végrehajtási nehézségekről szól"
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T00:47:09.196Z"
+   },
+   "hidden": false
   },
   {
    "id": "6148772ca734683e",
@@ -11316,972 +12579,6 @@
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "bfc05c147b6aef09",
-   "sourceId": "telex",
-   "url": "https://telex.hu/techtud/2026/12/21/kina-mers-kozel-keleti-leguti-szindroma-halaleset",
-   "publishedAt": "2026-12-21T17:37:49.000Z",
-   "originalTitle": "11 év után ismét közel-keleti légúti koronavírusos fertőzötteket jelentettek Kínából, egy ember meghalt",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "53f8796ff70b31b7",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_lego-kocka-szamitas-matematika-kombinacio",
-   "publishedAt": "2026-12-21T17:33:00.000Z",
-   "originalTitle": "20 év után fejtette meg saját Lego-feladványát egy dán matematikus",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "science",
-    "title": {
-     "en": "Danish mathematician solves his own Lego puzzle after 20 years",
-     "hu": "Dán matematikus 20 év után oldotta meg saját Lego-feladványát"
-    },
-    "lede": {
-     "en": "Søren Eilers uncovered a mistake in a Lego description in 2004 that led to extensive calculations.",
-     "hu": "Eilers 2004-ben felfedezett egy hibát egy Lego leírásban, ami hosszú számítási sorozathoz vezetett."
-    },
-    "facts": {
-     "en": [
-      "Søren Eilers is a mathematician at the University of Copenhagen.",
-      "In 2004 he identified an error in a Lego documentation.",
-      "The error prompted a series of mathematical calculations.",
-      "He finally solved the Lego challenge after 20 years."
-     ],
-     "hu": [
-      "Søren Eilers a Koppenhágai Egyetem matematikusa.",
-      "2004-ben hibát talált egy Lego leírásban.",
-      "A hiba hosszú számítási sorozatot indított el.",
-      "20 év után megoldotta a Lego-feladványt."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Mathematician Søren Eilers spotted a Lego documentation error in 2004.",
-      "The mistake triggered extensive combinatorial calculations.",
-      "After two decades he finally resolved the puzzle."
-     ],
-     "hu": [
-      "Eilers 2004-ben hibát talált egy Lego leírásban.",
-      "A hiba hosszú kombinatorikai számításokat indított el.",
-      "20 év után végül megoldotta a feladványt."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Mathematics research",
-       "hu": "Matematikai kutatás"
-      },
-      "text": {
-       "en": "The case shows how small errors in everyday objects can inspire deep combinatorial studies, encouraging similar investigations.",
-       "hu": "A példa azt mutatja, hogy hétköznapi tárgyak hibái is mély kombinatorikai kutatásra ösztönözhetnek."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Education / STEM outreach",
-       "hu": "Oktatás / STEM"
-      },
-      "text": {
-       "en": "The story can be used to illustrate real‑world applications of mathematics, boosting interest among students.",
-       "hu": "A történet felhasználható a matematika gyakorlati alkalmazásainak bemutatására, növelve a diákok érdeklődését."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Lego product documentation",
-       "hu": "Lego termékdokumentáció"
-      },
-      "text": {
-       "en": "Highlighting the error may prompt Lego to tighten review processes for technical manuals.",
-       "hu": "A hiba kiemelése arra késztetheti a Legót, hogy szigorúbb ellenőrzést vezessen be a dokumentációban."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Public perception of mathematics",
-       "hu": "A matematika közvéleménye"
-      },
-      "text": {
-       "en": "Such anecdotes can improve the public image of mathematics as a tool for solving quirky real‑world problems.",
-       "hu": "Az ilyen anekdoták javíthatják a matematika közérzetét, mint a valós problémák megoldásának eszközét."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of Eilers’ discovery and 20‑year resolution of the Lego puzzle.",
-     "hu": "Az cikkben leírt Eilers felfedezésén és a 20 év alatt megoldott Lego-feladványon alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:53:49.352Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "bc8fe79b8420db00",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-   "publishedAt": "2026-12-21T17:22:16.000Z",
-   "originalTitle": "Coinbase customers’ identity verification data was exposed in a data breach",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "729c16a524335252",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T17:08:00.000Z",
-   "originalTitle": "FISA Section 702: US-Senat verlängert umstrittenes NSA-Überwachungsgesetz",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "policy",
-    "title": {
-     "en": "US Senate extends controversial NSA surveillance law",
-     "hu": "Az amerikai szenátus meghosszabbítja a vitatott NSA megfigyelési törvényt"
-    },
-    "lede": {
-     "en": "The Senate extended Section 702 of the FISA until June 2027 and ordered the release of a secret court order.",
-     "hu": "A szenátus meghosszabbította a FISA 702-es szakaszát 2027 júniusáig, és kötelezte a titkos bírósági határozat nyilvánosságra hozatalát."
-    },
-    "facts": {
-     "en": [
-      "The US Senate voted to extend Section 702 of the Foreign Intelligence Surveillance Act.",
-      "The extension runs until June 2027.",
-      "The Senate also mandated the publication of a previously secret court order."
-     ],
-     "hu": [
-      "Az amerikai szenátus szavazott a FISA 702-es szakaszának meghosszabbításáról.",
-      "A meghosszabbítás 2027 júniusáig tart.",
-      "A szenátus kötelezte a korábban titkos bírósági határozat közzétételét."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Senate extends Section 702 to June 2027, keeping bulk foreign communications collection alive.",
-      "Law remains controversial due to privacy concerns and foreign government criticism.",
-      "Release of the secret court order aims to increase transparency of the surveillance program."
-     ],
-     "hu": [
-      "A szenátus 2027 júniusáig meghosszabbítja a 702-es szakaszt, fenntartva a tömeges külföldi kommunikációgyűjtést.",
-      "A törvény továbbra is vitatott a magánszféra védelme és a külföldi kormányok kritikája miatt.",
-      "A titkos bírósági határozat közzététele a megfigyelési program átláthatóságát hivatott javítani."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry / Users",
-       "hu": "Tech ipar / Felhasználók"
-      },
-      "text": {
-       "en": "Companies providing communication services must continue to comply with Section 702 data requests, affecting data handling practices.",
-       "hu": "A kommunikációs szolgáltatókat továbbra is kötelezi a 702-es szakasz adatlekéréseinek teljesítése, ami befolyásolja adatkezelési folyamataikat."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Privacy & Civil liberties",
-       "hu": "Adatvédelem és polgári szabadságok"
-      },
-      "text": {
-       "en": "Extended surveillance may increase public concern and legal challenges over privacy rights.",
-       "hu": "A megfigyelés meghosszabbítása valószínűleg fokozza a nyilvános aggodalmakat és jogi kihívásokat az adatvédelmi jogok tekintetében."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "International relations",
-       "hu": "Nemzetközi kapcsolatok"
-      },
-      "text": {
-       "en": "Foreign governments may view the extension as hostile, potentially straining diplomatic ties.",
-       "hu": "A külföldi kormányok ellenségesnek értékelhetik a meghosszabbítást, ami feszültséget okozhat a diplomáciai kapcsolatokban."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Legislative oversight",
-       "hu": "Törvényhozói felügyelet"
-      },
-      "text": {
-       "en": "Publishing the secret court order could set a precedent for greater oversight of intelligence activities.",
-       "hu": "A titkos bírósági határozat közzététele precedenst teremthet az intelligencia-tevékenységek fokozott felügyelete számára."
-      },
-      "when": "long",
-      "confidence": "likely"
-     }
-    ],
-    "basis": {
-     "en": "Based on the Senate's vote to extend Section 702 and the order to release the secret court order.",
-     "hu": "Az alapján, hogy a szenátus meghosszabbította a 702-es szakaszt és kötelezte a titkos bírósági határozat közzétételét."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:54:16.468Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "8553622f335f575f",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T17:01:00.000Z",
-   "originalTitle": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "bf6d19fc8869745a",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-   "publishedAt": "2026-12-21T16:54:31.000Z",
-   "originalTitle": "We may have spotted a cluster of the Universe's first stars",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "science",
-    "title": {
-     "en": "Possible detection of a cluster of the Universe's first stars",
-     "hu": "Lehetséges felfedezés a világegyetem első csillagainak csoportjáról"
-    },
-    "lede": {
-     "en": "Researchers say new Webb telescope data may show a gas cloud lit by the Universe's first stars.",
-     "hu": "A kutatók azt állítják, hogy a Webb-teleszkóp új adatai egy gázfelhőt mutathatnak, amelyet az univerzum első csillagai világítanak."
-    },
-    "facts": {
-     "en": [
-      "The early Universe consisted mainly of hydrogen, helium, and trace lithium, with virtually no heavier elements.",
-      "The Webb telescope observed a distant gas cloud rich in hydrogen and helium but lacking heavier elements.",
-      "The cloud emits intense ultraviolet radiation, matching expectations for illumination by the first stars."
-     ],
-     "hu": [
-      "A korai univerzum főként hidrogént, héliumot és nyomokban lítiumot tartalmazott, szinte semmilyen nehezebb elem nem volt jelen.",
-      "A Webb-teleszkóp egy távoli gázfelhőt észlelt, amely gazdag hidrogénben és héliumban, de nem tartalmaz nehezebb elemeket.",
-      "A felhő intenzív ultraibolya sugárzást bocsát ki, ami összhangban van az első csillagok által termelt sugárzással."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Early universe composition lacked heavy elements, making first‑star formation hard to study.",
-      "Webb data shows a distant gas cloud with only hydrogen and helium.",
-      "Its UV emission suggests illumination by the Universe's first stars."
-     ],
-     "hu": [
-      "A korai univerzum nehéz elemek nélküli összetétele megnehezítette az első csillagok tanulmányozását.",
-      "A Webb adatai egy távoli gázfelhőt mutatnak, amely csak hidrogént és héliumot tartalmaz.",
-      "Az ultraibolya sugárzása arra utal, hogy az első csillagok világítják."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Science",
-       "hu": "Tudomány"
-      },
-      "text": {
-       "en": "If confirmed, the observation provides direct empirical evidence of Population III star environments, refining models of early star formation.",
-       "hu": "Ha megerősítik, a megfigyelés közvetlen empirikus bizonyítékot nyújt a III. generációs csillagok környezetéről, finomítva a korai csillagképződés modelleit."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Cosmology",
-       "hu": "Kozmológia"
-      },
-      "text": {
-       "en": "Understanding the first stars' radiation helps constrain reionization timelines and the evolution of early galaxies.",
-       "hu": "Az első csillagok sugárzásának megismerése segít meghatározni a reionizáció idővonalát és a korai galaxisok fejlődését."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Technology / Telescope use",
-       "hu": "Technológia / Teleszkóp használat"
-      },
-      "text": {
-       "en": "Success of Webb in detecting such faint, primordial signals validates its design for future deep‑field observations.",
-       "hu": "A Webb sikeres felfedezése ilyen gyenge, ősi jelekre igazolja a tervezését a jövőbeni mélymező megfigyelésekhez."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Education & public interest",
-       "hu": "Oktatás és közérdeklődés"
-      },
-      "text": {
-       "en": "News of spotting the Universe's first stars can boost public fascination with astronomy and support for space research.",
-       "hu": "Az első csillagok felfedezéséről szóló hír növelheti a közönség érdeklődését a csillagászat iránt és erősítheti a űrkutatás támogatását."
-      },
-      "when": "short",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of Webb telescope observations and the inferred properties of the gas cloud.",
-     "hu": "Az cikkben leírt Webb-teleszkóp megfigyeléseken és a gázfelhő feltételezett tulajdonságain alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:54:43.734Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "14d4bf7a8436fc66",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/tests/Flexibler-Monitor-fuer-jeden-Raum-LG-StanbyME-2-im-Test-11543217.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "publishedAt": "2026-12-21T16:30:00.000Z",
-   "originalTitle": "heise+ | Flexibler Monitor für jeden Raum: LG StanbyME 2 im Test",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "d114c7afae337116",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-   "publishedAt": "2026-12-21T16:23:31.000Z",
-   "originalTitle": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "security",
-    "title": {
-     "en": "Dutch prosecutors allege ShinyHunters member hired hitman for Google researcher",
-     "hu": "Hollandiai ügyészség szerint a ShinyHunters tagja bérgyilkosra bízta a Google kutatót"
-    },
-    "lede": {
-     "en": "Dutch prosecutors say a ShinyHunters hacker paid someone to kill Google researcher Austin Larsen.",
-     "hu": "A hollandiai ügyészség szerint egy ShinyHunters hacker pénzt fizetett a Google kutató, Austin Larsen meggyilkoltatásáért."
-    },
-    "facts": {
-     "en": [
-      "Dutch prosecutors filed court documents on Monday.",
-      "The documents allege a member of the ShinyHunters cybercrime group paid a hit.",
-      "The target was Austin Larsen, a Google researcher who investigated the group."
-     ],
-     "hu": [
-      "A hollandiai ügyészség hétfőn bírósági iratokat nyújtott be.",
-      "Az iratok szerint a ShinyHunters csoport egy tagja bérgyilkost fizetett.",
-      "A célpont Austin Larsen, a Google kutató, aki a csoportot vizsgálta."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Prosecutors in the Netherlands claim a ShinyHunters member hired a killer.",
-      "The alleged victim is Google researcher Austin Larsen, known for studying the group.",
-      "If proven, the case links cybercrime to violent crime."
-     ],
-     "hu": [
-      "A hollandiai ügyészség szerint egy ShinyHunters tagja gyilkost bízott meg.",
-      "A célpont Austin Larsen, a Google kutató, aki a csoportot tanulmányozta.",
-      "Ha bebizonyosodik, a ügy a kibertámadást erőszakos bűncselekménnyel köti össze."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Security",
-       "hu": "Biztonság"
-      },
-      "text": {
-       "en": "The allegation shows cybercrime groups may resort to physical violence, raising threat levels for security researchers.",
-       "hu": "Az állítás azt mutatja, hogy a kibertámadó csoportok fizikai erőszakhoz is folyamodhatnak, növelve a biztonsági kutatók kockázatát."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Companies may increase protection for staff investigating criminal groups, adding costs and procedural changes.",
-       "hu": "A cégek valószínűleg fokozzák a kutatóik védelmét, ami többletköltségeket és új eljárásokat jelent."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Legal / Policy",
-       "hu": "Jogi / Szabályozás"
-      },
-      "text": {
-       "en": "The case could prompt stricter laws against cybercrime groups that threaten physical harm.",
-       "hu": "Az ügy szigorúbb jogszabályokhoz vezethet a fizikai erőszakot is alkalmazó kibercsoportok ellen."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the prosecutor's court filing described in the article.",
-     "hu": "Az cikkben leírt ügyészeti bírósági beadvány alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:55:10.470Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "338676a60bddf508",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_mobilos-szamitogepes-jatekok-karacsonyra-ajanlo",
-   "publishedAt": "2026-12-21T16:11:17.000Z",
-   "originalTitle": "5+5 játék PC-re és mobilra, aminek mindenki örülne karácsonykor",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "software",
-    "title": {
-     "en": "Top PC and mobile games to gift this Christmas",
-     "hu": "Ajándékozható PC‑ és mobiljátékok karácsonyra"
-    },
-    "lede": {
-     "en": "HVG Tech lists several excellent PC and mobile games that can be bought digitally as gifts for all ages.",
-     "hu": "A HVG Tech néhány kitűnő PC‑ és mobiljátékot ajánl digitális ajándékként minden korosztálynak."
-    },
-    "facts": {
-     "en": [
-      "The article presents a selection of PC and mobile games.",
-      "All listed games are available for digital purchase at short notice.",
-      "The recommendations target both children and adults."
-     ],
-     "hu": [
-      "A cikk PC‑ és mobiljátékok válogatott listáját mutatja be.",
-      "Az összes játék digitálisan, akár az utolsó pillanatban is megvásárolható.",
-      "A javaslatok kicsiknek és nagyoknak egyaránt szólnak."
-     ]
-    },
-    "brief": {
-     "en": [
-      "HVG Tech curates a short list of PC and mobile games suitable as gifts.",
-      "All titles can be bought instantly online, avoiding physical shipping.",
-      "The picks aim to please both younger and older gamers."
-     ],
-     "hu": [
-      "A HVG Tech összeállít egy rövid listát ajándékozható PC‑ és mobiljátékokról.",
-      "Minden játék digitálisan, azonnal megvásárolható, így nincs szállítási késedelem.",
-      "A választás kicsiknek és nagyoknak egyaránt szól."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Consumers / Users",
-       "hu": "Fogyasztók / Felhasználók"
-      },
-      "text": {
-       "en": "Easier digital purchase may increase spontaneous game gifting during the holidays.",
-       "hu": "A digitális vásárlás egyszerűsége növelheti a spontán játékajándékozást az ünnepek alatt."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Game retailers",
-       "hu": "Játékkereskedők"
-      },
-      "text": {
-       "en": "Highlighting specific titles could boost short‑term sales for those games.",
-       "hu": "A cikkben említett címek rövid távon növelhetik az eladásaikat."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Digital distribution platforms",
-       "hu": "Digitális terjesztő platformok"
-      },
-      "text": {
-       "en": "Increased holiday traffic may improve platform visibility and future user retention.",
-       "hu": "Az ünnepi forgalom növekedése javíthatja a platformok láthatóságát és a felhasználók megtartását."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Gaming industry",
-       "hu": "Játékipar"
-      },
-      "text": {
-       "en": "Seasonal promotion of digital games reinforces the shift away from physical media.",
-       "hu": "A digitális játékok szezonális népszerűsítése erősíti a fizikai médiától való elmozdulást."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of a curated list of instantly purchasable PC and mobile games for holiday gifting.",
-     "hu": "Az alapján, hogy a cikk PC‑ és mobiljátékok válogatott, azonnal megvásárolható listáját mutatja be ajándékként."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:58:50.159Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "c0405f53111b8150",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T16:07:00.000Z",
-   "originalTitle": "EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "9048fe2259c959e7",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_openai-chatgpt-videos-mod-uj-modellek-ai",
-   "publishedAt": "2026-12-21T16:03:00.000Z",
-   "originalTitle": "Videóchat jött a ChatGPT-be",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "ee0685292528776b",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-   "publishedAt": "2026-12-21T16:00:33.000Z",
-   "originalTitle": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "28a1b3b04d77c4a9",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-21T15:54:41.000Z",
-   "originalTitle": "China vows measures against US laws to restrict AI chip exports",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "chips",
-    "title": {
-     "en": "China pledges action against US AI chip export bans",
-     "hu": "Kína intézkedéseket ígér az USA AI chip exporttiltása ellen"
-    },
-    "lede": {
-     "en": "China said it will take steps to counter US laws limiting AI chip exports.",
-     "hu": "Kína bejelentette, hogy lépéseket tesz az USA AI chip exportkorlátozó jogszabályai ellen."
-    },
-    "facts": {
-     "en": [
-      "China vowed to implement measures against US restrictions on AI chip exports.",
-      "The statement follows a US congressional hearing where Nvidia CEO Jensen Huang was questioned about chip smuggling to China."
-     ],
-     "hu": [
-      "Kína intézkedéseket ígért az USA AI chip exportkorlátozásaival szemben.",
-      "Ez a megjegyzés egy amerikai kongresszusi meghallgatás után hangzott el, ahol a Nvidia vezérigazgatóját, Jensen Huangot a chipcsempészésről kérdezték."
-     ]
-    },
-    "brief": {
-     "en": [
-      "China announces counter‑measures to US AI chip export bans.",
-      "US lawmakers recently interrogated Nvidia’s CEO about chips reaching China.",
-      "The move signals rising tension in the global AI hardware supply chain."
-     ],
-     "hu": [
-      "Kína ellencsapásokat ígér az USA AI chip exporttiltásaira.",
-      "Az amerikai kongresszus nemrég a Nvidia vezérigazgatóját kérdezte a chipcsempészésről.",
-      "A lépés fokozott feszültséget jelez az AI hardver globális ellátási láncában."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "US chip export limits may disrupt supply for Chinese AI firms, prompting local alternatives and reshaping market dynamics.",
-       "hu": "Az USA chip exportkorlátozásai megzavarhatják a kínai AI vállalatok ellátását, ami helyi alternatívákra és a piaci dinamika átalakulására késztetheti az ipart."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Global rules",
-       "hu": "Globális szabályozás"
-      },
-      "text": {
-       "en": "China’s pledge could lead to reciprocal export controls, intensifying a technology‑centric trade conflict.",
-       "hu": "Kína ígérete viszonzó exportkorlátozásokhoz vezethet, fokozva a technológiai központú kereskedelmi konfliktust."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Uncertainty around AI chip availability may affect investor sentiment in semiconductor stocks worldwide.",
-       "hu": "Az AI chip elérhetőségével kapcsolatos bizonytalanság befolyásolhatja a befektetői hangulatot a globális félvezető részvényekben."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "Delays in chip shipments could slow AI product roll‑outs in China, impacting end‑user services.",
-       "hu": "A chip szállítási késedelmek lassíthatják az AI termékek bevezetését Kínában, ezáltal érintve a felhasználói szolgáltatásokat."
-      },
-      "when": "months",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article stating China's vow and the context of the US congressional hearing of Nvidia's CEO.",
-     "hu": "Az alapján, hogy a cikk Kína ígéretéről és a Nvidia vezérigazgatójának amerikai meghallgatásáról számolt be."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:55:37.646Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "14037d4f30c9715f",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T15:54:00.000Z",
-   "originalTitle": "Generalsanierung zeigt Wirkung – doch Netz bleibt überlastet",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "4b2d3154d425f1fd",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T15:50:00.000Z",
-   "originalTitle": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "d9f21a865c4b3c6a",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-   "publishedAt": "2026-12-21T15:45:26.000Z",
-   "originalTitle": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Xbox Elite 3 leaks show swappable faceplates",
-     "hu": "Xbox Elite 3 szivárogtatások mutatják a cserélhető hátsó burkolatokat"
-    },
-    "lede": {
-     "en": "New leaks reveal that Microsoft's upcoming Xbox Elite 3 controller will feature interchangeable faceplates.",
-     "hu": "Új szivárogtatások szerint a Microsoft Xbox Elite 3 kontroller cserélhető hátsó burkolatot kap."
-    },
-    "facts": {
-     "en": [
-      "Three renders of the Elite 3 were shared with Windows Central by sources claiming they are unauthorized.",
-      "The images display a translucent green 25th‑anniversary design and themes inspired by Fable and Halo.",
-      "Earlier Reddit leaks suggested swappable faceplates based on code from the Xbox Design Lab site.",
-      "Additional color options mentioned include green, orange, blue, pink, purple and more than a dozen others."
-     ],
-     "hu": [
-      "Három renderkép került megosztásra a Windows Centralnek, állítólag jogosulatlan források által.",
-      "A képeken látható egy áttetsző zöld, a 25. évfordulóra készült változat, valamint a Fable és a Halo játékok ihlette dizájnok.",
-      "Korábbi Reddit‑szivárogtatások a Xbox Design Lab forráskódjából származó cserélhető hátsó burkolatot mutattak be.",
-      "További színopciók: zöld, narancs, kék, rózsaszín, lila és több mint tucat más."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Leaks show the Xbox Elite 3 will have interchangeable faceplates.",
-      "Designs include anniversary, Fable and Halo themes plus many colors.",
-      "Customization details stem from leaked renders and earlier code findings."
-     ],
-     "hu": [
-      "A szivárogtatások szerint az Xbox Elite 3 cserélhető hátsó burkolattal rendelkezik.",
-      "A dizájnok között van az évfordulós, a Fable és a Halo témák, valamint számos szín.",
-      "A testreszabási információk a szivárogtatott renderekből és korábbi kódelemzésekből származnak."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "The ability to swap faceplates lets players personalize their controller, likely increasing appeal and willingness to pay a premium.",
-       "hu": "A cserélhető burkolat lehetővé teszi a felhasználók számára a személyre szabást, ami valószínűleg növeli a termék vonzerejét és a prémium ár elfogadását."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Microsoft's focus on modular aesthetics may push competitors to offer similar customization options in future controllers.",
-       "hu": "A Microsoft a moduláris megjelenésre helyezett hangsúlya valószínűleg arra ösztönzi a versenytársakat, hogy szintén testreszabható kontroller megoldásokat fejlesszenek."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Customizable accessories could create a new revenue stream through sale of additional faceplates.",
-       "hu": "A testreszabható kiegészítők új bevételi forrást jelenthetnek a különféle hátsó burkolatok értékesítésével."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Environment",
-       "hu": "Környezet"
-      },
-      "text": {
-       "en": "If users replace only faceplates instead of buying new controllers, waste may be reduced, though production of extra parts could offset gains.",
-       "hu": "Ha a felhasználók csak a burkolatot cserélik, nem vásárolnak új kontrollert, kevesebb hulladék keletkezhet, bár a többlet alkatrészek gyártása ellensúlyozhatja ezt."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Analysis based on the leaked render images and earlier Reddit/code disclosures described in the article.",
-     "hu": "Az elemzés a szivárogtatott renderképeken és a korábbi Reddit/kódbeli leleplezéseken alapul, ahogy a cikk leírja."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:56:04.977Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "2186b3e372e98bb5",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-   "publishedAt": "2026-12-21T15:42:24.000Z",
-   "originalTitle": "The AirPods Max 2 are still down to their lowest price",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "7958ac8e0aee6abe",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T15:35:00.000Z",
-   "originalTitle": "VW-Tarifrunde eskaliert: IG Metall droht mit Warnstreiks nach Jahreswechsel",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "e12893b31bb3efb5",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-   "publishedAt": "2026-12-21T15:19:10.000Z",
-   "originalTitle": "This off-road Aston Martin is Fernando Alonso’s new race car",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "42afaf337bd58661",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testbericht/ultrahuman-ring-pro-im-test-smart-ring-mit-zwei-wochen-akkulaufzeit/r9hb1yg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T15:15:00.000Z",
-   "originalTitle": "Ultrahuman Ring Pro im Test: Smart Ring mit zwei Wochen Akkulaufzeit",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "45cb0491cd1e70ac",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_spacexai-grok-ai-fogadas-tanacsok-fuggoseg-ongyilkossag-tanacsok-exc",
-   "publishedAt": "2026-12-21T15:03:00.000Z",
-   "originalTitle": "Öngyilkos lett egy férfi, miután a Grok szerencsejáték-függővé tette, és részletesen megírta neki, hogyan ölheti meg magát",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
-  },
-  {
-   "id": "45510f9293029d43",
-   "sourceId": "ieee",
-   "url": "https://spectrum.ieee.org/chinese-memory-industry",
-   "publishedAt": "2026-12-21T15:00:02.000Z",
-   "originalTitle": "China’s Memory-Chip Makers Will Take on the World in 2027",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "chips",
-    "title": {
-     "en": "Chinese Memory Makers Poised to Challenge Global Leaders in 2027",
-     "hu": "Kínai memória gyártók a 2027-es globális versenyben"
-    },
-    "lede": {
-     "en": "Chinese firms CXMT and YMTC are set to capture significant shares of DRAM and NAND markets by 2027.",
-     "hu": "A CXMT és YMTC kínai cégek 2027-re jelentős részesedést szereznek a DRAM és NAND piacokon."
-    },
-    "facts": {
-     "en": [
-      "CXMT reached 10% of global DRAM revenue by Q2 2026.",
-      "YMTC ships 14% of worldwide NAND flash by bits.",
-      "Both companies rely on older DUV lithography, not EUV machines.",
-      "China plans to expand DRAM, HBM and become the largest NAND supplier by end‑2027."
-     ],
-     "hu": [
-      "A CXMT 2026 második negyedévében a globális DRAM bevétel 10%-át adta.",
-      "Az YMTC a NAND flash bitjeinek 14%-át szállítja világszerte.",
-      "Mindkét vállalat régebbi DUV litográfiát használ, EUV‑t nem.",
-      "Kína 2027-re bővíteni akarja a DRAM‑ot, HBM‑et, és a legnagyobb NAND‑szállítóvá válik."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Chinese memory firms now hold double‑digit shares of DRAM and NAND markets.",
-      "Government funding and legacy Qimonda patents helped them grow despite export bans.",
-      "By 2027 they aim to expand DRAM, HBM and become the top NAND supplier."
-     ],
-     "hu": [
-      "A kínai memória cégek már kétjegyű piaci részesedést érnek el DRAM‑ban és NAND‑ban.",
-      "Állami támogatás és a Qimonda örökség segítette a növekedést az exporttilalmak ellenére.",
-      "2027‑re bővíteni kívánják a DRAM‑ot, HBM‑et, és a legnagyobb NAND‑szállítóvá válnak."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Increased Chinese DRAM and NAND capacity will intensify competition for Samsung, SK Hynix and Micron, potentially pressuring prices and margins.",
-       "hu": "A kínai DRAM‑ és NAND‑kapacitás növekedése fokozza a versenyt a Samsung, SK Hynix és Micron ellen, ami árcsökkenést és kisebb haszonkulcsot eredményezhet."
-      },
-      "when": "months",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "AI hardware ecosystem",
-       "hu": "AI hardver ökoszisztéma"
-      },
-      "text": {
-       "en": "If CXMT scales HBM production, AI data‑center chips may find cheaper memory sources, aiding AI model deployment.",
-       "hu": "Ha a CXMT növeli a HBM gyártást, az AI adatközponti chipek olcsóbb memóriát kapnak, ami segíti az AI modellek bevezetését."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Global trade & security",
-       "hu": "Globális kereskedelem és biztonság"
-      },
-      "text": {
-       "en": "China’s reliance on DUV lithography sidesteps EUV export controls, prompting allies to consider tighter restrictions on older equipment.",
-       "hu": "Kína a DUV litográfiára támaszkodva megkerüli az EUV exportkorlátozásokat, ami arra késztetheti a szövetségeseket, hogy szigorúbb szabályokat vezessenek be a régebbi berendezésekre."
-      },
-      "when": "long",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Government‑backed growth of Chinese memory firms could shift global supply chains, affecting investment flows into US and South Korean fabs.",
-       "hu": "Az állami támogatású kínai memória vállalatok növekedése átrendezheti a globális ellátási láncokat, befolyásolva a befektetéseket az amerikai és dél‑koreai gyárakba."
-      },
-      "when": "months",
-      "confidence": "likely"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s data on market shares, government investment, technology used and 2027 forecasts.",
-     "hu": "Az cikkben szereplő piaci részesedés, állami befektetés, technológiai háttér és 2027‑es előrejelzések alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-21T17:56:32.696Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "6f66ab28bc635518",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "publishedAt": "2026-12-21T15:00:00.000Z",
-   "originalTitle": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-21T17:53:45.250Z"
   }
  ]
 }
