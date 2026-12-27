@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T00:43:29.988Z",
+ "generatedAt": "2026-12-27T14:31:03.344Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 9
+    "new": 8
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 7
+    "new": 9
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 5
+    "new": 4
    }
   },
   {
@@ -151,8 +151,9 @@
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
    "health": {
-    "ok": false,
-    "error": "HTTP 403"
+    "ok": true,
+    "items": 4,
+    "new": 4
    }
   },
   {
@@ -172,6 +173,986 @@
   }
  ],
  "items": [
+  {
+   "id": "13d5df0d2b2fd9f5",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T14:15:00.000Z",
+   "originalTitle": "40C3: Datenschutz könnte unter den Omnibus geraten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "C3 speaker warns data rights may be sidelined",
+     "hu": "A C3 előadó szerint az adatvédelmi jogok háttérbe szorulhatnak"
+    },
+    "lede": {
+     "en": "At the Chaos Communication Congress, privacy activist Max Schrems warned that data protection could be pushed into omnibus bills.",
+     "hu": "A Chaos Communication Congressen Max Schrems adatvédelmi aktivista azt figyelmeztette, hogy az adatvédelmi jogok háttérbe szorulhatnak az omnibusz törvényekben."
+    },
+    "facts": {
+     "en": [
+      "Max Schrems spoke at the Chaos Communication Congress.",
+      "He warned that privacy rights might be eroded silently.",
+      "The warning referred to the risk of bundling data‑protection changes into omnibus legislation."
+     ],
+     "hu": [
+      "Max Schrems a Chaos Communication Congressen szólalt meg.",
+      "Figyelmeztetett, hogy az adatvédelmi jogok csendben romolhatnak.",
+      "A figyelmeztetés az adatvédelmi változások omnibusz törvénybe csomagolásának kockázatára irányult."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Privacy activist Max Schrems addressed the C3 conference.",
+      "He warned that data‑protection rules could be diluted in omnibus bills.",
+      "If ignored, this could weaken EU privacy safeguards."
+     ],
+     "hu": [
+      "Max Schrems adatvédelmi aktivista a C3 konferencián szólalt meg.",
+      "Figyelmeztetett, hogy az adatvédelmi szabályok elveszhetnek az omnibusz törvényekben.",
+      "Ha nem veszik komolyan, ez gyengítheti az EU adatvédelmi védelmét."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Policy / Regulators",
+       "hu": "Szabályozás / Hatóságok"
+      },
+      "text": {
+       "en": "Legislators may face pressure to include privacy changes in large omnibus packages, making scrutiny harder.",
+       "hu": "A törvényhozók nyomásra számíthatnak, hogy adatvédelmi módosításokat nagy omnibusz csomagokba helyezzenek, ami nehezíti az ellenőrzést."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Businesses / Compliance",
+       "hu": "Vállalkozások / Megfelelés"
+      },
+      "text": {
+       "en": "Companies could encounter sudden regulatory shifts, increasing compliance costs and legal uncertainty.",
+       "hu": "A vállalkozások hirtelen szabályozási változásokkal szembesülhetnek, ami növeli a megfelelési költségeket és a jogi bizonytalanságot."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users / Privacy",
+       "hu": "Felhasználók / Adatvédelem"
+      },
+      "text": {
+       "en": "Weaker privacy safeguards may reduce individuals' control over personal data, affecting trust in digital services.",
+       "hu": "A gyengébb adatvédelmi garanciák csökkenthetik a felhasználók személyes adataik feletti ellenőrzését, ami alááshatja a digitális szolgáltatásokba vetett bizalmat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on Schrems' warning at the Chaos Communication Congress about privacy rights being hidden in omnibus legislation.",
+     "hu": "Schrems a Chaos Communication Congressen tett figyelmeztetésén alapul, miszerint az adatvédelmi jogok az omnibusz törvényekben háttérbe szorulhatnak."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:31:07.748Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "7c3859b2ebca341d",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "publishedAt": "2026-12-27T14:00:00.000Z",
+   "originalTitle": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Yoto Mini becomes my toddler's favorite gadget",
+     "hu": "A Yoto Mini lett a kisgyermekem kedvenc eszköze"
+    },
+    "lede": {
+     "en": "The new Yoto Mini music player, launched in late September for $109.99, is used daily by the reviewer’s three‑year‑old.",
+     "hu": "Az új Yoto Mini zenelejátszó, szeptemberben megjelenő, 109,99 dolláros áron, napi szinten használja a tesztelő hároméves gyermeke."
+    },
+    "facts": {
+     "en": [
+      "The latest Yoto Mini launched in late September.",
+      "It retails for $109.99.",
+      "A three‑year‑old uses it almost daily.",
+      "The player uses removable cards and supports Bluetooth and Wi‑Fi."
+     ],
+     "hu": [
+      "Az új Yoto Mini szeptemberben jelent meg.",
+      "Ára 109,99 dollár.",
+      "Egy hároméves gyerek szinte naponta használja.",
+      "A készülék kártyákkal működik, Bluetooth‑t és Wi‑Fi‑t is támogat."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Yoto Mini launched in September at $109.99.",
+      "A toddler uses it daily, loving the card system.",
+      "Device combines physical media feel with Bluetooth/Wi‑Fi connectivity."
+     ],
+     "hu": [
+      "A Yoto Mini szeptemberben jelent meg 109,99 dolláros áron.",
+      "Egy kisgyerek napi rendszerességgel használja, kedveli a kártyákat.",
+      "A készülék fizikai médiát ötvöz Bluetooth‑tal és Wi‑Fi‑vel."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Kids' media consumption",
+       "hu": "Gyermekek médiafogyasztása"
+      },
+      "text": {
+       "en": "The tactile card system encourages active engagement, likely increasing time spent with audio content among young children.",
+       "hu": "A kézzel kezelhető kártyák aktívabb részvételt serkentik, így valószínűleg több időt töltenek a gyerekek hanganyagokkal."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Market for kid‑friendly audio devices",
+       "hu": "Gyerekbarát audioeszközök piaca"
+      },
+      "text": {
+       "en": "Positive hands‑on feedback may boost demand for similar physical‑media‑based players.",
+       "hu": "A pozitív teszt növelheti a hasonló fizikai médiát használó eszközök keresletét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Parental control solutions",
+       "hu": "Szülői felügyeleti megoldások"
+      },
+      "text": {
+       "en": "Bluetooth/Wi‑Fi connectivity allows remote content management, supporting broader adoption of controlled audio ecosystems.",
+       "hu": "A Bluetooth‑ és Wi‑Fi‑kapcsolat távoli tartalomkezelést tesz lehetővé, ami a felügyelt audio ökoszisztémák elterjedését segítheti."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Physical media revival",
+       "hu": "Fizikai média újjáéledése"
+      },
+      "text": {
+       "en": "Success of card‑based playback could inspire other manufacturers to reintroduce tangible media formats.",
+       "hu": "A kártyás lejátszás sikere más gyártókat is ösztönözhet a kézzelfogható médiaformák újbóli bevezetésére."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of launch date, price, usage by a three‑year‑old, and device features.",
+     "hu": "Az cikkben szereplő megjelenési idő, ár, hároméves gyerek használata és a készülék funkciói alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:31:34.633Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "6b37abcb40c81dcf",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T12:57:00.000Z",
+   "originalTitle": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Nvidia CEO Rejects Formal Succession Plan",
+     "hu": "Az Nvidia vezérigazgatója elutasítja a formális utódlási tervet"
+    },
+    "lede": {
+     "en": "Nvidia's Jensen Huang says he will not set a clear succession plan.",
+     "hu": "Jensen Huang, az Nvidia vezérigazgatója, nem akar egyértelmű utódlási szabályt."
+    },
+    "facts": {
+     "en": [
+      "A crisis team will continue Nvidia operations if Jensen Huang becomes unavailable.",
+      "Jensen Huang refuses to establish a clear succession arrangement."
+     ],
+     "hu": [
+      "Egy kríziscsapat fogja irányítani az Nvidia-t, ha Jensen Huang kiesik.",
+      "Jensen Huang nem akar egyértelmű utódlási szabályt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Nvidia prepares a crisis team for potential CEO absence.",
+      "CEO Jensen Huang declines to define a formal successor.",
+      "The move leaves leadership continuity uncertain."
+     ],
+     "hu": [
+      "Az Nvidia kríziscsapatot állított fel a vezérigazgató esetleges hiányára.",
+      "Jensen Huang nem akar hivatalos utódlási tervet.",
+      "Ez bizonytalanságot okoz a vezetés folytonosságában."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Unclear succession may affect investor confidence in Nvidia and could influence market stability for AI hardware suppliers.",
+       "hu": "Az egyértelmű utódlás hiánya befolyásolhatja a befektetői bizalmat az Nvidia iránt, és hatással lehet az AI hardvergyártók piaci stabilitására."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Company governance",
+       "hu": "Vállalati irányítás"
+      },
+      "text": {
+       "en": "Relying on an ad‑hoc crisis team may delay decision‑making during emergencies.",
+       "hu": "Az ad‑hoc kríziscsapatra való támaszkodás késleltetheti a sürgős döntéseket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Employees",
+       "hu": "Alkalmazottak"
+      },
+      "text": {
+       "en": "Staff may feel uncertainty about future leadership, affecting morale and retention.",
+       "hu": "Az alkalmazottak bizonytalannak érezhetik a jövőbeli vezetést, ami a morálra és a megtartásra hat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory scrutiny",
+       "hu": "Szabályozói felügyelet"
+      },
+      "text": {
+       "en": "Regulators could question Nvidia's governance practices, potentially prompting oversight.",
+       "hu": "A szabályozók megkérdőjelezhetik az Nvidia irányítási gyakorlatát, ami fokozott felügyelethez vezethet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating a crisis team will run Nvidia if Huang is absent and his refusal of a clear succession plan.",
+     "hu": "Az alapján, hogy a cikk szerint kríziscsapat fogja vezetni az Nvidia‑t Huang hiányában, és ő elutasítja a világos utódlási szabályt."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:35:07.676Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "6f3e38bae2047404",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/27/tobb-mint-2000-brit-utasszallito-gps-rendszerebe-tortek-be-az-oroszok-egy-ev-alatt",
+   "publishedAt": "2026-12-27T12:41:04.000Z",
+   "originalTitle": "Több mint 2000 brit utasszállító GPS-rendszerébe törtek be az oroszok egy év alatt, a magyar légtérben is volt ilyen incidens",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Over 2,000 British passenger aircraft GPS systems hacked in a year",
+     "hu": "Több mint 2000 brit utasszállító GPS-rendszerét feltörték egy év alatt"
+    },
+    "lede": {
+     "en": "Russian actors breached the GPS navigation of more than 2,000 British passenger planes, with a similar incident reported over Hungary.",
+     "hu": "Az oroszok több mint 2000 brit utasszállító GPS-rendszerét feltörték, Magyarország felett is történt hasonló eset."
+    },
+    "facts": {
+     "en": [
+      "More than 2,000 British passenger aircraft had their GPS systems compromised within a year.",
+      "An incident of GPS intrusion was also recorded in Hungarian airspace.",
+      "Pilots are trained to manage flights without GPS, but the situation carries significant risk."
+     ],
+     "hu": [
+      "Több mint 2000 brit utasszállító GPS-rendszerét feltörték egy év alatt.",
+      "Magyar légtérben is történt hasonló GPS-behatolás.",
+      "A pilóták képzettek GPS nélküli navigációra, de ez nagy kockázattal jár."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Russian hackers breached GPS on 2,000+ British passenger planes in a year.",
+      "A comparable GPS intrusion occurred over Hungary.",
+      "Pilots can fly without GPS, yet the risk to safety remains high."
+     ],
+     "hu": [
+      "Az oroszok egy év alatt több mint 2000 brit utasszállító GPS-rendszerét feltörték.",
+      "Magyar légtérben is volt hasonló GPS-behatolás.",
+      "A pilóták GPS nélkül is képesek repülni, de a kockázat jelentős."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Aviation security",
+       "hu": "Légi közlekedés biztonsága"
+      },
+      "text": {
+       "en": "Frequent GPS breaches highlight vulnerabilities in aircraft navigation, prompting airlines to reinforce cyber‑defences.",
+       "hu": "A GPS-behatolások gyakorisága a repülőgépek navigációs sebezhetőségét mutatja, ezért a légitársaságok erősebb kibervédelmet fognak bevezetni."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Regulators / Policy",
+       "hu": "Szabályozók / Politika"
+      },
+      "text": {
+       "en": "Aviation authorities may tighten certification requirements for navigation system resilience.",
+       "hu": "A légügyi hatóságok szigoríthatják a navigációs rendszerek ellenálló képességére vonatkozó tanúsítási követelményeket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Pilot training",
+       "hu": "Pilótaképzés"
+      },
+      "text": {
+       "en": "Increased emphasis on GPS‑free navigation drills will become standard to mitigate future incidents.",
+       "hu": "A GPS‑mentes navigációs gyakorlatok hangsúlyosabbá válnak a jövőbeni incidensek elleni védelemben."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "International relations",
+       "hu": "Nemzetközi kapcsolatok"
+      },
+      "text": {
+       "en": "Repeated intrusions may fuel diplomatic tensions and lead to coordinated cyber‑defence initiatives among NATO allies.",
+       "hu": "Az ismétlődő behatolások fokozhatják a diplomáciai feszültséget és közös kibervédelmi lépéseket indíthatnak el a NATO szövetségesei."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the reported number of GPS breaches and the mention of pilot training in the article.",
+     "hu": "Az cikkben szereplő GPS‑behatolások számán és a pilóták képzéséről szóló információn alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:32:01.719Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "c3befc0ae6a93917",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/40C3-CCC-Sprecherin-khaleesi-ueber-API-Missbrauch-und-Model-Citizens-11572075.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T12:41:00.000Z",
+   "originalTitle": "40C3: CCC-Sprecherin khaleesi über API-Missbrauch und „Model Citizens“",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "44647d7328dd3851",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+   "publishedAt": "2026-12-27T12:00:00.000Z",
+   "originalTitle": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "XGody Gimbal N8 projector falls short of rivals",
+     "hu": "Az XGody Gimbal N8 projektor elmarad a versenytársaktól"
+    },
+    "lede": {
+     "en": "A review finds the budget XGody Gimbal N8 projector frustrating and no cheaper than better alternatives.",
+     "hu": "Egy teszt szerint a költségvetési XGody Gimbal N8 projektor frusztráló és nem olcsóbb a jobb alternatíváknál."
+    },
+    "facts": {
+     "en": [
+      "The XGody Gimbal N8 is marketed as a budget projector.",
+      "Reviewers describe it as frustrating to use.",
+      "Its price matches that of higher‑quality projectors from Element and Soundcore."
+     ],
+     "hu": [
+      "Az XGody Gimbal N8 projektort költségvetési termékként hirdetik.",
+      "A tesztelők frusztrálónak találják a használatát.",
+      "Az ára megegyezik az Element és Soundcore jobb minőségű modelljeivel."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Budget XGody Gimbal N8 projector reviewed as hard to use.",
+      "It costs as much as higher‑quality alternatives from Element and Soundcore.",
+      "Review suggests consumers can get better performance for the same price."
+     ],
+     "hu": [
+      "Az XGody Gimbal N8 költségvetési projektort nehéz használni.",
+      "Ára megegyezik az Element és Soundcore jobb alternatíváival.",
+      "A teszt szerint a vásárlók ugyanazért az árért jobb teljesítményt kapnak."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Potential buyers may avoid the XGody model, opting for better‑reviewed competitors at the same price.",
+       "hu": "A lehetséges vásárlók elkerülhetik az XGody terméket, és ugyanazért az árért a jobb értékelésű versenytársakat választják."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Market",
+       "hu": "Piac"
+      },
+      "text": {
+       "en": "Sales of XGody's budget projector could decline, while competitors may see modest gains.",
+       "hu": "Az XGody költségvetési projektor eladása csökkenhet, míg a versenytársak mérsékelt növekedést tapasztalhatnak."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The review underscores the importance of user experience over price alone, influencing future product positioning.",
+       "hu": "A teszt rámutat, hogy a felhasználói élmény fontosabb lehet, mint az ár, ami befolyásolhatja a jövőbeni termékpozicionálást."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Wired review stating the projector is frustrating and priced like better alternatives.",
+     "hu": "A Wired teszt alapján, amely szerint a projektor frusztráló és ugyanannyi pénzért jobb alternatívák érhetők el."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:32:28.189Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "13d97235e4463c23",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+   "publishedAt": "2026-12-27T12:00:00.000Z",
+   "originalTitle": "How China’s EVs became an existential threat to the US",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "China’s EV surge seen as existential threat to US auto industry",
+     "hu": "Kína EV hulláma létező fenyegetésként az amerikai autóiparra"
+    },
+    "lede": {
+     "en": "The Verge profiles Michael Dunne, who warns that Chinese electric vehicles now threaten the US market.",
+     "hu": "A Verge Michael Dunnet mutatja be, aki azt állítja, hogy a kínai elektromos autók most veszélyt jelentenek az amerikai piacra."
+    },
+    "facts": {
+     "en": [
+      "Michael Dunne grew up spying on prototype cars with his father, a well‑known automotive journalist.",
+      "He lived in China from 1990, later founded a market‑research firm that was bought by J.D. Power.",
+      "Dunne served as president of GM’s operations in Indonesia before moving to California in 2015.",
+      "The article argues that Chinese EV production now poses an existential threat to the US auto sector."
+     ],
+     "hu": [
+      "Michael Dunne apjával, a híres autós újságíróval prototípusautókat figyelt meg.",
+      "1990‑től Kínában élt, majd piac‑kutató céget alapított, amit a J.D. Power felvásárolt.",
+      "A GM indonéziai részlegének elnöke volt, majd 2015‑ben Kaliforniába költözött.",
+      "A cikk szerint a kínai elektromos autók most létező fenyegetést jelentenek az amerikai autóipar számára."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Michael Dunne, veteran auto‑industry observer, warns of a Chinese EV surge.",
+      "His background spans spying on prototypes, market research, and GM leadership.",
+      "The piece claims Chinese electric cars could undermine US auto manufacturers."
+     ],
+     "hu": [
+      "Michael Dunne, az autóipar veteránja, a kínai EV hullámra figyelmeztet.",
+      "Háttérében prototípusok megfigyelése, piackutatás és GM‑vezetés szerepel.",
+      "A cikk szerint a kínai elektromos autók alááshatják az amerikai autógyártókat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "US auto industry",
+       "hu": "Amerikai autóipar"
+      },
+      "text": {
+       "en": "If Chinese EVs capture market share, US manufacturers may lose sales and face restructuring.",
+       "hu": "Ha a kínai EV-k piaci részesedést szereznek, az amerikai gyártók eladhatják termékeiket és átalakításra kényszerülhetnek."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Reduced US auto sales could impact jobs, supply chains and related stock performance.",
+       "hu": "Az amerikai autóeladások csökkenése hatással lehet a munkahelyekre, az ellátási láncokra és a részvényárfolyamokra."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Dependence on foreign EV technology may raise concerns about supply‑chain resilience and data security.",
+       "hu": "A külföldi EV‑technológiától való függőség aggodalmakat vet fel az ellátási lánc ellenálló képességéről és az adatbiztonságról."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global trade rules",
+       "hu": "Globális kereskedelmi szabályok"
+      },
+      "text": {
+       "en": "US policymakers might consider tariffs or subsidies to protect domestic manufacturers.",
+       "hu": "Az amerikai döntéshozók vámok vagy támogatások bevezetését fontolhatják a hazai gyártók védelme érdekében."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Michael Dunne’s background and his claim about Chinese EVs threatening the US.",
+     "hu": "Az cikk Michael Dunne háttéréről és a kínai EV-k amerikai fenyegetéséről szóló állításáról."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:35:34.961Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "2862895324464453",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T12:00:00.000Z",
+   "originalTitle": "heise-Angebot: Quantenphysik-Webinar: Von Schrödingers Katze bis zum Quantencomputer",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "d9e1b96df4f78162",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+   "publishedAt": "2026-12-27T11:30:00.000Z",
+   "originalTitle": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "b9a0cc640310ce76",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/360/20261227_hvg-eszkozintegracio-ai-digitalis-detox-modern-lakoepuletegyuttes",
+   "publishedAt": "2026-12-27T11:30:00.000Z",
+   "originalTitle": "Ilyen a legmenőbb okosotthon: amikor észre sem vesszük, mi okos benne",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Invisible tech makes smart homes feel effortless",
+     "hu": "Az láthatatlan technika könnyűvé teszi az okosotthonokat"
+    },
+    "lede": {
+     "en": "Smart homes are becoming invisible and easy to use, while demand for tech‑free zones grows.",
+     "hu": "Az okosotthonok egyre láthatatlanabbak és egyszerűen kezelhetők, miközben a technológiamentes terek iránti igény nő."
+    },
+    "facts": {
+     "en": [
+      "Consumers want smart home systems that work without visible devices.",
+      "Operation of these systems is expected to be extremely simple.",
+      "At the same time, spaces without any technology are becoming important."
+     ],
+     "hu": [
+      "A felhasználók a láthatatlan, egyszerűen kezelhető okosotthon‑rendszereket részesítik előnyben.",
+      "Az ilyen rendszerek működését a lehető legegyszerűbbre tervezik.",
+      "Ezzel párhuzamosan a technológiamentes terek iránti igény is erősödik."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Smart home tech is moving toward invisible, user‑friendly designs.",
+      "Manufacturers focus on minimal‑interaction interfaces.",
+      "Consumers also seek areas completely free of digital devices."
+     ],
+     "hu": [
+      "Az okosotthon‑technológia egyre láthatatlanabb és felhasználóbarátabb lesz.",
+      "A gyártók a minimális interakcióra épülő felületekre koncentrálnak.",
+      "A felhasználók egyre több technológiamentes teret igényelnek."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Easier, invisible systems will likely increase adoption of smart home features because they lower the learning curve.",
+       "hu": "Az egyszerű, láthatatlan rendszerek valószínűleg növelik az okosotthon‑funkciók elterjedését, mivel csökkentik a tanulási küszöböt."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Device market",
+       "hu": "Eszközpiac"
+      },
+      "text": {
+       "en": "Manufacturers may shift product lines toward integrated, hidden components, reducing demand for visible gadgets.",
+       "hu": "A gyártók termékpalettájukat a beépített, rejtett komponensek felé mozdíthatják, csökkentve a látható eszközök keresletét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Urban design / Real estate",
+       "hu": "Várostervezés / Ingatlan"
+      },
+      "text": {
+       "en": "Developers might allocate dedicated tech‑free zones in residential projects to meet the growing demand for digital detox spaces.",
+       "hu": "A fejlesztők valószínűleg technológiamentes zónákat terveznek beépített lakóparkokba, hogy kielégítsék a digitális detox iránti növekvő igényt."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulation",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Policymakers could consider guidelines for balancing pervasive smart tech with mandatory tech‑free public areas.",
+       "hu": "A szabályozók esetleg irányelveket dolgozhatnak ki a mindennapi okos technológia és a kötelező technológiai szabad zónák egyensúlyához."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of invisible smart‑home tech and the rise of tech‑free spaces.",
+     "hu": "Az cikkben leírt láthatatlan okosotthon‑technológiára és a technológiamentes terek növekvő jelentőségére alapozva."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:32:55.188Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "7d15ce77023a913e",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/best-air-quality-monitors/",
+   "publishedAt": "2026-12-27T11:05:00.000Z",
+   "originalTitle": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "f526ecedf91185c3",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "originalTitle": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "aa71f5ce938de291",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "originalTitle": "Vibe Printing Is the Future of Manufacturing",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "932651bb3414decb",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261227_fogyokuras-gyogyszer-united-repulogep-uzemmod-japan-foldrenges-openai-veszhelyzet",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "originalTitle": "Ez történt: Engedélyezték a legerősebb fogyókúrás szert",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "45307eda1a1b8504",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T10:42:00.000Z",
+   "originalTitle": "KI schickt immer mehr Menschen zum Giftnotruf",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "0542afac22c42d4f",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+   "publishedAt": "2026-12-27T10:30:00.000Z",
+   "originalTitle": "Climate Change Is Coming for Your Cup of Coffee",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "a099ac1c82b7ec7c",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "publishedAt": "2026-12-27T10:30:00.000Z",
+   "originalTitle": "It’s Official. I’m a Widget Guy Now",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "bb2115f5bc41e7e3",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/27/auto-autoipak-europa-kina-egyesult-allamok-autogyartas",
+   "publishedAt": "2026-12-27T10:15:15.000Z",
+   "originalTitle": "A kínai autók lazán előzik az európaiakat, a közönség tapsol",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Chinese cars outsell European models as buyers cheer",
+     "hu": "A kínai autók előzik az európaiakat, a vásárlók tapsolnak"
+    },
+    "lede": {
+     "en": "Chinese cars are gaining market share in Europe because they are cheaper and well‑equipped.",
+     "hu": "A kínai autók Európában egyre nagyobb piaci részesedést szereznek alacsonyabb áraik és jó felszereltségük miatt."
+    },
+    "facts": {
+     "en": [
+      "Chinese cars are priced lower than comparable European models.",
+      "Extra features on Chinese cars cost less than on European brands.",
+      "Buyers report no safety concerns with the Chinese vehicles."
+     ],
+     "hu": [
+      "A kínai autók ára alacsonyabb, mint a hasonló európai modelleké.",
+      "Az extrák ára is alacsonyabb a kínai márkáknál.",
+      "A vásárlók szerint a biztonság sem jelent problémát."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Chinese manufacturers offer cheaper cars than European brands.",
+      "Low extra‑feature costs make Chinese models attractive.",
+      "Customers feel safety is adequate, boosting sales."
+     ],
+     "hu": [
+      "A kínai gyártók olcsóbb autókat kínálnak, mint az európai márkák.",
+      "Az alacsony extraköltségek vonzóvá teszik a kínai modelleket.",
+      "A vásárlók biztonságosnak tartják, ami növeli az eladásokat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Automotive market",
+       "hu": "Autópiac"
+      },
+      "text": {
+       "en": "European manufacturers may lose sales as price‑sensitive buyers switch to Chinese brands.",
+       "hu": "Az európai autógyártók eladhatják kevesebb autót, mivel az árérzékeny vásárlók a kínai márkákra váltanak."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Supply chains",
+       "hu": "Ellátási láncok"
+      },
+      "text": {
+       "en": "Increased Chinese car sales could shift component sourcing toward Asian suppliers.",
+       "hu": "A kínai autók növekvő eladása áthelyezheti az alkatrészbeszerzést ázsiai szállítók felé."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory environment",
+       "hu": "Szabályozási környezet"
+      },
+      "text": {
+       "en": "EU regulators may tighten safety or emissions standards to protect domestic producers.",
+       "hu": "Az EU szabályozók szigoríthatják a biztonsági vagy kibocsátási előírásokat a hazai gyártók védelme érdekében."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statements about price, features and safety perception of Chinese cars.",
+     "hu": "Az elemzés a cikkben szereplő ár, extrák és biztonság észlelésére vonatkozó állítások alapján készült."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:36:01.511Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "fc5d603f5b658701",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T10:12:00.000Z",
+   "originalTitle": "Preiskampf und schwache Nachfrage belasten Chinas Autohersteller",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "56c0b57540d67232",
+   "sourceId": "wired",
+   "url": "https://www.wired.com/story/att-vs-verizon/",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "originalTitle": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "be9a1b1d05a901de",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T09:48:00.000Z",
+   "originalTitle": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "afc484b9f22062fc",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261227_hasznalt-telefon-felvasarlas-keszpenz-nomophone",
+   "publishedAt": "2026-12-27T09:03:00.000Z",
+   "originalTitle": "Készpénzt kap érte: mutatunk egy oldalt, ahol eddig használt telefonját eladhatja",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "bde27e6d79570f52",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T09:00:00.000Z",
+   "originalTitle": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "8b5fd8093889aab3",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/27/27-milliard-forintnyi-penzt-nyultak-le-hekkerek-a-coinbase-kriptotozsderol",
+   "publishedAt": "2026-12-27T08:10:04.000Z",
+   "originalTitle": "27 milliárd forintnyi pénzt nyúltak le hekkerek a Coinbase kriptotőzsdéről",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "6d6b5e08008d4d02",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/27/egyre-inkabb-ugy-tunik-hogy-nem-lesz-iphone-19",
+   "publishedAt": "2026-12-27T07:31:58.000Z",
+   "originalTitle": "Egyre inkább úgy tűnik, hogy nem lesz iPhone 19",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "b4c3a4f28d3d42ce",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261227_lcd-napvitorla-ureszkozok-meghajtasa",
+   "publishedAt": "2026-12-27T07:03:00.000Z",
+   "originalTitle": "Űrhajókat hajtana és még a Földet is hűtené az LCD-s napvitorla",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "83ab90ad2dbd5ac1",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T06:41:00.000Z",
+   "originalTitle": "Missing Link: Smart Meter eingebaut, Daten gesperrt – Transparenz Fehlanzeige",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
   {
    "id": "8c95d35c474f80aa",
    "sourceId": "heise",
@@ -4332,7 +5313,84 @@
    "originalTitle": "We made some big predictions for 2026 in spaceflight. How did we do?",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-24T22:50:26.848Z"
+   "fetchedAt": "2026-12-24T22:50:26.848Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "We made big 2026 spaceflight predictions – how accurate were they?",
+     "hu": "Nagy 2026-os űrrepülési előrejelzéseink – mennyire sikerültek?"
+    },
+    "lede": {
+     "en": "Ars Technica reviews its 2026 spaceflight predictions.",
+     "hu": "Az Ars Technica áttekinti 2026-os űrrepülési előrejelzéseit."
+    },
+    "facts": {
+     "en": [
+      "The article revisits predictions made for spaceflight in 2026."
+     ],
+     "hu": [
+      "Az írás újra áttekinti a 2026-os űrrepülési előrejelzéseket."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Ars Technica previously forecasted 2026 space missions.",
+      "Now it checks which forecasts came true.",
+      "The review shows mixed accuracy across predictions."
+     ],
+     "hu": [
+      "Az Ars Technica korábban előre jelezte a 2026-os űrmissziókat.",
+      "Most ellenőrzi, mely jóslatok váltak valóra.",
+      "Az áttekintés vegyes pontosságot mutat."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Assessing prediction accuracy may affect how media outlets are trusted for future tech forecasts.",
+       "hu": "Az előrejelzések pontosságának értékelése befolyásolhatja a média megbízhatóságát a jövőbeli technológiai jóslatokban."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Space sector",
+       "hu": "Űr szektor"
+      },
+      "text": {
+       "en": "Accurate forecasts could boost investor confidence in upcoming space projects.",
+       "hu": "A pontos előrejelzések növelhetik a befektetők bizalmát a közelgő űrprojektekben."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Public perception",
+       "hu": "Közvélemény"
+      },
+      "text": {
+       "en": "The review may shape public expectations about the pace of spaceflight developments.",
+       "hu": "Az áttekintés formálhatja a közvélemény elvárásait az űrrepülés fejlődési ütemével kapcsolatban."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based solely on the article title indicating a review of 2026 spaceflight predictions.",
+     "hu": "Csak a cím alapján, amely a 2026-os űrrepülési előrejelzések áttekintését jelzi."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:33:21.491Z"
+   },
+   "hidden": false
   },
   {
    "id": "ec3aab4dd015bcde",
@@ -5420,7 +6478,96 @@
    "originalTitle": "Restricting children’s access to social media leads to drop in online harm: Australian study",
    "country": "IN",
    "lang": "en",
-   "fetchedAt": "2026-12-24T10:16:33.100Z"
+   "fetchedAt": "2026-12-24T10:16:33.100Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Restricting Children’s Social Media Access Cuts Online Harm, Study Finds",
+     "hu": "A gyermekek közösségi média hozzáférésének korlátozása csökkenti az online károkat, tanulmány szerint"
+    },
+    "lede": {
+     "en": "An Australian study reports that limiting children’s social‑media use reduces online harm.",
+     "hu": "Egy ausztrál tanulmány szerint a gyermekek közösségi média használatának korlátozása csökkenti az online károkat."
+    },
+    "facts": {
+     "en": [
+      "Australian research linked reduced child access to social media with lower levels of online harm."
+     ],
+     "hu": [
+      "Ausztrál kutatás összefüggést talált a gyermekek közösségi média hozzáférésének csökkentése és az online károk mérséklődése között."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Study shows limiting kids’ social‑media use cuts online harm.",
+      "Findings come from Australian research on child internet safety.",
+      "Implications for policy makers and platform regulations."
+     ],
+     "hu": [
+      "A tanulmány szerint a gyermekek közösségi média használatának korlátozása csökkenti az online károkat.",
+      "Az eredményeket ausztrál gyermekbiztonsági kutatásból származik.",
+      "Következmények a döntéshozók és a platformok szabályozására."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Policy makers",
+       "hu": "Döntéshozók"
+      },
+      "text": {
+       "en": "The result provides evidence for governments to consider stricter age‑verification or usage limits, as it shows a direct reduction in harm.",
+       "hu": "Az eredmény bizonyítékot nyújt a kormányoknak a szigorúbb életkor‑ellenőrzés vagy használati korlátok bevezetésére, mivel közvetlenül csökkenti a károkat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Social‑media platforms",
+       "hu": "Közösségi média platformok"
+      },
+      "text": {
+       "en": "Platforms may face pressure to implement age‑gating tools, since the study links access restrictions to safety benefits.",
+       "hu": "A platformokra nyomás nehezedhet az életkor‑korlátozó eszközök bevezetésére, mivel a tanulmány összekapcsolja a hozzáférés korlátozását a biztonsági előnyökkel."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Children and parents",
+       "hu": "Gyermekek és szülők"
+      },
+      "text": {
+       "en": "Reduced exposure to harmful content can improve wellbeing, encouraging families to adopt stricter digital habits.",
+       "hu": "A káros tartalmak csökkentett kitettsége javíthatja a jólétet, és arra ösztönözheti a családokat, hogy szigorúbb digitális szokásokat alakítsanak ki."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Online advertising market",
+       "hu": "Online hirdetési piac"
+      },
+      "text": {
+       "en": "If usage drops, advertisers may see lower reach among younger audiences, prompting a shift in targeting strategies.",
+       "hu": "Ha a használat csökken, a hirdetők kevesebb elérést kaphatnak a fiatalabb közönség körében, ami a célzási stratégiák átalakulásához vezethet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating an Australian study linking restricted child access to social media with reduced online harm.",
+     "hu": "Az elemzés kizárólag a címben szereplő információkra támaszkodik, amely egy ausztrál tanulmányt említ, amely összefüggést mutat a gyermekek közösségi média hozzáférésének korlátozása és az online káro"
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:33:48.490Z"
+   },
+   "hidden": false
   },
   {
    "id": "2df333bccbc47d5d",
@@ -8662,7 +9809,84 @@
    "originalTitle": "Why TV prices are beating inflation",
    "country": "GB",
    "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
+   "fetchedAt": "2026-12-23T16:35:47.527Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "Why TV prices are beating inflation",
+     "hu": "Miért emelkednek a TV árak az infláció felett"
+    },
+    "lede": {
+     "en": "TV prices are rising faster than inflation.",
+     "hu": "A TV árak gyorsabban nőnek, mint az infláció."
+    },
+    "facts": {
+     "en": [
+      "TV prices are increasing at a rate higher than inflation."
+     ],
+     "hu": [
+      "A TV árak az inflációnál gyorsabban emelkednek."
+     ]
+    },
+    "brief": {
+     "en": [
+      "TV prices outpace inflation.",
+      "Consumers face higher costs for new sets.",
+      "Price trends may affect demand."
+     ],
+     "hu": [
+      "A TV árak meghaladják az inflációt.",
+      "A vásárlók drágább új készülékekkel szembesülnek.",
+      "Az ártrend befolyásolhatja a keresletet."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Higher TV prices reduce purchasing power, possibly delaying upgrades.",
+       "hu": "A magasabb TV árak csökkentik a vásárlóerőt, ami késleltetheti a cserét."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Retail market",
+       "hu": "Kiskereskedelmi piac"
+      },
+      "text": {
+       "en": "Retailers may see slower sales volumes as price sensitivity rises.",
+       "hu": "A kiskereskedők lassabb eladásokat tapasztalhatnak a nagyobb árérzékenység miatt."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Manufacturers",
+       "hu": "Gyártók"
+      },
+      "text": {
+       "en": "Manufacturers might adjust pricing strategies or focus on lower‑cost models.",
+       "hu": "A gyártók árazási stratégiát módosíthatnak vagy alacsonyabb árú modellekre fókuszálhatnak."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating TV prices exceed inflation.",
+     "hu": "Az elemzés kizárólag a cím alapján, miszerint a TV árak meghaladják az inflációt."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:34:14.599Z"
+   },
+   "hidden": false
   },
   {
    "id": "0cc9e39c8a75b791",
@@ -10707,7 +11931,84 @@
    "originalTitle": "AI in science: 5 existential questions, answered",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-22T21:26:55.550Z"
+   "fetchedAt": "2026-12-22T21:26:55.550Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "AI in science: five existential questions answered",
+     "hu": "Mesterséges intelligencia a tudományban: öt létfontosságú kérdés megválaszolva"
+    },
+    "lede": {
+     "en": "The article claims AI has addressed five major existential questions in science.",
+     "hu": "A cikk azt állítja, hogy az MI megválaszolt öt nagy létezési kérdést a tudományban."
+    },
+    "facts": {
+     "en": [
+      "The piece reports that AI has answered five existential questions in scientific research."
+     ],
+     "hu": [
+      "A cikk arról számol be, hogy az MI öt létezési kérdést oldott meg a tudományos kutatásban."
+     ]
+    },
+    "brief": {
+     "en": [
+      "AI is presented as having solved five key scientific questions.",
+      "The claim suggests a major breakthrough for AI in research.",
+      "Details of the questions and answers are not provided in the feed."
+     ],
+     "hu": [
+      "Az MI-t úgy mutatják be, mintha öt kulcsfontosságú tudományos kérdést megoldott volna.",
+      "A kijelentés jelentős áttörést sugall az MI kutatási szerepében.",
+      "A kérdések és válaszok részletei nincsenek a hírben."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "If true, it could boost investment in AI tools for scientific work, as firms see new market opportunities.",
+       "hu": "Ha igaz, növelheti a befektetéseket az AI kutatási eszközökbe, mivel a vállalatok új piaci lehetőségeket látnak."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Science community",
+       "hu": "Tudományos közösség"
+      },
+      "text": {
+       "en": "Researchers may adopt AI more widely, accelerating discovery cycles.",
+       "hu": "A kutatók szélesebb körben alkalmazhatják az MI-t, felgyorsítva a felfedezési ciklusokat."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Society",
+       "hu": "Társadalom"
+      },
+      "text": {
+       "en": "Public perception of AI could improve, seeing it as a problem‑solving partner rather than a threat.",
+       "hu": "A közvélemény pozitívabban tekinthet az MI-re, mint problémamegoldó partnerre, nem pedig fenyegetésre."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title, as no body text was provided.",
+     "hu": "Az elemzés kizárólag a cikk címén alapul, mivel a szöveg nem állt rendelkezésre."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-27T14:34:40.970Z"
+   },
+   "hidden": false
   },
   {
    "id": "02c4ee198c41d70b",
@@ -12030,555 +13331,6 @@
     "at": "2026-12-22T07:34:40.509Z"
    },
    "hidden": false
-  },
-  {
-   "id": "937f66906ced8ea5",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "publishedAt": "2026-12-21T21:44:38.000Z",
-   "originalTitle": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "53456defbf446181",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-   "publishedAt": "2026-12-21T21:42:20.000Z",
-   "originalTitle": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "bf08b5b53168712c",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-   "publishedAt": "2026-12-21T21:31:05.000Z",
-   "originalTitle": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "fa29d0fec2ca976c",
-   "sourceId": "telex",
-   "url": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
-   "publishedAt": "2026-12-21T21:26:42.000Z",
-   "originalTitle": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "9dc6c01753d556b2",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "publishedAt": "2026-12-21T21:08:03.000Z",
-   "originalTitle": "When AI can outthink us, what still makes humans special?",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "1d1443ad36a5f00f",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-   "publishedAt": "2026-12-21T20:50:41.000Z",
-   "originalTitle": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "424ce04dec098077",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-21T20:46:23.000Z",
-   "originalTitle": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "e2064b9c76cf59b9",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-   "publishedAt": "2026-12-21T20:29:59.000Z",
-   "originalTitle": "Robots build solar farms as US solar power growth faces labor shortage",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "a8c883ba8fe60b28",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/best-tech-gifts-2026/",
-   "publishedAt": "2026-12-21T20:15:00.000Z",
-   "originalTitle": "The 13 Best Gifts for the Techie in Your Life (2026)",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "e5152827b3cfcdff",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T20:09:00.000Z",
-   "originalTitle": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "aa355fbb58634aaf",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T19:30:00.000Z",
-   "originalTitle": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "5d589a2e6ed11459",
-   "sourceId": "mittr",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "publishedAt": "2026-12-21T19:26:41.000Z",
-   "originalTitle": "Why biologists sense an AI reckoning ahead",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "ai",
-    "title": {
-     "en": "Anthropic releases 250 AI‑generated biology conjectures",
-     "hu": "Az Anthropic 250 AI‑által generált biológiai hipotézist jelentett be"
-    },
-    "lede": {
-     "en": "Anthropic offered 250 AI‑generated scientific conjectures and up to $120,000 grants to test them.",
-     "hu": "Az Anthropic 250 AI‑által generált tudományos hipotézist és akár 120 000 dolláros támogatást kínált a tesztelésükhöz."
-    },
-    "facts": {
-     "en": [
-      "Anthropic released more than 250 unverified biological conjectures generated by Claude.",
-      "The company will fund up to $120,000 per grant and plans to spend up to $100 million on the program.",
-      "Recipients must publish results within six months, a deadline many biologists consider too short."
-     ],
-     "hu": [
-      "Az Anthropic több mint 250, Claude által generált, még nem bizonyított biológiai hipotézist tett közzé.",
-      "A program akár 120 000 dolláros támogatást ad minden projekthez, és összesen 100 millió dollárt tervez költeni.",
-      "A támogatottaknak hat hónapon belül kell közzétenniük az eredményeket, amit sok biológus túl rövidnek tart."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Anthropic published 250 AI‑generated biology ideas and will fund external labs to test them.",
-      "Grants of up to $120K require publication within six months, sparking criticism from researchers.",
-      "Biologists worry about relevance, data ownership and whether many ideas are experimentally feasible."
-     ],
-     "hu": [
-      "Az Anthropic 250 AI‑által generált biológiai ötletet publikált, és külső laboroknak ad támogatást a teszteléshez.",
-      "A legfeljebb 120 000 dolláros támogatások hat hónapon belüli publikációt követelnek, ami kritikát vált ki.",
-      "A biológusok aggódnak a relevancia, az adatvédelem és a kísérleti megvalósíthatóság miatt."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Anthropic’s grant program could set a new model for AI companies funding scientific research, encouraging similar initiatives.",
-       "hu": "Az Anthropic támogatási program új modellként szolgálhat az AI‑cégek tudományos kutatás finanszírozásában, és hasonló kezdeményezéseket ösztönözhet."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Researchers / Academia",
-       "hu": "Kutatók / Egyetemek"
-      },
-      "text": {
-       "en": "The six‑month publishing requirement may push labs to prioritize short‑term projects, potentially reshaping research agendas.",
-       "hu": "A hat hónapos publikációs kötelezettség a laborokat rövid távú projektek felé terelheti, átalakítva a kutatási irányvonalakat."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Science policy",
-       "hu": "Tudományos politika"
-      },
-      "text": {
-       "en": "If AI‑generated ideas dominate funding, policymakers may need to address data ownership and conflict‑of‑interest rules.",
-       "hu": "Ha az AI‑generált ötletek uralják a finanszírozást, a döntéshozóknak adatvédelmi és érdekellentét szabályokat kell kialakítaniuk."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global research ecosystem",
-       "hu": "Globális kutatási ökoszisztéma"
-      },
-      "text": {
-       "en": "Widespread adoption could shift the balance from government‑funded basic science to private AI‑driven projects.",
-       "hu": "Az elterjedt használat eltolhatja a kormányzati alapú alapkutatást a magán AI‑vezérelt projektek felé."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of Anthropic’s conjecture release, grant terms, and biologists’ reactions.",
-     "hu": "Az Anthropic által közzétett hipotézisek, támogatási feltételek és a biológusok reakcióinak leírása alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:35:07.753Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "3c2f37ceabc4a99f",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-   "publishedAt": "2026-12-21T19:11:18.000Z",
-   "originalTitle": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "3387293c62beefb5",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-   "publishedAt": "2026-12-21T19:08:04.000Z",
-   "originalTitle": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "819c5d3538f86190",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_alkoholfogyasztas-gyerek-karos-hatas",
-   "publishedAt": "2026-12-21T19:03:00.000Z",
-   "originalTitle": "Egy korty még nem árt? Nagyon mást mond a tudomány a gyerekek alkoholfogyasztásáról",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": false,
-    "topic": "science",
-    "title": {
-     "en": "Study warns of serious long-term effects of kids tasting alcohol",
-     "hu": "Tanulmány komoly hosszú távú hatásokat jelez a gyerekek alkoholfogyasztásában"
-    },
-    "lede": {
-     "en": "American researchers say allowing children to try alcohol can have serious long‑term consequences.",
-     "hu": "Amerikai kutatók szerint a gyerekek alkoholfogyasztásának engedélyezése hosszú távon komoly következményekkel járhat."
-    },
-    "facts": {
-     "en": [
-      "American researchers conducted a study on children’s alcohol consumption.",
-      "The study found that letting children taste alcohol may lead to serious long‑term effects."
-     ],
-     "hu": [
-      "Amerikai kutatók vizsgálták a gyerekek alkoholfogyasztását.",
-      "A kutatás szerint a gyerekeknek az alkohol megkóstoltatása hosszú távon komoly következményekkel járhat."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Researchers examined the impact of children tasting alcohol.",
-      "They concluded that even a small sip can cause serious long‑term effects.",
-      "The findings suggest stricter limits on under‑age alcohol exposure."
-     ],
-     "hu": [
-      "A kutatók a gyerekek alkoholfogyasztásának hatását vizsgálták.",
-      "Következtetésük: még egy korty is súlyos hosszú távú következményekkel járhat.",
-      "Az eredmények szigorúbb korhatár‑szabályozást sürgetnek."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Public health",
-       "hu": "Közegészségügy"
-      },
-      "text": {
-       "en": "If the findings are accepted, health authorities may tighten guidelines on under‑age drinking to prevent future health problems.",
-       "hu": "Ha a megállapításokat elfogadják, az egészségügyi hatóságok szigoríthatják a kiskorúak alkoholfogyasztására vonatkozó irányelveket a későbbi egészségügyi problémák megelőzése érdekében."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Parents and caregivers",
-       "hu": "Szülők és gondviselők"
-      },
-      "text": {
-       "en": "Parents may become more cautious about allowing any alcohol exposure, reducing casual sipping at home.",
-       "hu": "A szülők óvatosabbak lehetnek az alkohol bármilyen megengedésével kapcsolatban, csökkentve a laza kóstolást otthon."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Policy and regulation",
-       "hu": "Politika és szabályozás"
-      },
-      "text": {
-       "en": "Legislators could consider stricter enforcement of age‑verification and penalties for providing alcohol to minors.",
-       "hu": "A törvényalkotók szigorúbb életkor‑ellenőrzést és szankciókat fontolhatnak meg a kiskorúak alkoholfogyasztásának engedélyezésére."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Future research",
-       "hu": "Jövőbeli kutatások"
-      },
-      "text": {
-       "en": "The study may prompt more longitudinal research on early alcohol exposure and adult health outcomes.",
-       "hu": "A tanulmány további hosszú távú kutatásokat indíthat a korai alkoholfogyasztás és a felnőttkori egészség közötti összefüggésekről."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s summary of the American researchers’ study on children’s alcohol consumption.",
-     "hu": "Az amerikai kutatók gyerekek alkoholfogyasztásáról szóló tanulmányának összefoglalásán alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:36:29.233Z"
-   },
-   "hidden": true
-  },
-  {
-   "id": "dc43c21127a5bf5b",
-   "sourceId": "ieee",
-   "url": "https://spectrum.ieee.org/career",
-   "publishedAt": "2026-12-21T19:00:02.000Z",
-   "originalTitle": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "business",
-    "title": {
-     "en": "IEEE Virtual Career Fair Links 11,000 Engineers to Jobs",
-     "hu": "Az IEEE virtuális állásbörze 11 000 mérnököt köt össze"
-    },
-    "lede": {
-     "en": "IEEE’s first global virtual career fair connected over 11,000 job seekers with 150+ employers.",
-     "hu": "Az IEEE első globális virtuális állásbörzéje több mint 11 000 álláskeresőt hozott összekapcsolásra 150+ munkaadóval."
-    },
-    "facts": {
-     "en": [
-      "The fair was held on 23‑24 September and lasted 27 hours.",
-      "More than 11,000 participants from 130 countries joined, with 8,000+ applications submitted.",
-      "150+ companies, universities and government bodies offered 700+ job listings across 43 countries.",
-      "The event won three vFairs Eventeer Awards for exhibition experience, hiring fair and iconic event."
-     ],
-     "hu": [
-      "A rendezvényt szeptember 23‑24‑én tartották, 27 óra hosszú volt.",
-      "Több mint 11 000 résztvevő 130 országból csatlakozott, több mint 8 000 jelentkezést nyújtottak be.",
-      "150 + vállalat, egyetem és kormányzati szervezet kínált 700 + álláshirdetést 43 országban.",
-      "A rendezvény három vFairs Eventeer díjat nyert: legjobb kiállítási élmény, legjobb felvételi vásár és legikonikusabb esemény."
-     ]
-    },
-    "brief": {
-     "en": [
-      "IEEE organized a 27‑hour global virtual fair for engineers.",
-      "11 000+ job seekers from 130 nations met 150+ employers and applied to 700+ roles.",
-      "The fair earned top awards and offered AI‑driven career guidance sessions."
-     ],
-     "hu": [
-      "Az IEEE 27 órás globális virtuális vásárt szervezett mérnököknek.",
-      "Több mint 11 000 álláskereső 130 országból találkozott 150 + munkaadóval, és 700 + pozícióra jelentkezett.",
-      "A rendezvény díjakat nyert, és AI‑alapú karrier‑tanácsadást biztosított."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry / Employers",
-       "hu": "Tech ipar / Munkaadók"
-      },
-      "text": {
-       "en": "Broader access to a global talent pool can shorten hiring cycles and increase diversity of engineering staff.",
-       "hu": "A globális tehetségbázishoz való könnyebb hozzáférés lerövidítheti a felvételi folyamatot és növelheti a mérnöki munkaerő sokszínűségét."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Job seekers / Engineers",
-       "hu": "Álláskeresők / Mérnökök"
-      },
-      "text": {
-       "en": "Virtual format removes geographic barriers, enabling engineers in under‑represented regions to find international opportunities.",
-       "hu": "A virtuális formátum megszünteti a földrajzi korlátokat, így a kevésbé képviselt régiók mérnökei is nemzetközi lehetőségeket találnak."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Professional development",
-       "hu": "Szakmai fejlődés"
-      },
-      "text": {
-       "en": "AI‑driven career guidance and skill‑focused sessions can help participants upskill for emerging technology sectors.",
-       "hu": "Az AI‑alapú karrier‑tanácsadás és a készség‑központú előadások segíthetik a résztvevőket az új technológiai szektorokhoz való felkészülésben."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "IEEE brand / Services",
-       "hu": "IEEE márka / Szolgáltatások"
-      },
-      "text": {
-       "en": "Successful large‑scale events may boost IEEE’s reputation as a career hub, attracting more members and partners long term.",
-       "hu": "A sikeres nagyszabású események erősíthetik az IEEE hírnevét karrierközpontként, hosszú távon több tagot és partnert vonzva."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the event description, participation numbers, awards and listed features in the IEEE Spectrum article.",
-     "hu": "Az IEEE Spectrum cikkben szereplő eseményleírás, résztvevőszámok, díjak és funkciók alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:35:35.225Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "60c0e7ed2f2474ba",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "0714412db255b4ff",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/bestenlisten/testsieger/die-beste-massagepistole-ab-35-euro-im-test-beurer-ist-testsieger/ehxeb34?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "originalTitle": "Die beste Massagepistole ab 35 Euro im Test – Beurer ist Testsieger",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "b84fada9e28199c7",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T18:24:00.000Z",
-   "originalTitle": "Benchmark-Verbote: Firmen untersagen Tests ihrer Produkte",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "0d574772f2a53667",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-   "publishedAt": "2026-12-21T18:11:26.000Z",
-   "originalTitle": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "d83372140ae617c2",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T18:11:00.000Z",
-   "originalTitle": "Urteil: Keine Ende-zu-Ende-Pflicht bei Rechnungen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "a9041d0b4cef41f8",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T18:07:00.000Z",
-   "originalTitle": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "37c9ced262e065a4",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261221_openai-mesterseges-intelligencia-eim1-modell",
-   "publishedAt": "2026-12-21T18:03:00.000Z",
-   "originalTitle": "Aktiválta a vészhelyzeti leállítást az OpenAI, miután egyik mesterséges intelligencia létrehozta a saját lányát",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "bcffc1ee441676ac",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Krankenhausdaten-bei-BinDoc-Neue-Details-zum-Streit-mit-der-Datenschutzaufsicht-11567944.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T18:00:00.000Z",
-   "originalTitle": "Krankenhausdaten bei BinDoc: Neue Details zum Streit mit der Datenschutzaufsicht",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "859a6ef5ca0c80cb",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-   "publishedAt": "2026-12-21T17:57:29.000Z",
-   "originalTitle": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "0c7982ad9b4bfd0d",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T17:55:00.000Z",
-   "originalTitle": "EZB-Bankenaufsicht rät wegen Cyberangriffen zu einem Bargeldvorrat",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "07a02dfa4d8c50db",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/E-Zigaretten-Verband-wird-Trusted-Flagger-fuer-Vape-Markt-11568688.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-21T17:46:00.000Z",
-   "originalTitle": "E-Zigaretten-Verband wird Trusted Flagger für Vape-Markt",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
   }
  ]
 }
