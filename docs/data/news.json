@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:31:03.344Z",
+ "generatedAt": "2026-12-28T06:21:18.703Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -48,7 +48,7 @@
    "health": {
     "ok": true,
     "items": 30,
-    "new": 0
+    "new": 1
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 8
+    "new": 0
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 2
+    "new": 0
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 0
+    "new": 2
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 9
+    "new": 8
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 4
+    "new": 3
    }
   },
   {
@@ -151,9 +151,8 @@
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
    "health": {
-    "ok": true,
-    "items": 4,
-    "new": 4
+    "ok": false,
+    "error": "HTTP 403"
    }
   },
   {
@@ -168,11 +167,769 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 0
+    "new": 9
    }
   }
  ],
  "items": [
+  {
+   "id": "51e24253813519e4",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-28T06:08:00.000Z",
+   "originalTitle": "China setzt Touchscreens im Auto Grenzen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "China limits car touchscreens for safety",
+     "hu": "Kína korlátozza az autók érintőképernyőit a biztonság kedvéért"
+    },
+    "lede": {
+     "en": "China is imposing limits on the use of touchscreens in vehicles for safety reasons.",
+     "hu": "Kína biztonsági okokból korlátozza az érintőképernyők használatát az autókban."
+    },
+    "facts": {
+     "en": [
+      "China plans new regulations restricting touchscreen controls in cars",
+      "The move follows earlier limits on door‑handle designs",
+      "Authorities cite driver distraction as the safety concern"
+     ],
+     "hu": [
+      "Kína új szabályozást tervez, amely korlátozza az autók érintőképernyőinek használatát",
+      "A lépés a korábbi ajtókilépés‑korlátozások után jött",
+      "A hatóságok a vezetői figyelemelterelést említik biztonsági kockázatként"
+     ]
+    },
+    "brief": {
+     "en": [
+      "China will restrict in‑car touchscreen functions to reduce driver distraction",
+      "Regulation follows earlier limits on door‑handle designs",
+      "Manufacturers will need to redesign vehicle interfaces to comply"
+     ],
+     "hu": [
+      "Kína korlátozni fogja az autók érintőképernyő funkcióit a figyelemelterelés csökkentése érdekében",
+      "A szabályozás a korábbi ajtókilépés‑korlátozások után jött",
+      "A gyártóknak újra kell tervezniük a járművek felhasználói felületét"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Automotive industry",
+       "hu": "Autóipar"
+      },
+      "text": {
+       "en": "Car makers must redesign dashboards, possibly reducing touchscreen size or replacing them with physical controls, increasing development costs.",
+       "hu": "Az autógyártóknak át kell alakítaniuk a műszerfalakat, gyakran kisebb érintőképernyőkkel vagy fizikai gombokkal, ami növeli a fejlesztési költségeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Consumers",
+       "hu": "Fogyasztók"
+      },
+      "text": {
+       "en": "Drivers may experience simpler, less visually cluttered controls, potentially improving safety but reducing modern UI features.",
+       "hu": "A vezetők egyszerűbb, kevésbé zsúfolt kezelőfelületeket kapnak, ami javíthatja a biztonságot, de csökkentheti a modern UI funkciókat."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry / UI designers",
+       "hu": "Tech ipar / UI tervezők"
+      },
+      "text": {
+       "en": "The rule could set a precedent for other markets, prompting global UI designers to prioritize physical controls over touch interfaces in vehicles.",
+       "hu": "A szabály precedenst teremthet más piacokon is, így a globális UI‑tervezők a jövőben a fizikai gombokat részesíthetik előnyben az érintőképernyőkkel szemben az autókban."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Regulatory landscape",
+       "hu": "Szabályozási környezet"
+      },
+      "text": {
+       "en": "China’s action may encourage other governments to examine and possibly adopt similar touchscreen restrictions for road safety.",
+       "hu": "Kína lépése más kormányokat is ösztönözhet, hogy megvizsgálják és esetleg hasonló érintőképernyő‑korlátozásokat vezessenek be a közúti biztonság érdekében."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating China’s new safety‑focused limits on automotive touchscreens after door‑handle regulations",
+     "hu": "Az alapján, hogy a cikk Kína új, biztonsági okokból bevezetett korlátozásairól szól az autók érintőképernyőire, a korábbi ajtókilépés‑korlátozások után"
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:21:24.384Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "589c92d8e25fcea5",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+   "publishedAt": "2026-12-28T05:57:38.000Z",
+   "originalTitle": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "Megaspeed faces Singapore charges over Nvidia-linked case",
+     "hu": "Megaspeed szingapúri vádat kap Nvidia-összefüggésben"
+    },
+    "lede": {
+     "en": "Singapore prosecutors have charged Megaspeed in a case tied to Nvidia.",
+     "hu": "A szingapúri ügyészség vádat emelt a Megaspeed ellen, amely egy Nvidia-hoz kapcsolódó ügyben érintett."
+    },
+    "facts": {
+     "en": [
+      "U.S. authorities have been probing Megaspeed since 2024.",
+      "The probe concerns possible export‑control violations.",
+      "Singapore prosecutors have now filed charges against Megaspeed."
+     ],
+     "hu": [
+      "Az amerikai hatóságok 2024 óta vizsgálják a Megaspeedet.",
+      "A vizsgálat lehetséges exportkontroll megsértésére irányul.",
+      "A szingapúri ügyészség vádat emelt a Megaspeed ellen."
+     ]
+    },
+    "brief": {
+     "en": [
+      "U.S. probes of Megaspeed began in 2024 over export‑control concerns.",
+      "Singapore prosecutors have now charged the firm.",
+      "The case is linked to Nvidia technology."
+     ],
+     "hu": [
+      "Az USA 2024 óta vizsgálja a Megaspeedet exportkontroll kérdésben.",
+      "A szingapúri ügyészség vádat emelt a vállalat ellen.",
+      "Az ügy Nvidia technológiához kapcsolódik."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The charge highlights heightened scrutiny of semiconductor‑related firms, prompting tighter compliance checks.",
+       "hu": "A vádat a félvezetőkkel kapcsolatos cégekre irányuló fokozott ellenőrzést mutatja, ami szigorúbb megfelelőségi vizsgálatokat idéz elő."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Regulators",
+       "hu": "Szabályozók"
+      },
+      "text": {
+       "en": "Authorities may expand export‑control enforcement across jurisdictions, affecting future cross‑border tech deals.",
+       "hu": "A hatóságok valószínűleg kiterjesztik az exportkontroll végrehajtását különböző joghatóságokra, befolyásolva a jövőbeni nemzetközi technológiai ügyleteket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Investors could see increased risk premiums for companies dealing with high‑tech exports.",
+       "hu": "A befektetők magasabb kockázati prémiumot számíthatnak a nagytechnológiai exportokkal foglalkozó vállalatok számára."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályok"
+      },
+      "text": {
+       "en": "The case may spur international dialogue on harmonising export‑control regimes.",
+       "hu": "Az ügy nemzetközi párbeszédet indíthat az exportkontroll szabályozásának egységesítése érdekében."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating U.S. probing since 2024 and Singapore charges linked to Nvidia.",
+     "hu": "Az alapján, hogy a cikk szerint az USA 2024 óta vizsgálja a Megaspeedet, és a szingapúri vádat Nvidia-hoz kapcsolódó ügyben."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:21:51.288Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "1b24a71924f1ed57",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "publishedAt": "2026-12-28T05:44:57.000Z",
+   "originalTitle": "Axis Bank detects cybersecurity incident, shares slip 1%",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Axis Bank reports cyber incident, shares dip 1%",
+     "hu": "Az Axis Bank kibertámadást jelent, részvények 1%-kal csökkennek"
+    },
+    "lede": {
+     "en": "Axis Bank said it detected a cybersecurity incident and its shares fell 1%, while Saraswat Co‑operative Bank also reported a cyberattack and halted digital services.",
+     "hu": "Az Axis Bank kibertámadást észlelt, részvényei 1%-kal csökkentek, míg a Saraswat Szövetkezeti Bank szintén kibertámadást jelentett és leállította digitális szolgáltatásait."
+    },
+    "facts": {
+     "en": [
+      "Axis Bank detected a cybersecurity incident.",
+      "Axis Bank's shares slipped about 1% after the disclosure.",
+      "Saraswat Co‑operative Bank reported a cyberattack.",
+      "Saraswat suspended its digital operations following the attack."
+     ],
+     "hu": [
+      "Az Axis Bank kibertámadást észlelt.",
+      "Az Axis Bank részvényei körülbelül 1%-kal csökkentek a bejelentés után.",
+      "A Saraswat Szövetkezeti Bank kibertámadást jelentett.",
+      "A Saraswat leállította digitális szolgáltatásait a támadás miatt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Axis Bank confirms a cyber incident, shares dip 1%.",
+      "Saraswat Co‑operative Bank also hit by a cyberattack.",
+      "Saraswat halts digital channels, raising service disruption concerns."
+     ],
+     "hu": [
+      "Az Axis Bank kibertámadást erősít meg, részvények 1%-kal csökkennek.",
+      "A Saraswat Szövetkezeti Bankot is érinti kibertámadás.",
+      "A Saraswat leállítja digitális csatornáit, szolgáltatási zavarokkal."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Bank customers / Users",
+       "hu": "Banki ügyfelek / Felhasználók"
+      },
+      "text": {
+       "en": "Customers may lose confidence in online banking, leading to reduced usage of digital channels until security is assured.",
+       "hu": "Az ügyfelek bizalma a digitális banki szolgáltatásokban csökkenhet, ami a használat visszaeséséhez vezet, amíg a biztonságot vissza nem állítják."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Financial markets",
+       "hu": "Pénzügyi piacok"
+      },
+      "text": {
+       "en": "The share dip signals market sensitivity to cyber risks, potentially pressuring other banks' stock prices.",
+       "hu": "A részvénycsökkenés a piaci érzékenységet mutatja a kibertámadásokra, ami más bankok árfolyamára is nyomást gyakorolhat."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory environment",
+       "hu": "Szabályozási környezet"
+      },
+      "text": {
+       "en": "Repeated incidents may prompt tighter cybersecurity oversight and reporting requirements for Indian banks.",
+       "hu": "Az ismétlődő esetek szigorúbb kibervédelmi felügyeletet és jelentési kötelezettségeket eredményezhetnek az indiai bankok számára."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Industry reputation",
+       "hu": "Ágazati hírnév"
+      },
+      "text": {
+       "en": "Frequent attacks could erode trust in the banking sector's digital transformation efforts.",
+       "hu": "A gyakori támadások alááshatják a bizalmat a banki szektor digitális átalakulásában."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating the incidents at Axis Bank and Saraswat Co‑operative Bank and the share reaction.",
+     "hu": "Az cikkben szereplő Axis Bank és Saraswat Szövetkezeti Bank kibertámadásairól és a részvényreakcióról származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:26:20.060Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "17b414d9d50b8fcd",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/how-nations-were-hacked-in-2026/article71863880.ece",
+   "publishedAt": "2026-12-28T05:34:55.000Z",
+   "originalTitle": "How nations were hacked in 2026",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "e1317789e9ae334d",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/frances-mistral-says-security-incident-hit-sandboxes/article71863864.ece",
+   "publishedAt": "2026-12-28T05:24:17.000Z",
+   "originalTitle": "France's Mistral says security incident hit sandboxes",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "839f636185d89617",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers/article71863867.ece",
+   "publishedAt": "2026-12-28T04:21:51.000Z",
+   "originalTitle": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "dcdd72825f07669f",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+   "publishedAt": "2026-12-28T04:15:43.000Z",
+   "originalTitle": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "601178dde9a0be85",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+   "publishedAt": "2026-12-28T04:04:36.000Z",
+   "originalTitle": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "176ea3f75694c5c3",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-28T03:37:58.000Z",
+   "originalTitle": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Singapore charges Megaspeed in Nvidia chip scandal",
+     "hu": "Szingapúr vádat emel a Megaspeed ellen az Nvidia chipbotrányban"
+    },
+    "lede": {
+     "en": "Singapore has filed charges against Megaspeed over an alleged chip‑smuggling case.",
+     "hu": "Szingapúr vádat emelt a Megaspeed ellen egy állítólagos chipcsempészeti ügyben."
+    },
+    "facts": {
+     "en": [
+      "Singapore charged Megaspeed.",
+      "The case concerns alleged chip smuggling.",
+      "An ex‑executive’s affair with Jensen Huang is mentioned."
+     ],
+     "hu": [
+      "Szingapúr vádat emelt a Megaspeed ellen.",
+      "Az ügy chipcsempészeti vádakat tartalmaz.",
+      "Egy korábbi vezető és Jensen Huang közötti viszonyról is szó esik."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Singapore files charges against Megaspeed for alleged chip smuggling.",
+      "The scandal also references a former executive’s personal link to Nvidia CEO Jensen Huang.",
+      "Legal action highlights enforcement focus on illicit semiconductor trade."
+     ],
+     "hu": [
+      "Szingapúr vádat emel a Megaspeed ellen chipcsempészeti vádak miatt.",
+      "A botrány egy korábbi vezető és az Nvidia vezérigazgatója, Jensen Huang személyes kapcsolatát is érinti.",
+      "A jogi lépés a féllegális félvezető-kereskedelem elleni szigorúbb fellépést mutatja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The charge signals tighter scrutiny of supply‑chain practices, prompting companies to audit sourcing more rigorously.",
+       "hu": "A vádat a szállítói láncok gyakorlataira irányuló szigorúbb ellenőrzést jelzi, ami arra készteti a vállalatokat, hogy alaposabban ellenőrizzék a beszerzéseiket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Business / Nvidia",
+       "hu": "Üzlet / Nvidia"
+      },
+      "text": {
+       "en": "Associations with the scandal may affect Nvidia’s partner relations and market perception, potentially slowing deals.",
+       "hu": "A botrányhoz fűződő kapcsolatok befolyásolhatják az Nvidia partnerkapcsolatait és piaci megítélését, ami esetleg lassíthatja az üzleteket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Singapore",
+       "hu": "Politika / Szingapúr"
+      },
+      "text": {
+       "en": "Singapore may tighten export controls on high‑tech components to protect its reputation as a trusted hub.",
+       "hu": "Szingapúr szigoríthatja a magas technológiájú alkatrészek exportellenőrzését, hogy megőrizze megbízható központként való hírnevét."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "The case could encourage other jurisdictions to pursue similar actions against illicit semiconductor trade.",
+       "hu": "Az eset más joghatóságokat is ösztönözhet hasonló lépések megtételére a jogellenes félvezető-kereskedelem ellen."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the BBC article stating Singapore charged Megaspeed over alleged chip smuggling and mentioning an ex‑executive’s affair with Jensen Huang.",
+     "hu": "A BBC cikk alapján, amely szerint Szingapúr vádat emelt a Megaspeed ellen chipcsempészeti vádak miatt, és megemlíti egy korábbi vezető és Jensen Huang közötti viszonyt."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:22:18.457Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "1277d9ca86a92807",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/is-pangram-a-reliable-ai-text-detector-explained/article71861965.ece",
+   "publishedAt": "2026-12-28T02:43:19.000Z",
+   "originalTitle": "Is Pangram a reliable AI text detector? | Explained",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "f8f1d025ebc699de",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-28T00:20:31.000Z",
+   "originalTitle": "Indian courts have more than 50 million pending cases - can AI help?",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "67d70c614d25f296",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T19:51:00.000Z",
+   "originalTitle": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "policy",
+    "title": {
+     "en": "EU states missed the EUDI wallet deadline",
+     "hu": "Az EU államai elmulasztották az EUDI wallet határidejét"
+    },
+    "lede": {
+     "en": "Bianca Kastl explained at 40C3 why EU members failed to meet the EUDI‑Wallet deadline and what remains open.",
+     "hu": "Bianca Kastl a 40C3 konferencián elmagyarázta, miért nem teljesítették az EU tagállamai az EUDI‑Wallet határidőt, és mi maradt még nyitva."
+    },
+    "facts": {
+     "en": [
+      "Bianca Kastl spoke at the 40C3 conference.",
+      "She said EU states missed the deadline for the EUDI wallet.",
+      "She noted that functions and certification are still unresolved."
+     ],
+     "hu": [
+      "Bianca Kastl a 40C3 konferencián beszélt.",
+      "Elmondta, hogy az EU‑tagállamok elmulasztották az EUDI‑wallet határidőt.",
+      "Megjegyezte, hogy a funkciók és a tanúsítás még nyitott kérdések."
+     ]
+    },
+    "brief": {
+     "en": [
+      "At 40C3, Bianca Kastl highlighted the missed EU deadline for the EUDI wallet.",
+      "The rollout is delayed because key functions are not yet defined.",
+      "Certification procedures also remain to be finalized."
+     ],
+     "hu": [
+      "A 40C3 konferencián Bianca Kastl rámutatott az EUDI‑wallet EU‑határidő elmulasztására.",
+      "A bevezetés késik, mivel a fő funkciók még nincsenek meghatározva.",
+      "A tanúsítási eljárás szintén még nincs véglegesítve."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Policy / EU digital strategy",
+       "hu": "Politika / EU digitális stratégia"
+      },
+      "text": {
+       "en": "The missed deadline signals a slowdown in the EU's digital identity agenda, requiring revised timelines.",
+       "hu": "A határidő elmulasztása lassítja az EU digitális azonosítási programját, új ütemtervet igényel."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry / Vendors",
+       "hu": "Tech ipar / Szállítók"
+      },
+      "text": {
+       "en": "Unresolved functions and certification delay product development and market entry for wallet solutions.",
+       "hu": "A funkciók és a tanúsítás hiánya késlelteti a termékfejlesztést és a piaci belépést a wallet megoldások számára."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users / Citizens",
+       "hu": "Felhasználók / Állampolgárok"
+      },
+      "text": {
+       "en": "Citizens will have to wait longer for a unified EU digital identity wallet, affecting cross‑border services.",
+       "hu": "Az állampolgároknak tovább kell várniuk az egységes EU digitális azonosító walletre, ami a határon átnyúló szolgáltatásokat érinti."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security / Trust",
+       "hu": "Biztonság / Bizalom"
+      },
+      "text": {
+       "en": "Delays may raise concerns about the security and reliability of the eventual wallet, influencing public trust.",
+       "hu": "A késedelmek biztonsági és megbízhatósági aggályokat kelthetnek, ami befolyásolja a nyilvános bizalmat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the conference remarks reported in the article.",
+     "hu": "Az cikkben közölt konferencia megjegyzések alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:25:53.008Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "e6dc96587b95a46c",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261227_kalifornium252-izotop-eloallitasanak-felgyorsitasa",
+   "publishedAt": "2026-12-27T19:03:00.000Z",
+   "originalTitle": "Egyetlen gramm dollármilliókba kerül, és most kétszer gyorsabban gyárthatják",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Californium‑252 production speed doubled",
+     "hu": "A kalifornium‑252 előállítása kétszer gyorsabb"
+    },
+    "lede": {
+     "en": "Scientists have accelerated the production of the rare isotope californium‑252.",
+     "hu": "A kutatók felgyorsították a ritka kalifornium‑252 izotóp előállítását."
+    },
+    "facts": {
+     "en": [
+      "Californium‑252 is one of the world’s rarest, most expensive and most hazardous artificial substances.",
+      "Its production cost is measured in millions of dollars per gram.",
+      "A new method now allows the isotope to be produced twice as fast as before."
+     ],
+     "hu": [
+      "A kalifornium‑252 a világ egyik legritkább, legdrágább és legveszélyesebb mesterséges anyaga.",
+      "Egy gramm előállítása több millió dollárba kerül.",
+      "Az új eljárás kétszer gyorsabb termelést tesz lehetővé."
+     ]
+    },
+    "brief": {
+     "en": [
+      "A breakthrough cuts californium‑252 production time by half.",
+      "The isotope remains extremely costly, costing millions per gram.",
+      "Faster supply could expand its use in research and industry."
+     ],
+     "hu": [
+      "Az áttörés felére csökkenti a kalifornium‑252 előállítási időt.",
+      "Az anyag továbbra is millió dolláros áron kapható grammonként.",
+      "A gyorsabb ellátás bővítheti a kutatásban és iparban való felhasználását."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Scientific research",
+       "hu": "Tudományos kutatás"
+      },
+      "text": {
+       "en": "More rapid availability will accelerate experiments that rely on neutron sources, shortening project timelines.",
+       "hu": "A gyorsabb hozzáférés felgyorsítja a neutronforrásokra épülő kísérleteket, csökkentve a projektek időtartamát."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Medical diagnostics",
+       "hu": "Orvosi diagnosztika"
+      },
+      "text": {
+       "en": "Easier supply may lower costs for neutron‑based imaging, improving access to advanced diagnostics.",
+       "hu": "Az egyszerűbb ellátás csökkentheti a neutron‑alapú képalkotás költségét, így szélesebb körben elérhetővé válik."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security and defense",
+       "hu": "Biztonság és védelem"
+      },
+      "text": {
+       "en": "Increased production could raise proliferation concerns, prompting tighter regulatory oversight.",
+       "hu": "A megnövekedett termelés fokozott terjesztési aggodalmakat vet fel, ami szigorúbb szabályozást igényelhet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of a faster production method for californium‑252.",
+     "hu": "Az cikkben leírt gyorsabb kalifornium‑252 előállítási módszeren alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:22:45.005Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "8566ecef427b957e",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-die-wischmopps-greifarm-fuer-socken/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T19:00:00.000Z",
+   "originalTitle": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "01aa711775ae0ff7",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261227_ujabb-ursetat-kellett-tenni-a-nemzetkozi-urallomas-varatlan-meghibasodasa-miatt",
+   "publishedAt": "2026-12-27T17:24:52.000Z",
+   "originalTitle": "Újabb űrsétát kellett tenni a Nemzetközi Űrállomás váratlan meghibásodása miatt",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "412630439c31e455",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T17:15:00.000Z",
+   "originalTitle": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "5054d0458b3048d9",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T16:50:00.000Z",
+   "originalTitle": "Cyberangriff auf Adesso: Kundendaten betroffen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "c33345459860e3d0",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Bitkom-Drohnenshows-gewinnen-an-Zustimmung-11572161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T15:59:00.000Z",
+   "originalTitle": "Bitkom: Drohnenshows gewinnen an Zustimmung",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "403ec65facb2455c",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T15:49:00.000Z",
+   "originalTitle": "Kryptobörse Coinbase erleidet Cyberangriff",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "cab9c3d511039b01",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-27T15:04:00.000Z",
+   "originalTitle": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
+  {
+   "id": "4fe92abaef3d9648",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261227_acemate-tennis-robot-s10-teiszezo-robot-mesterseges-intelligencia",
+   "publishedAt": "2026-12-27T15:03:00.000Z",
+   "originalTitle": "Robot játszik a teniszháló túloldalán, majd kíméletlen véleményt is közöl a játékról",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
+  },
   {
    "id": "13d5df0d2b2fd9f5",
    "sourceId": "heise",
@@ -797,7 +1554,88 @@
    "originalTitle": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-27T14:31:03.344Z"
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Physicists Revive Cold Fusion Research",
+     "hu": "Fizikusok újraélesztik a hideg fúzió kutatását"
+    },
+    "lede": {
+     "en": "Researchers are re‑examining cold fusion after a past scandal.",
+     "hu": "A kutatók újra átvizsgálják a hideg fúziót a múltbeli botrány után."
+    },
+    "facts": {
+     "en": [
+      "Cold fusion was once dismissed after a scientific scandal.",
+      "Some physicists are now revisiting the concept.",
+      "They aim to discover new fundamental laws of nature."
+     ],
+     "hu": [
+      "A hideg fúziót egy tudományos botrány után elutasították.",
+      "Néhány fizikus most újra foglalkozik ezzel a témával.",
+      "Céljuk új alapvető természeti törvények felderítése."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Cold fusion lost credibility after a scandal.",
+      "Physicists are now re‑examining the idea.",
+      "They hope it could reveal unknown physical laws."
+     ],
+     "hu": [
+      "A hideg fúzió hitelességét egy botrány rontotta.",
+      "A fizikusok most újra átgondolják a koncepciót.",
+      "Remélik, hogy új, ismeretlen fizikai törvényeket tár fel."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Science community",
+       "hu": "Tudományos közösség"
+      },
+      "text": {
+       "en": "Renewed research may attract funding and talent, potentially restoring credibility to low‑energy nuclear studies.",
+       "hu": "Az új kutatás vonzhat finanszírozást és tehetséget, ami helyreállíthatja a hitelességet az alacsony energiaű fúziós vizsgálatokban."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Energy sector",
+       "hu": "Energiaipar"
+      },
+      "text": {
+       "en": "If breakthroughs occur, cold fusion could offer a clean, abundant energy source, reshaping energy markets.",
+       "hu": "Ha áttörés jön, a hideg fúzió tiszta, bőséges energiaforrást biztosíthat, átalakítva az energia piacokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Public perception of science",
+       "hu": "A tudomány közvéleményben való megítélés"
+      },
+      "text": {
+       "en": "Reviving a once‑discredited field may increase public skepticism unless results are robust.",
+       "hu": "Egy korábban hiteltelennek nyilvánított terület újjáélesztése növelheti a közvélemény szkepticizmusát, ha az eredmények nem meggyőzőek."
+      },
+      "when": "short",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of past scandal and current revival efforts.",
+     "hu": "Az cikkben leírt múltbeli botrányra és a jelenlegi újjáélesztési erőfeszítésekre alapozva."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:23:11.640Z"
+   },
+   "hidden": false
   },
   {
    "id": "b9a0cc640310ce76",
@@ -1121,7 +1959,96 @@
    "originalTitle": "27 milliárd forintnyi pénzt nyúltak le hekkerek a Coinbase kriptotőzsdéről",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-27T14:31:03.344Z"
+   "fetchedAt": "2026-12-27T14:31:03.344Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Hackers stole 27 bn HUF from Coinbase exchange",
+     "hu": "Hekkerek 27 milliárd forintot loptak a Coinbase kriptotőzsdéről"
+    },
+    "lede": {
+     "en": "Hackers took about 27 billion forints from Coinbase’s crypto platform.",
+     "hu": "Hekkerek körülbelül 27 milliárd forintot loptak a Coinbase kriptotőzsdéről."
+    },
+    "facts": {
+     "en": [
+      "Hackers accessed Coinbase’s exchange and withdrew 27 bn HUF."
+     ],
+     "hu": [
+      "A hekkerek hozzáfértek a Coinbase tőzsdéhez és 27 milliárd forintot vontak ki."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Hackers breached Coinbase and stole 27 bn HUF.",
+      "The theft concerns the cryptocurrency trading platform.",
+      "Potential fallout includes user losses and regulatory attention."
+     ],
+     "hu": [
+      "A hekkerek betörtek a Coinbase-be és 27 milliárd forintot loptak el.",
+      "Az eset a kriptovaluta-kereskedő platformot érinti.",
+      "Következmények lehetnek felhasználói veszteségek és szabályozói beavatkozás."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Affected users may lose access to their funds, prompting withdrawals and loss of trust in the platform.",
+       "hu": "Az érintett felhasználók elveszíthetik pénzüket, ami pénzátutalásokhoz és a platformba vetett bizalom csökkenéséhez vezethet."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Coinbase",
+       "hu": "Coinbase"
+      },
+      "text": {
+       "en": "The exchange faces reputational damage and may need to strengthen security and compensate victims.",
+       "hu": "A tőzsde hírneve sérül, és valószínűleg erősebb biztonsági intézkedéseket kell bevezetnie, valamint kártérítenie a károsultakat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulators",
+       "hu": "Szabályozók"
+      },
+      "text": {
+       "en": "Authorities could increase scrutiny of crypto exchanges and consider tighter oversight rules.",
+       "hu": "A hatóságok fokozott ellenőrzést vezethetnek be a kriptotőzsdékkel szemben, és szigorúbb szabályozást fontolhatnak meg."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Crypto market",
+       "hu": "Kriptovaluta piac"
+      },
+      "text": {
+       "en": "The incident may dampen investor confidence, causing short‑term price volatility in major cryptocurrencies.",
+       "hu": "Az eset csökkentheti a befektetők bizalmát, ami rövid távú árfolyam-ingadozást idézhet elő a főbb kriptovalutákban."
+      },
+      "when": "short",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating a 27 bn HUF theft from Coinbase by hackers.",
+     "hu": "Az elemzés kizárólag a címben szereplő, a Coinbase-től 27 milliárd forintot elkövetett lopásra vonatkozó információra épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:24:32.918Z"
+   },
+   "hidden": false
   },
   {
    "id": "6d6b5e08008d4d02",
@@ -1152,6 +2079,16 @@
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-27T14:31:03.344Z"
+  },
+  {
+   "id": "f1fa903b3ab513a4",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
+   "publishedAt": "2026-12-27T05:48:37.000Z",
+   "originalTitle": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z"
   },
   {
    "id": "8c95d35c474f80aa",
@@ -1582,6 +2519,111 @@
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-27T00:43:29.988Z"
+  },
+  {
+   "id": "618dd4f1eb2ff2bb",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "publishedAt": "2026-12-26T15:00:02.000Z",
+   "originalTitle": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-28T06:21:18.703Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Analog AI Chips Target Data‑Center Power Crunch in 2027",
+     "hu": "Analóg AI chipek a 2027-es adatközponti energiahiányra célozva"
+    },
+    "lede": {
+     "en": "Mythic AI will launch the analog‑computing Vanguard chip for large‑language‑model workloads in 2027.",
+     "hu": "A Mythic AI 2027‑ben bemutatja a Vanguard analóg számítású chipet a nagy nyelvi modellekhez."
+    },
+    "facts": {
+     "en": [
+      "Mythic AI plans a 2027 release of Vanguard, an analog‑in‑memory processor for LLM workloads.",
+      "Analog computing keeps calculations in memory, reducing data movement energy and latency.",
+      "Low accuracy has limited analog use for LLMs, but companies hope power savings will outweigh it.",
+      "Data‑center GPUs spend most of their power on memory access due to the von Neumann bottleneck."
+     ],
+     "hu": [
+      "A Mythic AI 2027‑ben indítja a Vanguard nevű analóg‑memóriában számító processzort LLM‑feladatokra.",
+      "Az analóg számítás a memóriában tartja a műveleteket, csökkentve az adatmozgatás energia‑ és időigényét.",
+      "Az alacsony pontosság eddig korlátozta az analóg chipek LLM‑használatát, de a gyártók a fogyasztáscsökkenést tartják fontosnak.",
+      "Az adatközponti GPU‑k energiafelhasználásának nagy része a memóriahozzáférésből származik a von Neumann szűk keresztmetszet miatt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Mythic AI’s Vanguard will use analog in‑memory computing for LLMs.",
+      "Analog chips aim to cut data‑movement power, a major cost in data‑centers.",
+      "If accuracy improves, analog could lower energy use for large AI models."
+     ],
+     "hu": [
+      "A Mythic AI Vanguard analóg memóriában számít LLM‑ekhez.",
+      "Az analóg chipek csökkenteni kívánják az adatmozgatás energiaigényét az adatközpontokban.",
+      "Ha a pontosság javul, az analóg csökkentheti a nagy AI modellek energiafogyasztását."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Analog‑in‑memory chips could create a new hardware niche, prompting data‑center vendors to diversify beyond GPUs.",
+       "hu": "Az analóg‑memóriában számító chipek új hardverpiacot nyithatnak, így az adatközponti gyártók a GPU‑k mellett más megoldásokat is kereshetnek."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users / Cloud services",
+       "hu": "Felhasználók / Felhőszolgáltatások"
+      },
+      "text": {
+       "en": "Reduced power consumption may lower operating costs, potentially translating into cheaper AI services for end‑users.",
+       "hu": "Az energiafogyasztás csökkenése alacsonyabb üzemeltetési költségeket eredményezhet, ami végső soron olcsóbb AI‑szolgáltatásokhoz vezethet a felhasználók számára."
+      },
+      "when": "short",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "If data centers adopt analog chips at scale, the overall electricity demand of AI workloads could drop, easing carbon emissions.",
+       "hu": "Ha az adatközpontok széles körben alkalmazzák az analóg chipeket, az AI‑feladatok energiaigénye csökkenhet, ami csökkenti a szén-dioxid kibocsátást."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Successful analog AI hardware could attract investment into niche semiconductor startups, reshaping market dynamics.",
+       "hu": "A sikeres analóg AI hardver befektetéseket vonzhat a speciális félvezető startupokba, átalakítva a piaci dinamikát."
+      },
+      "when": "months",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of Mythic AI’s Vanguard launch, analog‑in‑memory benefits, and industry power‑efficiency concerns.",
+     "hu": "Az elemzés az IEEE Spectrum cikkben leírt Mythic AI Vanguard bevezetéséről, az analóg‑memóriában számítás előnyeiről és az iparág energia‑hatékonysági aggályairól származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:23:38.722Z"
+   },
+   "hidden": false
   },
   {
    "id": "a13f6c8b3eabccd2",
@@ -3457,7 +4499,100 @@
    "originalTitle": "Volkswagen is the canary in China’s automotive coal mine",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-25T17:43:08.674Z"
+   "fetchedAt": "2026-12-25T17:43:08.674Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "business",
+    "title": {
+     "en": "Volkswagen faces $6.5 billion quarterly loss amid China EV woes",
+     "hu": "A Volkswagen 6,5 milliárd dolláros negyedéves veszteséggel küzd a kínai EV válságban"
+    },
+    "lede": {
+     "en": "Volkswagen reported a $6.5 billion quarterly loss, sparking fears for its future in China’s electric‑vehicle market.",
+     "hu": "A Volkswagen 6,5 milliárd dolláros negyedéves veszteséget jelentett, ami aggodalmakat kelt a kínai elektromos autópiacon való jövőjével kapcsolatban."
+    },
+    "facts": {
+     "en": [
+      "Volkswagen Group posted a $6.5 billion loss for the latest quarter.",
+      "The loss is linked to a sharp slowdown in sales of its electric models in China.",
+      "VW previously survived the Dieselgate scandal and $33.3 billion in penalties."
+     ],
+     "hu": [
+      "A Volkswagen Group a legutóbbi negyedévben 6,5 milliárd dolláros veszteséget könyvelt.",
+      "A veszteség a kínai elektromos autóeladások drámai visszaesésével magyarázható.",
+      "A VW korábban túlélte a Dieselgate botrányt és a 33,3 milliárd dolláros bírságot."
+     ]
+    },
+    "brief": {
+     "en": [
+      "VW posted a $6.5 billion quarterly loss, its biggest drop this year.",
+      "Sales of VW’s electric cars in China have slumped sharply.",
+      "Analysts warn the loss could force restructuring or a pull‑back from the market."
+     ],
+     "hu": [
+      "A VW 6,5 milliárd dolláros negyedéves veszteséget könyvelt, ami az év legnagyobb csökkenése.",
+      "A VW elektromos autóinak kínai eladásai drámaian visszaestek.",
+      "Elemzők szerint a veszteség átszervezést vagy a piacról való visszavonulást eredményezheti."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry / Auto manufacturers",
+       "hu": "Tech ipar / Autógyártók"
+      },
+      "text": {
+       "en": "The loss may prompt other automakers to tighten EV investment plans in China, slowing the overall shift to electric vehicles.",
+       "hu": "A veszteség arra késztetheti a többi autógyártót, hogy szigorítsa az EV‑befektetéseket Kínában, ami lassíthatja az elektromos autók elterjedését."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Investors / Economy & markets",
+       "hu": "Befektetők / Gazdaság és piacok"
+      },
+      "text": {
+       "en": "Shareholders could see a decline in VW’s stock price and tighter credit terms, affecting broader market sentiment toward European car makers.",
+       "hu": "A részvényesek a VW részvényárfolyamának csökkenését és szigorúbb hitelfeltételeket tapasztalhatják, ami a európai autógyártókra vonatkozó piaci hangulatot is befolyásolja."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Policy / Regulation",
+       "hu": "Szabályozás / Politika"
+      },
+      "text": {
+       "en": "Chinese regulators may increase scrutiny of foreign EV makers, potentially tightening subsidies or imposing new compliance requirements.",
+       "hu": "A kínai szabályozók fokozottabb ellenőrzést vezethetnek be a külföldi EV‑gyártókra, ami szigorúbb támogatási feltételeket vagy új megfelelőségi követelményeket jelenthet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "A slowdown in EV rollout could delay emissions reductions targets in China, keeping reliance on internal‑combustion vehicles higher for longer.",
+       "hu": "Az EV‑bevezetés lassulása késleltetheti a kínai kibocsátáscsökkentési célok elérését, így a belső égésű járművek használata tovább maradhat magasabb szinten."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based on the article’s report of VW’s $6.5 billion loss and its link to Chinese EV sales decline.",
+     "hu": "Az elemzés a cikkben szereplő 6,5 milliárd dolláros veszteségről és a kínai EV‑eladások visszaeséséről származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:24:06.172Z"
+   },
+   "hidden": false
   },
   {
    "id": "29cfc4ebb7867d24",
@@ -6962,7 +8097,98 @@
    "originalTitle": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-24T10:16:33.100Z"
+   "fetchedAt": "2026-12-24T10:16:33.100Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "space",
+    "title": {
+     "en": "SpaceX explains Starlink limits in Ukraine amid US inquiries",
+     "hu": "A SpaceX elmagyarázza a Starlink korlátozásait Ukrajnában a kongresszusi vizsgálatok közepette"
+    },
+    "lede": {
+     "en": "SpaceX told US lawmakers how it limits Starlink service in Ukraine.",
+     "hu": "A SpaceX elmondta a kongresszusi képviselőknek, hogyan korlátozza a Starlink szolgáltatást Ukrajnában."
+    },
+    "facts": {
+     "en": [
+      "SpaceX provided details to US congressional investigators.",
+      "The company described restrictions on Starlink use in Ukraine."
+     ],
+     "hu": [
+      "A SpaceX részleteket adott át a kongresszusi vizsgálóknak.",
+      "A vállalat leírta a Starlink használatának korlátozásait Ukrajnában."
+     ]
+    },
+    "brief": {
+     "en": [
+      "SpaceX answered congressional questions about Starlink in Ukraine.",
+      "It outlined specific operational limits imposed on the service.",
+      "The disclosure comes as US oversight of the program intensifies."
+     ],
+     "hu": [
+      "A SpaceX válaszolt a kongresszusi kérdésekre a Starlink Ukrajnában való működéséről.",
+      "Leírta a szolgáltatásra vonatkozó konkrét korlátozásokat.",
+      "A nyilvánosságra hozatal a program amerikai felügyeletének fokozódását jelzi."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Policy / US oversight",
+       "hu": "Politika / amerikai felügyelet"
+      },
+      "text": {
+       "en": "Congressional scrutiny may lead to tighter regulations on how Starlink is deployed in conflict zones.",
+       "hu": "A kongresszusi vizsgálat szigorúbb szabályozáshoz vezethet a Starlink konfliktuszónákban való használatában."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Ukraine connectivity",
+       "hu": "Ukrajna kapcsolódási lehetőségei"
+      },
+      "text": {
+       "en": "Restrictions could reduce internet availability for Ukrainian users relying on Starlink.",
+       "hu": "A korlátozások csökkenthetik az internetelérhetőséget azok számára, akik a Starlinkre támaszkodnak Ukrajnában."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Technológiai ipar"
+      },
+      "text": {
+       "en": "The disclosure may influence other satellite operators' policies in war zones.",
+       "hu": "A nyilvánosságra hozatal befolyásolhatja más műholdas szolgáltatók háborús zónákra vonatkozó politikáját."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályok"
+      },
+      "text": {
+       "en": "It could spark international debate on civilian satellite use in armed conflicts.",
+       "hu": "Nemzetközi vitát indíthat a civil műholdak fegyveres konfliktusokban való használatáról."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based on the article title indicating SpaceX’s response to congressional inquiries about Starlink restrictions in Ukraine.",
+     "hu": "Az elemzés a cím alapján készült, amely a SpaceX kongresszusi vizsgálatokra adott válaszát a Starlink korlátozásairól Ukrajnában mutatja."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:24:59.597Z"
+   },
+   "hidden": false
   },
   {
    "id": "bc9b613c1d081ae6",
@@ -12018,7 +13244,84 @@
    "originalTitle": "MIT Technology Review’s most popular stories of 2026",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-22T21:26:55.550Z"
+   "fetchedAt": "2026-12-22T21:26:55.550Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "other",
+    "title": {
+     "en": "MIT Technology Review’s most popular stories of 2026",
+     "hu": "A MIT Technology Review legnépszerűbb 2026-os cikkei"
+    },
+    "lede": {
+     "en": "MIT Technology Review released a list of its most-read articles for 2026.",
+     "hu": "A MIT Technology Review közzétette a 2026‑os év legolvasottabb cikkeinek listáját."
+    },
+    "facts": {
+     "en": [
+      "MIT Technology Review published a ranking of its most popular stories for 2026"
+     ],
+     "hu": [
+      "A MIT Technology Review közzétette a 2026‑os év legnépszerűbb cikkeinek ranglistáját"
+     ]
+    },
+    "brief": {
+     "en": [
+      "MIT Technology Review compiled its 2026 most‑read stories",
+      "The list shows which tech topics attracted the most audience",
+      "It offers insight into reader interests for the year"
+     ],
+     "hu": [
+      "A MIT Technology Review összeállította a 2026‑os év legolvasottabb cikkeit",
+      "A lista megmutatja, mely technológiai témák vonzották a legtöbb olvasót",
+      "Segítséget nyújt a közönség érdeklődésének megértéséhez"
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Media industry",
+       "hu": "Médiaipar"
+      },
+      "text": {
+       "en": "The ranking highlights which tech themes resonated with readers, guiding editors and publishers toward similar content.",
+       "hu": "A ranglista rámutat, mely technológiai témák találtak fogékra, így az újságírók és kiadók hasonló anyagokra fókuszálhatnak."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Advertisers / Marketers",
+       "hu": "Hirdetők / Marketingesek"
+      },
+      "text": {
+       "en": "Advertisers can target campaigns toward the topics that proved most engaging, improving ad relevance.",
+       "hu": "A hirdetők a legnépszerűbb témákra irányíthatják kampányaikat, ezáltal növelve a hirdetések relevanciáját."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Readers / Public",
+       "hu": "Olvasók / Közönség"
+      },
+      "text": {
+       "en": "The list informs readers about trending tech discussions, potentially shaping their future reading choices.",
+       "hu": "A lista tájékoztatja az olvasókat a felkapott technológiai vitákról, befolyásolva a jövőbeli olvasási szokásaikat."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Analysis based solely on the article title indicating a popularity ranking released by MIT Technology Review.",
+     "hu": "Az elemzés kizárólag a cikk címén alapul, amely a MIT Technology Review népszerűségi ranglistáját jelzi."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-28T06:25:26.202Z"
+   },
+   "hidden": false
   },
   {
    "id": "d4ae9b0d5ffec960",
@@ -12268,1069 +13571,6 @@
    "country": "IN",
    "lang": "en",
    "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "1ccd9f5af24d40bd",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261222_fekete-autofestek-kina-vantablack",
-   "publishedAt": "2026-12-22T07:03:00.000Z",
-   "originalTitle": "Jöhetnek végre az ultrafekete autók, a fény 99,9%-át elnyeli a festék",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "other",
-    "title": {
-     "en": "Chinese maker unveils ultra‑black car paint that absorbs 99.9% of light",
-     "hu": "Kínai festékgyártó bemutatta az ultrafekete autófestéket, ami 99,9%-ban elnyeli a fényt"
-    },
-    "lede": {
-     "en": "A Chinese paint producer has launched a car coating that absorbs 99.9% of light.",
-     "hu": "Egy kínai festékgyártó új autófestéket mutatott be, amely a fény 99,9%-át nyeli el."
-    },
-    "facts": {
-     "en": [
-      "The paint is described as ultra‑black, similar to a void in space.",
-      "It is intended for use on automobiles.",
-      "Laboratory tests claim it absorbs 99.9% of incoming light."
-     ],
-     "hu": [
-      "A festéket ultra‑feketének nevezik, mintha egy űrlyuk lenne.",
-      "Autók felületére szánják.",
-      "A tesztek szerint a fény 99,9%-át elnyeli."
-     ]
-    },
-    "brief": {
-     "en": [
-      "A Chinese company released an ultra‑black automotive paint.",
-      "The coating claims to absorb 99.9% of visible light.",
-      "If adopted, it could give cars a near‑black appearance and reduce glare."
-     ],
-     "hu": [
-      "Egy kínai cég ultrafekete autófestéket hozott piacra.",
-      "A bevonat állítólag a látható fény 99,9%-át nyeli el.",
-      "Alkalmazás esetén a jármű szinte teljesen fekete lesz, csökken a visszaverődés."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Automotive design",
-       "hu": "Autóipari design"
-      },
-      "text": {
-       "en": "Designers can create vehicles with a dramatically darker look, opening new aesthetic possibilities.",
-       "hu": "A tervezők sokkal sötétebb megjelenést érhetnek el, új esztétikai lehetőségeket nyitva."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Consumer perception",
-       "hu": "Fogyasztói megítélés"
-      },
-      "text": {
-       "en": "The extreme black may be perceived as premium or futuristic, influencing buyer preferences.",
-       "hu": "Az extrém fekete prémium vagy futurisztikus benyomást kelthet, befolyásolva a vásárlói döntéseket."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Safety / Visibility",
-       "hu": "Biztonság / Láthatóság"
-      },
-      "text": {
-       "en": "Very low reflectivity could reduce visibility of vehicles in low‑light conditions, raising safety concerns.",
-       "hu": "Az alacsony visszaverődés csökkentheti a jármű láthatóságát rossz fényviszonyokban, ami biztonsági aggályokat vet fel."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Materials market",
-       "hu": "Anyagpiac"
-      },
-      "text": {
-       "en": "Success could spur demand for similar high‑absorption coatings in other sectors, expanding the market.",
-       "hu": "A siker növelheti a hasonló, nagy fényelnyelő bevonatok iránti keresletet más iparágakban is, bővítve a piacot."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article describing the new ultra‑black automotive paint and its 99.9% light‑absorption claim.",
-     "hu": "Az újságcikkben leírt új ultrafekete autófestéken és a 99,9%-os fényelnyelésen alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:31:31.254Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "2c386420a34b4b85",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iX-Workshop-Sicheres-Active-Directory-Adminrechte-mit-Tiering-schuetzen-11550281.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T07:00:00.000Z",
-   "originalTitle": "heise-Angebot: iX-Workshop: Sicheres Active Directory – Adminrechte mit Tiering schützen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "security",
-    "title": {
-     "en": "iX Workshop: Protect AD Admin Rights with Tiering",
-     "hu": "iX workshop: Az AD adminjogok védelme tieringgel"
-    },
-    "lede": {
-     "en": "The workshop shows how the Enterprise Access Model can stop privilege escalation in Active Directory.",
-     "hu": "A workshop bemutatja, hogyan akadályozza meg az Enterprise Access Model a jogosultság‑kiterjesztést az Active Directory-ban."
-    },
-    "facts": {
-     "en": [
-      "The iX workshop teaches the Enterprise Access Model.",
-      "The model aims to prevent rights expansion in an AD domain.",
-      "It uses tiered admin privileges to protect the domain."
-     ],
-     "hu": [
-      "Az iX workshop az Enterprise Access Modelt mutatja be.",
-      "A modell a jogosultság‑kiterjesztés megakadályozását célozza az AD tartományban.",
-      "Tier‑alapú adminjogokkal védi a tartományt."
-     ]
-    },
-    "brief": {
-     "en": [
-      "The workshop focuses on securing Active Directory admin rights.",
-      "It introduces a tiered privilege model to block escalation.",
-      "Applying the model can harden a company's AD domain."
-     ],
-     "hu": [
-      "A workshop az Active Directory adminjogok védelmét helyezi előtérbe.",
-      "Tier‑alapú jogosultságmodellt mutat be a kiterjesztés megakadályozására.",
-      "A modell alkalmazása megerősítheti a vállalat AD tartományát."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Security",
-       "hu": "Biztonság"
-      },
-      "text": {
-       "en": "Using tiered admin rights reduces the risk of privilege escalation attacks on the AD domain.",
-       "hu": "A tier‑alapú adminjogok csökkentik a jogosultság‑kiterjesztési támadások kockázatát az AD tartományban."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Enterprise IT",
-       "hu": "Vállalati IT"
-      },
-      "text": {
-       "en": "Organizations that adopt the model will need to restructure role assignments, which may require short‑term effort.",
-       "hu": "Azok a szervezetek, amelyek bevezetik a modellt, át kell szervezniük a szerepkör‑kiosztást, ami rövid távú erőfeszítést igényel."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Compliance / Auditing",
-       "hu": "Megfelelőség / Audit"
-      },
-      "text": {
-       "en": "Tiered admin controls can simplify proof of least‑privilege compliance for regulators.",
-       "hu": "A tier‑alapú adminvezérlés egyszerűsítheti a legkisebb jogosultság elvének megfelelőségét a szabályozók számára."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Market for security training",
-       "hu": "Biztonsági képzési piac"
-      },
-      "text": {
-       "en": "The workshop may increase demand for similar AD hardening courses and consulting services.",
-       "hu": "A workshop növelheti a hasonló AD‑keményítő képzések és tanácsadási szolgáltatások iránti keresletet."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the workshop description that promotes the Enterprise Access Model for tiered AD admin rights.",
-     "hu": "Az elemzés a workshop leírásán alapul, amely az Enterprise Access Modelt és a tier‑alapú AD adminjogokat népszerűsíti."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:31:58.179Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "fecca1b948acbc4c",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
-   "publishedAt": "2026-12-22T06:46:28.000Z",
-   "originalTitle": "China calls new U.S. chip export restrictions ‘egregious’",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "515914f1ae156a0b",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/gadgets/dyson-launches-v8-cyclone-vacuum-cleaner-in-india/article71844078.ece",
-   "publishedAt": "2026-12-22T06:42:58.000Z",
-   "originalTitle": "Dyson launches V8 Cyclone vacuum cleaner in India",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Dyson launches V8 Cyclone vacuum in India",
-     "hu": "A Dyson elindítja a V8 Cyclone porszívót Indiában"
-    },
-    "lede": {
-     "en": "Dyson introduced its V8 Cyclone vacuum cleaner to the Indian market.",
-     "hu": "A Dyson bevezette a V8 Cyclone porszívót az indiai piacra."
-    },
-    "facts": {
-     "en": [
-      "Dyson launched the V8 Cyclone vacuum cleaner in India.",
-      "The V8 Cyclone uses a battery unit with seven cells to power the system."
-     ],
-     "hu": [
-      "A Dyson elindította a V8 Cyclone porszívót Indiában.",
-      "A V8 Cyclone egy hétcellás akkumulátort használ a rendszer energiaellátásához."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Dyson entered the Indian vacuum market with the V8 Cyclone model.",
-      "The device is powered by a seven‑cell battery pack.",
-      "Launch expands Dyson's product range and targets premium home‑appliance buyers."
-     ],
-     "hu": [
-      "A Dyson a V8 Cyclone modellel belép az indiai porszívópiacra.",
-      "A készülék hétcellás akkumulátorral működik.",
-      "A bevezetés bővíti a Dyson termékkínálatát és a prémium háztartási vásárlókat célozza."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Dyson's entry adds a high‑end competitor, prompting other brands to upgrade features.",
-       "hu": "A Dyson belépése magas szintű versenyt hoz, ami arra készteti a többi márkát, hogy fejlettebb funkciókat kínáljon."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Consumers",
-       "hu": "Fogyasztók"
-      },
-      "text": {
-       "en": "Indian buyers gain access to a premium cordless vacuum, potentially raising expectations for battery performance.",
-       "hu": "Az indiai vásárlók prémium vezeték nélküli porszívóhoz jutnak, ami növelheti az akkumulátor teljesítményével kapcsolatos elvárásokat."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Battery market",
-       "hu": "Akkumulátor piac"
-      },
-      "text": {
-       "en": "Demand for seven‑cell lithium‑ion packs may increase, supporting local battery suppliers.",
-       "hu": "A hétcellás lítium‑ion akkumulátorok iránti kereslet nőhet, ami a helyi akkumulátorgyártók számára előnyös."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Environment",
-       "hu": "Környezet"
-      },
-      "text": {
-       "en": "Higher sales of cordless vacuums could raise e‑waste unless recycling programs are expanded.",
-       "hu": "A vezeték nélküli porszívók növekvő eladása növelheti az elektronikai hulladékot, ha a recikklő programok nem bővülnek."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article stating Dyson's launch and the seven‑cell battery detail.",
-     "hu": "Az alapján, hogy a cikk a Dyson indiai bevezetéséről és a hétcellás akkumulátorról szól."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:32:25.061Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "c1e0c8d8fc7e3ffe",
-   "sourceId": "telex",
-   "url": "https://telex.hu/techtud/2026/12/22/openai-mesterseges-intelligencia-modellek-kivalasztott-cegek-csipek-kiberbiztonsagi-resek",
-   "publishedAt": "2026-12-22T06:32:33.000Z",
-   "originalTitle": "Az OpenAI hozzáférést ad csúcskategóriás modelljeihez néhány cégnek és kutatónak",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "ai",
-    "title": {
-     "en": "OpenAI grants select firms access to top AI models",
-     "hu": "OpenAI hozzáférést ad csúcskategóriás modelljeihez néhány cégnek"
-    },
-    "lede": {
-     "en": "OpenAI is letting a limited group of companies and researchers use its most advanced models, starting with GPT‑Ada.",
-     "hu": "Az OpenAI néhány cégnek és kutatónak engedélyezi csúcskategóriás modelljei, köztük a GPT‑Ada használatát."
-    },
-    "facts": {
-     "en": [
-      "OpenAI will provide access to its most advanced models to a select set of companies and researchers.",
-      "The models are capable of designing chips and uncovering critical cybersecurity vulnerabilities.",
-      "The first model made available under the program is GPT‑Ada."
-     ],
-     "hu": [
-      "Az OpenAI hozzáférést biztosít csúcskategóriás modelljeihez korlátozott számú cégnek és kutatónak.",
-      "A modellek képesek chip‑tervezésre és fontos kiberbiztonsági rések feltárására.",
-      "A programban elsőként a GPT‑Ada válik elérhetővé."
-     ]
-    },
-    "brief": {
-     "en": [
-      "OpenAI opens its top AI models to a limited partner group.",
-      "Models can design semiconductor chips and spot security flaws.",
-      "GPT‑Ada is the first model offered in this access program."
-     ],
-     "hu": [
-      "Az OpenAI korlátozott partnercsoportnak nyitja meg csúcskategóriás AI modelljeit.",
-      "A modellek chip‑tervezésre és biztonsági rések felderítésére alkalmasak.",
-      "A GPT‑Ada az elsőként elérhető modell."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Companies gaining early access can integrate advanced AI into product development, giving them a competitive edge.",
-       "hu": "A hozzáférést kapó cégek korai AI‑integrációval versenyelőnyhöz juthatnak a termékfejlesztésben."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Security research",
-       "hu": "Biztonsági kutatás"
-      },
-      "text": {
-       "en": "Researchers can use the models to discover new vulnerabilities faster, improving overall cyber‑defense capabilities.",
-       "hu": "A kutatók gyorsabban tudnak új sebezhetőségeket feltárni, ezáltal erősödik a kiberbiztonság."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Chip design",
-       "hu": "Chip tervezés"
-      },
-      "text": {
-       "en": "AI‑assisted chip design may shorten development cycles and reduce costs for participating firms.",
-       "hu": "Az AI‑támogatott chiptervezés lerövidítheti a fejlesztési ciklusokat és csökkentheti a költségeket a résztvevő cégeknél."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Broader market",
-       "hu": "Szélesebb piac"
-      },
-      "text": {
-       "en": "Limited early access could create a gap between firms with AI tools and those without, influencing market dynamics.",
-       "hu": "A korlátozott korai hozzáférés piaci szakadékot hozhat létre a AI‑eszközökkel rendelkező és azok nélküli vállalatok között."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of OpenAI’s selective access program and the capabilities of the models.",
-     "hu": "Az OpenAI által bevezetett korlátozott hozzáférési program és a modellek képességei alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:32:51.942Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "c9851963b6de5c4a",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "publishedAt": "2026-12-22T06:30:00.000Z",
-   "originalTitle": "heise+ | Angriffe durch KI-Agenten: Wie Sie sich schützen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "978944f03e96e839",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T06:24:00.000Z",
-   "originalTitle": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "7da22ac44af843be",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T05:41:00.000Z",
-   "originalTitle": "Starship: Fangversuch bei 16. Testflug gelungen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "046328aa740883e1",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T05:15:00.000Z",
-   "originalTitle": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "f10eae367394cbc8",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T05:02:00.000Z",
-   "originalTitle": "Heimkino-Jahresrückblick: Unsere liebsten Filme 2026",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "ec48c28033a99858",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-updates-claudes-rules-to-better-police-ai/article71843698.ece",
-   "publishedAt": "2026-12-22T04:45:46.000Z",
-   "originalTitle": "Anthropic updates Claude's rules to better police AI",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "ai",
-    "title": {
-     "en": "Anthropic revises Claude's rules for stronger AI oversight",
-     "hu": "Az Anthropic frissíti Claude szabályait a szigorúbb AI felügyeletért"
-    },
-    "lede": {
-     "en": "Anthropic has updated the rule set governing its Claude model to improve AI policing.",
-     "hu": "Az Anthropic frissítette a Claude modellre vonatkozó szabályrendszert a mesterséges intelligencia felügyeletének javítása érdekében."
-    },
-    "facts": {
-     "en": [
-      "Anthropic first published a constitution for Claude in January.",
-      "The company has now revised Claude's rules to better police AI behavior."
-     ],
-     "hu": [
-      "Az Anthropic januárban publikálta Claude alkotmányát.",
-      "A vállalat most felülvizsgálta Claude szabályait a mesterséges intelligencia jobb felügyelete érdekében."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Anthropic released a Claude constitution in January.",
-      "It has now updated the model's rule set for tighter AI control.",
-      "The changes aim to reduce risky outputs and improve safety."
-     ],
-     "hu": [
-      "Az Anthropic januárban kiadta Claude alkotmányát.",
-      "Most frissítette a modell szabályrendszerét a szigorúbb AI-ellenőrzésért.",
-      "A módosítások a kockázatos válaszok csökkentését és a biztonság növelését célozzák."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "Stricter rules should lower the chance of harmful or misleading responses, increasing user confidence.",
-       "hu": "A szigorúbb szabályok csökkenthetik a káros vagy félrevezető válaszok valószínűségét, ezáltal növelve a felhasználók bizalmát."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Anthropic's move may push other AI firms to adopt similar governance frameworks.",
-       "hu": "Az Anthropic lépése arra ösztönözheti a többi AI vállalatot, hogy hasonló irányítási kereteket vezessenek be."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Regulators",
-       "hu": "Szabályozók"
-      },
-      "text": {
-       "en": "Demonstrating proactive rule updates could ease regulatory pressure on Anthropic.",
-       "hu": "Az önkéntes szabályfrissítés csökkentheti a szabályozók nyomását az Anthropicra."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global AI safety landscape",
-       "hu": "Globális AI biztonsági környezet"
-      },
-      "text": {
-       "en": "If effective, the updated rules may become a reference point for future AI safety standards worldwide.",
-       "hu": "Ha hatékony, a frissített szabályok referenciaértékké válhatnak a globális AI biztonsági szabványok számára."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article stating Anthropic's January constitution and the recent rule update.",
-     "hu": "Az alapján, hogy a cikk említi az Anthropic januári alkotmányát és a legújabb szabályfrissítést."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T21:31:32.558Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "e3df7bae28360bf6",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/openai-offers-some-partners-advanced-ai-models-unavailable-to-public/article71843701.ece",
-   "publishedAt": "2026-12-22T04:40:54.000Z",
-   "originalTitle": "OpenAI offers some partners advanced AI models unavailable to public",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "e48197ad8fc938f0",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T04:40:00.000Z",
-   "originalTitle": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "508ff0e31ef081ce",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/article71843711.ece",
-   "publishedAt": "2026-12-22T04:28:22.000Z",
-   "originalTitle": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "51c81128c9e56b22",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/meta-launches-teen-safety-controls-for-instagram-facebook-in-us/article71825578.ece",
-   "publishedAt": "2026-12-22T04:14:14.000Z",
-   "originalTitle": "Meta launches teen safety controls for Instagram, Facebook in U.S.",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "8d1313514654615e",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-22T04:05:00.000Z",
-   "originalTitle": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "7a602a63a818ef9b",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-   "publishedAt": "2026-12-22T03:49:39.000Z",
-   "originalTitle": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "space",
-    "title": {
-     "en": "SpaceX says Starship is now operational, with caveats",
-     "hu": "A SpaceX szerint a Starship most már üzemképes, de vannak korlátai"
-    },
-    "lede": {
-     "en": "SpaceX officials announced that Starship is considered operational, though still facing some issues.",
-     "hu": "A SpaceX vezetői bejelentették, hogy a Starship üzemképesnek tekinthető, bár még vannak problémák."
-    },
-    "facts": {
-     "en": [
-      "Vice president of launch Kiko Dontchev said Starship is operational during a live broadcast.",
-      "A Super Heavy booster is being tested at Launch Complex 39A in Florida.",
-      "The Starship upper stage will be shipped from Texas to Florida in the coming weeks.",
-      "All 16 Starship flights so far have launched from Starbase, Texas, with the 2027 campaign planned for Florida."
-     ],
-     "hu": [
-      "A SpaceX indítási alelnöke, Kiko Dontchev közölte, hogy a Starship üzemképes.",
-      "Egy Super Heavy hajtóművet tesztelnek a floridai 39A indítókomplexumban.",
-      "A Starship felső szakaszát a közeljövőben Texasból Floridába szállítják.",
-      "Az eddigi 16 Starship repülés mind Starbase-ről indult, a 2027-es kampány Floridában lesz."
-     ]
-    },
-    "brief": {
-     "en": [
-      "SpaceX declares Starship operational, but notes remaining caveats.",
-      "Testing continues on a Super Heavy booster at NASA’s Florida launch site.",
-      "Future flights will shift from Texas to Florida starting in 2027."
-     ],
-     "hu": [
-      "A SpaceX úgy nyilatkozik, hogy a Starship üzemképes, de vannak fennmaradó korlátok.",
-      "A Super Heavy hajtómű tesztelése folyik a NASA floridai indítóhelyén.",
-      "A jövőbeni repülések 2027-től Texas helyett Floridából indulnak."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Space industry",
-       "hu": "Űripar"
-      },
-      "text": {
-       "en": "Labeling Starship operational may attract more commercial and government launch contracts, accelerating market adoption.",
-       "hu": "Az, hogy a Starship üzemképesnek nyilvánítják, vonzóbbá teheti a kereskedelmi és kormányzati indítási szerződéseket, felgyorsítva a piaci elterjedést."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "US launch infrastructure",
-       "hu": "Amerikai indítóinfrastruktúra"
-      },
-      "text": {
-       "en": "Testing at Launch Complex 39A signals increased use of NASA facilities for private launches, potentially reshaping site utilization.",
-       "hu": "A 39A komplexumban végzett tesztek azt mutatják, hogy a NASA létesítményeket egyre inkább magánindításokhoz használják, ami átalakíthatja a helyhasználatot."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Regional economies",
-       "hu": "Regionális gazdaságok"
-      },
-      "text": {
-       "en": "Moving the 2027 campaign to Florida could boost local jobs and supply chains, while reducing activity at Starbase.",
-       "hu": "A 2027-es kampány Floridába költözése növelheti a helyi munkahelyeket és ellátási láncokat, miközben csökkenti a Starbase-hez kapcsolódó tevékenységet."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global space competition",
-       "hu": "Globális űrverseny"
-      },
-      "text": {
-       "en": "An operational Starship may pressure rival launch providers to accelerate their heavy‑lift development.",
-       "hu": "Az üzemképes Starship nyomást gyakorolhat a versenytársak nehéz emelésű rakétáira, hogy felgyorsítsák fejlesztésüket."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on statements from SpaceX launch VP and details of testing and launch plans in the article.",
-     "hu": "A SpaceX indítási alelnök nyilatkozatán és a cikkben leírt tesztelési és indítási terveken alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:33:19.176Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "1b722ac0085456c0",
-   "sourceId": "hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-launches-claude-56-models-with-tighter-safeguards/article71843715.ece",
-   "publishedAt": "2026-12-22T03:05:27.000Z",
-   "originalTitle": "Anthropic launches Claude 5.6 models with tighter safeguards",
-   "country": "IN",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "e24bfe292296235d",
-   "sourceId": "bbc",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "publishedAt": "2026-12-22T02:55:57.000Z",
-   "originalTitle": "US passes bill to ban prediction market bets on death and war",
-   "country": "GB",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "policy",
-    "title": {
-     "en": "US Senate passes ban on death and war prediction bets",
-     "hu": "Az USA elfogadta a halál- és háborúfogadások tiltását"
-    },
-    "lede": {
-     "en": "Congress approved legislation prohibiting prediction markets from offering bets on death and war outcomes.",
-     "hu": "A Kongresszus elfogadott egy törvényt, amely megtiltja a predikciós piacoknak a halálra és háborúra vonatkozó fogadásokat."
-    },
-    "facts": {
-     "en": [
-      "The US passed a bill banning prediction market bets on death and war.",
-      "The legislation targets platforms that allow such wagers.",
-      "The move follows scrutiny after users profited from controversial bets."
-     ],
-     "hu": [
-      "Az USA elfogadott egy törvényt, amely tiltja a halálra és háborúra vonatkozó predikciós fogadásokat.",
-      "A jogszabály a ilyen fogadásokat kínáló platformokat célozza.",
-      "A lépés a felhasználók vitatott nyereségei után fokozott ellenőrzésre reagál."
-     ]
-    },
-    "brief": {
-     "en": [
-      "US Congress passes law banning death and war prediction bets.",
-      "Platforms offering such wagers must cease these markets.",
-      "The ban responds to public concern over profit from tragic events."
-     ],
-     "hu": [
-      "Az USA Kongresszusa elfogadja a halál- és háborúfogadások tiltását.",
-      "A platformoknak le kell állítaniuk ezeket a piacokat.",
-      "A tiltás a nyilvános aggodalomra reagál, hogy ne legyen profit a tragédiákból."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Prediction‑market operators will need to redesign or shut down affected products, incurring compliance costs.",
-       "hu": "A predikciós piac üzemeltetőinek át kell alakítaniuk vagy le kell állítaniuk az érintett termékeket, ami megfelelési költségeket jelent."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "People who bet on such outcomes lose a venue, reducing opportunities for speculative profit on tragic events.",
-       "hu": "Azok a felhasználók, akik ilyen eseményekre fogadnak, elveszítik a platformot, csökken a spekulatív nyereség lehetősége."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "The ban may shift betting volume to unregulated or offshore services, affecting tax revenue and market oversight.",
-       "hu": "A tiltás a fogadási volument szabályozatlan vagy külföldi szolgáltatók felé terelheti, befolyásolva az adóbevételeket és a piaci felügyeletet."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global rules",
-       "hu": "Nemzetközi szabályozás"
-      },
-      "text": {
-       "en": "Other countries may consider similar legislation, influencing international standards for prediction markets.",
-       "hu": "Más országok is fontolóra vehetik a hasonló szabályozást, ami befolyásolhatja a nemzetközi predikciós piacokra vonatkozó normákat."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article stating the US passed a bill banning death and war prediction bets after scrutiny of platforms.",
-     "hu": "Az alapján, hogy a cikk szerint az USA elfogadta a halálra és háborúra vonatkozó predikciós fogadások tiltását a platformok ellenőrzése után."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:33:46.337Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "73718ec6f837737c",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "publishedAt": "2026-12-21T23:05:26.000Z",
-   "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "chips",
-    "title": {
-     "en": "Congress pushes three chip export control bills",
-     "hu": "A Kongress három chip-export szabályozási törvényjavaslatot nyújt be"
-    },
-    "lede": {
-     "en": "The House and Senate sent three bills tightening chip export oversight to the president.",
-     "hu": "A Képviselőház és a Szenátus három törvényjavaslatot küldött el a chip-export felügyelet szigorítására a elnöknek."
-    },
-    "facts": {
-     "en": [
-      "Congress forwarded three chip export control bills to President Donald Trump.",
-      "The House voted 331‑0 to approve the package containing the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act.",
-      "The Senate passed the legislation by unanimous consent after it failed to attach it to a broader defense spending bill."
-     ],
-     "hu": [
-      "A Kongresszusi három chip-export szabályozási törvényjavaslatot elküldte Donald Trump elnöknek.",
-      "A Képviselőház 331‑0 szavazattal fogadta el a csomagot, amely az AI OVERWATCH, a MATCH és a Chip Security törvényeket tartalmazza.",
-      "A Szenátus egyhangú beleegyezéssel fogadta el a jogszabályokat, miután nem sikerült egy szélesebb védelmi költségvetési csomaghoz kapcsolni őket."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Three bills aim to tighten U.S. oversight of chip exports.",
-      "House approved them unanimously; Senate followed by consent.",
-      "Bills target AI chips and manufacturing equipment amid Nvidia scandal."
-     ],
-     "hu": [
-      "Három törvényjavaslat a chip-export szigorúbb felügyeletét célozza.",
-      "A Képviselőház egyhangúlag, a Szenátus pedig beleegyezéssel fogadta el őket.",
-      "A jogszabályok az AI chipeket és gyártóberendezéseket érintik a Nvidia botrány fényében."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Stricter export rules could limit U.S. chip makers' sales to foreign AI firms, raising compliance costs.",
-       "hu": "A szigorúbb exportszabályok korlátozhatják az amerikai chipgyártók értékesítését külföldi AI vállalatoknak, növelve a megfelelési költségeket."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Security",
-       "hu": "Biztonság"
-      },
-      "text": {
-       "en": "Increased oversight aims to prevent advanced chips from reaching hostile actors, improving national security.",
-       "hu": "A fokozott felügyelet célja, hogy megakadályozza a fejlett chipek ellenséges felekhez jutását, ezáltal javítva a nemzetbiztonságot."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Export restrictions may shift global chip supply chains, affecting trade balances and market prices.",
-       "hu": "Az exportkorlátozások átrendezhetik a globális chip-ellátási láncokat, befolyásolva a kereskedelmi mérleget és a piaci árakat."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global rules",
-       "hu": "Nemzetközi szabályozás"
-      },
-      "text": {
-       "en": "U.S. action could prompt allied nations to adopt similar export controls, shaping international tech policy.",
-       "hu": "Az amerikai lépés arra ösztönözheti a szövetséges országokat, hogy hasonló exportkorlátozásokat vezessenek be, ezáltal formálva a nemzetközi tech politikát."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of the bills and congressional actions.",
-     "hu": "Az cikkben leírt törvényjavaslatok és a kongresszusi lépések alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:34:13.495Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "b0ea751079b32d96",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-   "publishedAt": "2026-12-21T22:37:01.000Z",
-   "originalTitle": "Congress approves warrantless surveillance — but swears change is coming",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "314d3d23b46816e4",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-   "publishedAt": "2026-12-21T22:11:56.000Z",
-   "originalTitle": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z"
-  },
-  {
-   "id": "15c463d157b859c8",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "publishedAt": "2026-12-21T21:52:38.000Z",
-   "originalTitle": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-22T07:31:27.066Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "chips",
-    "title": {
-     "en": "Congress moves to curb China's AI chip progress",
-     "hu": "A Kongress lépései a kínai AI chip fejlesztés lassítására"
-    },
-    "lede": {
-     "en": "Congress passed legislation aimed at slowing China's development of advanced AI chips.",
-     "hu": "A Kongresszusi törvénycsomag a kínai fejlett AI chipek fejlesztésének lassítását célozza."
-    },
-    "facts": {
-     "en": [
-      "Nvidia CEO Jensen Huang’s comments prompted congressional action.",
-      "Congress approved sweeping measures to restrict AI chip technology to China."
-     ],
-     "hu": [
-      "A Nvidia vezérigazgatójának, Jensen Huangnak a megjegyzései ösztönözték a kongresszusi lépéseket.",
-      "A Kongresszusi törvénycsomag széles körű korlátozásokat vezet be az AI chip technológia Kínába való exportjára."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Nvidia CEO’s remarks sparked a political response.",
-      "Congress enacted broad restrictions on AI chip exports to China.",
-      "The move aims to delay China’s advanced AI capabilities."
-     ],
-     "hu": [
-      "A Nvidia vezérigazgatójának megjegyzései politikai reakciót váltottak ki.",
-      "A Kongresszusi törvénycsomag széles körű AI chip exportkorlátozásokat vezet be Kínába.",
-      "A cél Kína fejlett AI képességeinek késleltetése."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "US chip makers may see reduced sales to China, prompting a shift toward domestic or allied markets.",
-       "hu": "Az amerikai chipgyártók eladásaik Kínába csökkenhetnek, ami a hazai vagy szövetséges piacokra való átcsoportosulást ösztönözheti."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "China AI development",
-       "hu": "Kínai AI fejlesztés"
-      },
-      "text": {
-       "en": "Access to cutting‑edge AI chips will be limited, likely slowing progress on high‑performance models.",
-       "hu": "A legmodernebb AI chipekhez való hozzáférés korlátozása valószínűleg lassítja a nagy teljesítményű modellek fejlesztését."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Geopolitical tech competition",
-       "hu": "Geopolitikai technológiai verseny"
-      },
-      "text": {
-       "en": "The legislation intensifies the tech rivalry between the US and China, potentially prompting retaliatory measures.",
-       "hu": "A törvény fokozza az USA és Kína közötti technológiai rivalizálást, ami esetleg válaszlépéseket válthat ki."
-      },
-      "when": "long",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Global supply chains",
-       "hu": "Globális ellátási láncok"
-      },
-      "text": {
-       "en": "Export controls could reshape semiconductor supply routes, encouraging diversification away from China.",
-       "hu": "Az exportkorlátozások átalakíthatják a félvezető ellátási láncokat, és a Kínától való diverzifikációt ösztönözhetik."
-      },
-      "when": "months",
-      "confidence": "likely"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s statement that Congress passed sweeping measures to slow China’s AI chip development after Nvidia CEO comments.",
-     "hu": "Az alapján, hogy a cikk szerint a Kongresszus széles körű intézkedéseket hozott Kína AI chip fejlesztésének lassítására a Nvidia vezérigazgatójának megjegyzései után."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-22T07:34:40.509Z"
-   },
-   "hidden": false
   }
  ]
 }
