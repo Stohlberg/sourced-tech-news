@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:57:47.355Z",
+ "generatedAt": "2026-12-30T06:16:30.214Z",
  "schedule": {
   "updatesPerDay": 2,
   "storiesPerRun": 12,
@@ -33,7 +33,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 2
+    "new": 0
    }
   },
   {
@@ -63,7 +63,7 @@
    "health": {
     "ok": true,
     "items": 50,
-    "new": 8
+    "new": 0
    }
   },
   {
@@ -78,7 +78,7 @@
    "health": {
     "ok": true,
     "items": 10,
-    "new": 9
+    "new": 2
    }
   },
   {
@@ -93,7 +93,7 @@
    "health": {
     "ok": true,
     "items": 21,
-    "new": 0
+    "new": 2
    }
   },
   {
@@ -108,7 +108,7 @@
    "health": {
     "ok": true,
     "items": 150,
-    "new": 22
+    "new": 5
    }
   },
   {
@@ -123,7 +123,7 @@
    "health": {
     "ok": true,
     "items": 22,
-    "new": 2
+    "new": 0
    }
   },
   {
@@ -138,7 +138,7 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 10
+    "new": 2
    }
   },
   {
@@ -151,8 +151,9 @@
    "rating": "Reuters Institute Digital News Report 2026: most used online news site in Hungary, trusted by 41%.",
    "enabled": true,
    "health": {
-    "ok": false,
-    "error": "HTTP 403"
+    "ok": true,
+    "items": 5,
+    "new": 5
    }
   },
   {
@@ -167,11 +168,1040 @@
    "health": {
     "ok": true,
     "items": 60,
-    "new": 3
+    "new": 7
    }
   }
  ],
  "items": [
+  {
+   "id": "1502a675260e5060",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
+   "publishedAt": "2026-12-30T05:54:05.000Z",
+   "originalTitle": "Google says hacker accessed code from two AI models",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Google reports hacker accessed code from two AI models",
+     "hu": "A Google bejelentette, hogy hackerek kódot loptak két AI-modellből"
+    },
+    "lede": {
+     "en": "Google said a hacker accessed code from two of its AI models but did not confirm if model weights were stolen.",
+     "hu": "A Google közölte, hogy egy hacker hozzáfért két AI-modell kódjához, de nem nyilatkozott a modell súlyok esetleges másolásáról."
+    },
+    "facts": {
+     "en": [
+      "A hacker accessed code from two Google AI models.",
+      "Google did not state whether the underlying model weights were copied."
+     ],
+     "hu": [
+      "Egy hacker hozzáfért két Google AI-modell kódjához.",
+      "A Google nem nyilatkozott arról, hogy a modell súlyok másolásra kerültek-e."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Google disclosed a breach affecting code of two AI models.",
+      "No comment was given on theft of model weights.",
+      "The incident raises concerns about AI security."
+     ],
+     "hu": [
+      "A Google bejelentette, hogy két AI-modell kódját feltörték.",
+      "Nem nyilatkoztak a modell súlyok esetleges ellopásáról.",
+      "Az eset AI-biztonsági aggodalmakat vet fel."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "The breach highlights vulnerabilities in protecting AI code, prompting firms to tighten access controls.",
+       "hu": "A feltörés rámutat az AI-kód védelmének gyengeségeire, ami a vállalatokat a hozzáférés szabályozásának szigorítására ösztönözheti."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Uncertainty about weight theft may affect trust in AI model licensing and sharing practices.",
+       "hu": "A modell súlyok esetleges ellopásának bizonytalansága befolyásolhatja a bizalmat az AI-modell licencelés és megosztás iránt."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If weights were stolen, competitors could replicate capabilities, potentially impacting Google's AI revenue.",
+       "hu": "Ha a súlyok ellopták, a versenytársak lemásolhatják a képességeket, ami a Google AI bevételeire hatással lehet."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Incidents like this may accelerate regulatory focus on AI security standards worldwide.",
+       "hu": "Az ilyen esetek felgyorsíthatják a globális AI-biztonsági szabályozások szigorítását."
+      },
+      "when": "long",
+      "confidence": "likely"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating the hacker accessed code from two AI models and Google's lack of comment on weight copying.",
+     "hu": "Az alapján, hogy a cikk szerint egy hacker hozzáfért két AI-modell kódjához, és a Google nem nyilatkozott a modell súlyok másolásáról."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:16:34.287Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "80a0012ebb501650",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/30/google-gemini-kod-lopas-hekkertamadas",
+   "publishedAt": "2026-12-30T05:34:15.000Z",
+   "originalTitle": "Hekkerek ellopták a Google legfejlettebb MI-modelljének kódját",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Hackers stole code from Google's top AI model",
+     "hu": "Hekkerek ellopták a Google legfejlettebb MI-modelljének kódját"
+    },
+    "lede": {
+     "en": "Hackers accessed and stole code from two Google AI systems.",
+     "hu": "A hekkerek hozzáfértek és ellopták két Google MI-rendszer kódját."
+    },
+    "facts": {
+     "en": [
+      "Hackers accessed the code of two Google AI systems.",
+      "It is likely the first publicized cyber‑attack that stole code from a major AI company."
+     ],
+     "hu": [
+      "A hekkerek hozzáfértek két Google MI‑rendszer kódjához.",
+      "Valószínűleg ez az első nyilvánosságra került kibertámadás, amely egy nagy MI‑vállalattól lopott kódot."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Hackers breached two Google AI systems and stole their source code.",
+      "The breach is considered the first known case of code theft from a major AI firm.",
+      "Google has not disclosed further details about the impact or response."
+     ],
+     "hu": [
+      "A hekkerek behatoltak két Google MI‑rendszerbe és ellopták a forráskódot.",
+      "A támadást az első ismert esetnek tekintik, amikor nagy MI‑vállalattól loptak kódot.",
+      "A Google nem közölt további részleteket a hatásról vagy a válaszlépésekről."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "The incident highlights vulnerabilities in AI development pipelines, prompting firms to tighten code‑access controls.",
+       "hu": "Az eset rámutat az MI‑fejlesztési folyamatok sebezhetőségére, ami arra készteti a cégeket, hogy szigorúbb kódhozzáférési szabályokat vezessenek be."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "Successful theft may encourage more attacks on AI assets, increasing focus on cybersecurity measures for ML models.",
+       "hu": "A sikeres lopás valószínűleg több támadást ösztönöz az MI‑eszközök ellen, így erősödik a gépi tanulási modellek kibervédelmének hangsúlya."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "If stolen code is used elsewhere, it could erode competitive advantage and affect Google's AI product revenue.",
+       "hu": "Ha a lopott kódot mások felhasználják, az csökkentheti a Google versenyelőnyét és befolyásolhatja az AI‑termékek bevételeit."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "The breach may accelerate regulatory discussions on protecting AI intellectual property and mandatory breach disclosures.",
+       "hu": "Az incidens felgyorsíthatja a szabályozási vitákat az MI‑szellemi tulajdon védelméről és a kötelező adatvédelmi bejelentésekről."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating hackers accessed two Google AI system codes, marking a first publicized AI code theft.",
+     "hu": "Az alapján, hogy a cikk szerint a hekkerek hozzáfértek két Google MI‑rendszer kódjához, ami az első nyilvános AI‑kódlopás."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:17:01.091Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "b7b421e1ff4d714b",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-30T05:10:00.000Z",
+   "originalTitle": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "chips",
+    "title": {
+     "en": "Bit‑Rauschen podcast reviews the turbulent chip year 2026",
+     "hu": "A Bit‑Rauschen podcast a turbulens chip‑évet 2026‑ban összegzi"
+    },
+    "lede": {
+     "en": "The Bit‑Rauschen podcast episode 2026/26 recaps a year marked by RAM shortages, Nvidia troubles and tight component supplies.",
+     "hu": "A Bit‑Rauschen 2026/26‑os epizódja áttekinti a RAM‑válság, az Nvidia‑krízis és a szűk komponensellátás által jellemzett évet."
+    },
+    "facts": {
+     "en": [
+      "2026 was characterised by a RAM crisis, an Nvidia crisis and scarce components.",
+      "New products launched included the MacBook Neo and Intel Core 300 series.",
+      "The episode is the 2026/26 installment of the Bit‑Rauschen podcast."
+     ],
+     "hu": [
+      "2026‑ban RAM‑válság, Nvidia‑krízis és szűk komponensellátás jellemezte a piacot.",
+      "Új termékek jelentek meg, köztük a MacBook Neo és az Intel Core 300 sorozat.",
+      "Ez a Bit‑Rauschen podcast 2026/26‑os epizódja."
+     ]
+    },
+    "brief": {
+     "en": [
+      "2026 saw severe RAM shortages and supply bottlenecks.",
+      "Nvidia faced a crisis that impacted the broader chip market.",
+      "Apple and Intel released the MacBook Neo and Core 300 amid the turmoil."
+     ],
+     "hu": [
+      "2026‑ban súlyos RAM‑hiány és ellátási szűkület volt.",
+      "Az Nvidia‑krízis hatással volt a chip‑piacra.",
+      "Az Apple és az Intel a zűrzavar közepén mutatta be a MacBook Neo‑t és a Core 300‑at."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Supply constraints forced manufacturers to adjust production schedules and prioritize high‑margin products.",
+       "hu": "Az ellátási szűkösség miatt a gyártók a termelési ütemterveket módosították, és a magasabb árrésű termékekre fókuszáltak."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users / Consumers",
+       "hu": "Felhasználók / Fogyasztók"
+      },
+      "text": {
+       "en": "Customers faced higher prices and longer wait times for RAM‑intensive devices.",
+       "hu": "A vásárlók magasabb árakat és hosszabb szállítási időt tapasztaltak RAM‑igényes eszközök esetén."
+      },
+      "when": "short",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Economy & markets",
+       "hu": "Gazdaság és piacok"
+      },
+      "text": {
+       "en": "The crises contributed to volatility in semiconductor stocks and pressured overall tech sector valuations.",
+       "hu": "A krízisek volatilitást okoztak a félvezető részvényekben, és nyomást gyakoroltak a tech szektor általános értékelésére."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Global rules",
+       "hu": "Globális szabályozás"
+      },
+      "text": {
+       "en": "Governments may consider tighter export controls on critical components to stabilise supply chains.",
+       "hu": "A kormányok szigorúbb exportkorlátozásokat fontolhatnak meg a kritikus alkatrészekre a láncok stabilizálása érdekében."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the podcast summary stating the RAM crisis, Nvidia crisis, component scarcity and product launches.",
+     "hu": "A podcast összefoglalója alapján, amely említi a RAM‑válságot, Nvidia‑krízist, az alkatrészszűkösséget és az új termékek bevezetését."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:17:27.977Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "eebc8a83bc01d562",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
+   "publishedAt": "2026-12-30T04:55:26.000Z",
+   "originalTitle": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "US regulator widens Tesla door‑handle investigation to 3.7 million cars",
+     "hu": "Az amerikai szabályozó kiterjeszti a Tesla ajtókilincs vizsgálatát 3,7 millió járműre"
+    },
+    "lede": {
+     "en": "The NHTSA has expanded its probe of Tesla’s door‑handle issue to cover 3.7 million vehicles.",
+     "hu": "Az NHTSA kiterjesztette a Tesla ajtókilincs problémájának vizsgálatát 3,7 millió járműre."
+    },
+    "facts": {
+     "en": [
+      "The National Highway Traffic Safety Administration opened the analysis on Monday.",
+      "The investigation now includes 3.7 million Tesla vehicles."
+     ],
+     "hu": [
+      "Az Egyesült Államok Nemzeti Közúti Biztonsági Hivatala hétfőn indította a vizsgálatot.",
+      "A nyomozás most 3,7 millió Tesla járművet érint."
+     ]
+    },
+    "brief": {
+     "en": [
+      "NHTSA broadens Tesla door‑handle probe to 3.7 million cars.",
+      "The probe targets a potential safety defect in the door‑handle mechanism.",
+      "Tesla may need to issue fixes or recalls for the affected fleet."
+     ],
+     "hu": [
+      "Az NHTSA kiterjeszti a Tesla ajtókilincs vizsgálatát 3,7 millió autóra.",
+      "A vizsgálat egy lehetséges biztonsági hibát céloz meg a kilincsben.",
+      "A Tesla-nak javításokat vagy visszahívásokat kell fontolóra vennie a érintett járműveknél."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Safety / Users",
+       "hu": "Biztonság / Felhasználók"
+      },
+      "text": {
+       "en": "If the door‑handle defect proves serious, drivers could face increased injury risk, prompting immediate safety actions.",
+       "hu": "Ha a kilincs hiba súlyos, a vezetők sérülésveszélybe kerülnek, ami azonnali biztonsági intézkedéseket igényel."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tesla business",
+       "hu": "Tesla vállalkozás"
+      },
+      "text": {
+       "en": "A larger recall would raise Tesla’s compliance costs and could affect its profit margins.",
+       "hu": "A szélesebb visszahívás növeli a Tesla megfelelési költségeit és befolyásolhatja a nyereségét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulatory environment",
+       "hu": "Szabályozási környezet"
+      },
+      "text": {
+       "en": "The expanded probe may set a precedent for stricter oversight of autonomous‑vehicle components.",
+       "hu": "A kiterjesztett vizsgálat precedenst teremthet a önvezető alkatrészek szigorúbb felügyelete számára."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Industry standards",
+       "hu": "Iparági szabványok"
+      },
+      "text": {
+       "en": "Other manufacturers might pre‑emptively review similar mechanisms to avoid comparable investigations.",
+       "hu": "Más gyártók előre ellenőrizhetik hasonló rendszereiket, hogy elkerüljék a hasonló vizsgálatokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s statement that NHTSA opened the analysis on Monday and expanded the probe to 3.7 million Tesla vehicles.",
+     "hu": "Az alapján, hogy a cikk szerint az NHTSA hétfőn indította a vizsgálatot és kiterjesztette a Tesla járművek 3,7 millióra."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:21:30.989Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "4649e706264b73b3",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
+   "publishedAt": "2026-12-30T04:30:32.000Z",
+   "originalTitle": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "2a6874238aa0b5dd",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
+   "publishedAt": "2026-12-30T04:05:41.000Z",
+   "originalTitle": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "7b91e58084bef889",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-30T03:43:45.000Z",
+   "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "ai",
+    "title": {
+     "en": "Google says AI code stolen in Christmas hack",
+     "hu": "A Google szerint AI kódot loptak a karácsonyi hack során"
+    },
+    "lede": {
+     "en": "Google reported that cutting‑edge AI code was taken in a cyber‑attack over the holidays.",
+     "hu": "A Google bejelentette, hogy egy karácsonyi kibertámadás során ellopták a legmodernebb AI kódját."
+    },
+    "facts": {
+     "en": [
+      "Google says its advanced AI code was stolen in a breach.",
+      "The incident occurred during the Christmas period.",
+      "The theft adds to a series of attacks linked to new AI systems."
+     ],
+     "hu": [
+      "A Google szerint a legmodernebb AI kódját ellopták egy adatvédelmi incidens során.",
+      "Az esemény a karácsonyi időszakban történt.",
+      "A lopás egyre több, új AI rendszerekhez kapcsolódó támadást erősít meg."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Google confirms theft of its cutting‑edge AI code during a holiday hack.",
+      "The breach is part of a growing wave of attacks tied to advanced AI.",
+      "Implications include heightened security concerns for AI developers."
+     ],
+     "hu": [
+      "A Google megerősítette, hogy a karácsonyi hack során ellopták a legmodernebb AI kódját.",
+      "Az incidens a fejlett AI rendszerekhez kapcsolódó támadások növekvő hullámát jelzi.",
+      "Ez fokozott biztonsági aggodalmakat vet fel az AI fejlesztők körében."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "The theft highlights vulnerabilities in protecting AI code, prompting firms to tighten defenses.",
+       "hu": "A lopás rámutat az AI kód védelmének gyengeségeire, ami a vállalatoknál erősebb védekezést indíthat."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Competitors may accelerate their own security investments, slowing collaborative AI research.",
+       "hu": "A versenytársak valószínűleg gyorsabban fektetnek be biztonságba, ami lassíthatja az együttműködésen alapuló AI kutatást."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "If stolen code is misused, end‑users could face AI‑driven threats or privacy breaches.",
+       "hu": "Ha a lopott kódot visszaélésre használják, a felhasználók AI‑alapú fenyegetésekkel vagy adatvédelmi incidensekkel szembesülhetnek."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Policy",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Governments may consider stricter regulations on AI security standards.",
+       "hu": "A kormányok szigorúbb AI biztonsági szabályozás bevezetését fontolhatják."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the BBC article reporting Google's claim of AI code theft and its context of rising AI‑related attacks.",
+     "hu": "A BBC cikken alapul, amely a Google AI kódlopásáról és az AI‑hoz kapcsolódó támadások növekedéséről számol be."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:17:54.829Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "135fd8abaad1227b",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece",
+   "publishedAt": "2026-12-30T01:52:42.000Z",
+   "originalTitle": "Leaders of top AI companies set to testify before U.S. Congress in February as security fears grow",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "5138f338ef817765",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "publishedAt": "2026-12-29T23:24:45.000Z",
+   "originalTitle": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "energy",
+    "title": {
+     "en": "US strikes on Cuba threaten LNG shipping lanes",
+     "hu": "Az USA kubai csapásai veszélyeztetik az LNG hajózási útvonalakat"
+    },
+    "lede": {
+     "en": "Recent US attacks on Cuban military sites have raised concerns about the safety of major oil and gas routes.",
+     "hu": "A közelmúltbeli amerikai csapások a kubai katonai létesítmények ellen aggodalmakat vetnek fel a főbb olaj- és gázútonak a biztonságával kapcsolatban."
+    },
+    "facts": {
+     "en": [
+      "The Trump administration struck Cuban military facilities this week.",
+      "Most US LNG exports leave the Gulf Coast and pass near Cuba.",
+      "The Straits of Florida and Yucatán Channel carry about 94% of US LNG shipments."
+     ],
+     "hu": [
+      "A Trump-adminisztráció ezen a héten megtámadta a kubai katonai létesítményeket.",
+      "Az USA LNG exportjainak nagy része a Golfpartról indul, és közel halad el Kubához.",
+      "A Florida-szoros és a Yucatán-csatorna a US‑LNG szállítások mintegy 94%-át szállítja."
+     ]
+    },
+    "brief": {
+     "en": [
+      "US strikes on Cuban bases sparked worries about LNG route safety.",
+      "Nearly all US LNG leaves the Gulf Coast, passing close to Cuba.",
+      "The Florida Strait and Yucatán Channel handle 94% of those shipments."
+     ],
+     "hu": [
+      "Az USA kubai bázisokra irányuló csapásai aggodalmakat keltettek az LNG útvonalak biztonságában.",
+      "Az amerikai LNG exportok szinte mind a Golfpartról indulnak, közel haladva Kubához.",
+      "A Florida-szoros és a Yucatán-csatorna a szállítások 94%-át bonyolítja."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Energy industry",
+       "hu": "Energiaipar"
+      },
+      "text": {
+       "en": "Disruption or heightened risk on these lanes could increase LNG shipping costs and force shippers to seek longer, more expensive routes.",
+       "hu": "Az útvonalak esetleges megszakadása vagy fokozott kockázata növelheti az LNG szállítási költségeket, és a fuvarozókat hosszabb, drágább útvonalak felé terelheti."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "US economy & markets",
+       "hu": "USA gazdaság és piacok"
+      },
+      "text": {
+       "en": "Higher LNG transport costs may raise domestic energy prices, affecting electricity and heating bills.",
+       "hu": "A magasabb LNG szállítási költségek növelhetik a hazai energiaárakat, ami az áram- és fűtésdíjakra is hatással lesz."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Geopolitical stability",
+       "hu": "Geopolitikai stabilitás"
+      },
+      "text": {
+       "en": "Tensions over the strikes could prompt other regional powers to reassess naval security in the Caribbean.",
+       "hu": "A csapások körüli feszültségek arra késztethetik a térség más hatalmait, hogy újraértékeljék a karibi tengeri biztonságot."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Environmental risk",
+       "hu": "Környezeti kockázat"
+      },
+      "text": {
+       "en": "Any conflict near the shipping lanes raises the chance of accidental LNG spills, threatening marine ecosystems.",
+       "hu": "A hajózási útvonalak közelében zajló konfliktus növeli a véletlen LNG szivárgás kockázatát, ami a tengeri ökoszisztémákat fenyegeti."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of US strikes, LNG export routes, and the map showing 94% of shipments passing near Cuba.",
+     "hu": "Az elemzés a cikkben leírt amerikai csapásokra, az LNG export útvonalaira és a 94%-os áthaladási arányra épül."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:18:21.969Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "221675f539e95daf",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+   "publishedAt": "2026-12-29T23:22:23.000Z",
+   "originalTitle": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "f8c877cc7fa48dc0",
+   "sourceId": "verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "publishedAt": "2026-12-29T22:44:41.000Z",
+   "originalTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "9cf6eeae0c8dbc86",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/29/vilagvege-radio-mesterseges-intelligencia-uvb-76-feltores",
+   "publishedAt": "2026-12-29T22:00:36.000Z",
+   "originalTitle": "Ráengedték a mesterséges intelligenciát az orosz hidegháborús világvége-rádió adására, meglepő dolgok derültek ki",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "1fd12c35b2cf32f8",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+   "publishedAt": "2026-12-29T20:41:40.000Z",
+   "originalTitle": "Politics overrules personal experience: partisanship and antidepressants",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "policy",
+    "title": {
+     "en": "Partisanship fuels new divide over antidepressants",
+     "hu": "A pártoság új megosztottságot szül az antidepresszánsok körül"
+    },
+    "lede": {
+     "en": "Researchers say RFK Jr.’s statements are widening partisan splits on antidepressant use.",
+     "hu": "Kutatók szerint RFK Jr. kijelentései növelik a pártos megosztottságot az antidepresszánsok használatában."
+    },
+    "facts": {
+     "en": [
+      "Two researchers documented that RFK Jr.’s comments appear to expand partisan differences on antidepressant use.",
+      "Polling showed the effect even among people with personal experience of the drugs.",
+      "RFK Jr. claims antidepressants are overprescribed and harder to quit than heroin, without evidence."
+     ],
+     "hu": [
+      "Két kutató azt dokumentálta, hogy RFK Jr. megjegyzései növelik a pártos különbségeket az antidepresszánsok használatában.",
+      "A felmérések szerint ez a hatás még azoknál is megmutatkozik, akik személyes tapasztalattal rendelkeznek a gyógyszerekkel.",
+      "RFK Jr. azt állítja, hogy az antidepresszánsok túl sokat felírják, és nehezebb lesz nekik leszokni, mint a heroinról, de erre nincs bizonyíték."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Researchers used polls to link RFK Jr.’s statements to growing partisan gaps on antidepressants.",
+      "The polarization appears even among users who have personal experience with the drugs.",
+      "RFK Jr.’s claims lack supporting evidence, contradicting established medical research."
+     ],
+     "hu": [
+      "A kutatók felmérésekkel mutatták ki, hogy RFK Jr. kijelentései növelik a pártos szakadékot az antidepresszánsok körül.",
+      "A megosztottság még azoknál is megjelenik, akik személyesen használták a gyógyszereket.",
+      "RFK Jr. állításai nem támaszkodnak bizonyítékra, ellentétben a meglévő orvosi kutatásokkal."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Public health policy",
+       "hu": "Közegészségügyi politika"
+      },
+      "text": {
+       "en": "If partisan views shape opinions on antidepressants, policymakers may face pressure to alter guidelines despite scientific consensus.",
+       "hu": "Ha a pártos nézetek befolyásolják az antidepresszánsok megítélését, a döntéshozók nyomásra számíthatnak a tudományos konszenzus ellenére is."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Patients / Users",
+       "hu": "Betegségek / Felhasználók"
+      },
+      "text": {
+       "en": "Increased polarization could lead some patients to reject effective treatment based on political affiliation.",
+       "hu": "A fokozott megosztottság miatt egyes betegek politikai hovatartozásuk alapján elutasíthatják a hatékony kezelést."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Political discourse",
+       "hu": "Politikai diskurzus"
+      },
+      "text": {
+       "en": "The case shows how political figures can weaponize medical topics, deepening overall partisan conflict.",
+       "hu": "A példa azt mutatja, hogy a politikusok hogyan használhatják fel az orvosi témákat a pártos konfliktusok erősítésére."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the researchers’ polling study and RFK Jr.’s unsubstantiated claims.",
+     "hu": "Az elemzés az cikkben leírt kutatók felmérésén és RFK Jr. alátámasztatlan állításain alapul."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:18:48.963Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "df35be5a595e52ce",
+   "sourceId": "bbc",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+   "publishedAt": "2026-12-29T20:30:00.000Z",
+   "originalTitle": "Tech Life",
+   "country": "GB",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "d3a454675a896559",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-29T19:31:00.000Z",
+   "originalTitle": "Durchbruch für Balkonkraftwerke in den USA",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "5e1353110aa71b84",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261229_ejszakai-mosdolatogatasok-okai-veszelyei",
+   "publishedAt": "2026-12-29T19:03:00.000Z",
+   "originalTitle": "Nem mindegy, hogy hányszor megy ki éjjel a mosdóba",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": false,
+    "topic": "other",
+    "title": {
+     "en": "Nighttime bathroom trips may signal health issues",
+     "hu": "Az éjszakai mosdólátogatások egészségügyi jelek lehetnek"
+    },
+    "lede": {
+     "en": "Frequent trips to the bathroom at night can indicate health problems and increase fall risk.",
+     "hu": "A gyakori éjszakai mosdólátogatás egészségügyi problémákat jelezhet és növelheti az elesés veszélyét."
+    },
+    "facts": {
+     "en": [
+      "One nighttime bathroom visit is generally acceptable.",
+      "Two or more visits may signal health concerns.",
+      "Possible causes include excessive fluid intake or underlying bodily signals.",
+      "In older adults, frequent trips raise the risk of falls."
+     ],
+     "hu": [
+      "Egy éjszakai mosdólátogatás általában rendben van.",
+      "Kétszer vagy többször már egészségügyi problémára utalhat.",
+      "Oka lehet túl sok folyadék vagy a szervezet finom jelzése.",
+      "Időseknél a gyakori látogatás növeli az elesés kockázatát."
+     ]
+    },
+    "brief": {
+     "en": [
+      "One night bathroom trip is normal; multiple trips may indicate health issues.",
+      "Excessive fluid intake is a simple cause, but signals can be deeper.",
+      "Older people face higher fall risk from frequent nighttime trips."
+     ],
+     "hu": [
+      "Egy éjszakai mosdólátogatás normális, a többszörös jelezhet egészségügyi problémát.",
+      "A túl sok folyadék egyszerű ok, de lehet mélyebb jelzés is.",
+      "Az időseknél a gyakori éjszakai mosdólátogatás növeli az elesés veszélyét."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Health / Users",
+       "hu": "Egészség / Felhasználók"
+      },
+      "text": {
+       "en": "Repeated nighttime bathroom trips may prompt individuals to seek medical evaluation, leading to early detection of conditions.",
+       "hu": "A gyakori éjszakai mosdólátogatás arra késztetheti az embereket, hogy orvosi vizsgálatra menjenek, ami korai betegségfelismeréshez vezethet."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Safety / Elderly care",
+       "hu": "Biztonság / Idősgondozás"
+      },
+      "text": {
+       "en": "Increased fall risk may cause caregivers to implement safety measures at night, such as better lighting or bathroom aids.",
+       "hu": "A megnövekedett elesési kockázat miatt a gondozók éjszakai biztonsági intézkedéseket, például jobb világítást vagy segédeszközöket vezethetnek be."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Public health awareness",
+       "hu": "Közegészségügyi tudatosság"
+      },
+      "text": {
+       "en": "Health campaigns may highlight nighttime urination as a warning sign, encouraging preventive lifestyle changes.",
+       "hu": "Az egészségügyi kampányok felhívhatják a figyelmet az éjszakai vizelésre, ösztönözve a megelőző életmódbeli változásokat."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of health implications of frequent nighttime bathroom visits.",
+     "hu": "Az cikkben leírtak alapján, amelyek az éjszakai gyakori mosdólátogatás egészségügyi következményeit tárgyalják."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:19:15.622Z"
+   },
+   "hidden": true
+  },
+  {
+   "id": "7134212832579ddf",
+   "sourceId": "ieee",
+   "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+   "publishedAt": "2026-12-29T19:00:03.000Z",
+   "originalTitle": "Teen Mentors Open the Door to STEM Research",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "science",
+    "title": {
+     "en": "Teen Mentors Expand Access to STEM Research",
+     "hu": "Tinédzserek mentorálják a STEM kutatást"
+    },
+    "lede": {
+     "en": "A student‑led program matched middle‑schoolers with high‑school mentors to conduct real research projects.",
+     "hu": "Egy diákok által indított program középiskolásokat párosított középiskolai mentorokkal, hogy valós kutatásokat végezzenek."
+    },
+    "facts": {
+     "en": [
+      "The Next in Research (NIR) program pairs middle‑school students with high‑school mentors in Virginia.",
+      "First cohort grew to 99 mentees from 21 schools, paired with 29 mentors.",
+      "The curriculum guides students through planning, building and presenting research, using weekly lessons and video‑call support."
+     ],
+     "hu": [
+      "A Next in Research (NIR) program középiskolás diákokat párosít középiskolai mentorokkal Virginiában.",
+      "Az első csoport 99 résztvevőt 21 iskolából, 29 mentorral párosított.",
+      "A tanterv a kutatás tervezését, kivitelezését és bemutatását vezeti lépésről‑lépésre, heti órákkal és videóhívásokkal."
+     ]
+    },
+    "brief": {
+     "en": [
+      "NIR links middle‑schoolers with high‑school mentors for hands‑on research.",
+      "Curriculum breaks the scientific method into weekly, video‑supported lessons.",
+      "Program reached 99 students across 21 schools, showing demand for near‑peer mentoring."
+     ],
+     "hu": [
+      "A NIR középiskolásokat párosítja középiskolai mentorokkal gyakorlati kutatáshoz.",
+      "A tanterv a tudományos módszert heti, videóval támogatott órákra bontja.",
+      "A program 99 diákot érintett 21 iskolában, bizonyítva a közeli mentorálás iránti igényt."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Education / Students",
+       "hu": "Oktatás / Diákok"
+      },
+      "text": {
+       "en": "The program demonstrates that near‑peer mentoring can make advanced research accessible, likely encouraging more schools to adopt similar models.",
+       "hu": "A program azt mutatja, hogy a közeli mentorálás elérhetővé teszi a fejlett kutatást, valószínűleg több iskola is hasonlót fog bevezetni."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "STEM pipeline / Talent development",
+       "hu": "STEM pálya / Tehetséggondozás"
+      },
+      "text": {
+       "en": "Early exposure to research may increase participants’ interest in STEM careers, strengthening the future talent pool.",
+       "hu": "A korai kutatási tapasztalat növelheti a résztvevők STEM pályaválasztási érdeklődését, erősítve a jövő tehetségkészletét."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Education policy / Funding",
+       "hu": "Oktatáspolitika / Finanszírozás"
+      },
+      "text": {
+       "en": "Success could prompt education authorities to allocate resources for peer‑mentor programs, influencing policy decisions.",
+       "hu": "A siker arra ösztönözheti az oktatási hatóságokat, hogy forrásokat biztosítsanak a peer‑mentor programokhoz, befolyásolva a politikai döntéseket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Community engagement / Equity",
+       "hu": "Közösségi részvétel / Esélyegyenlőség"
+      },
+      "text": {
+       "en": "Demonstrating research can be done without expensive labs may reduce equity gaps, encouraging broader community participation.",
+       "hu": "Az is bizonyítja, hogy a kutatás drága laborok nélkül is végezhető, csökkentheti az egyenlőtlenséget és szélesebb közösségi részvételt ösztönözhet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of the NIR program’s structure, participation numbers and reported outcomes.",
+     "hu": "Az elemzés az NIR program felépítéséről, a részvételi számokról és a leírt eredményekről származik."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:19:42.665Z"
+   },
+   "hidden": false
+  },
+  {
+   "id": "f0b599df145e00bf",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-29T19:00:00.000Z",
+   "originalTitle": "Top 10: Bester KVM-Switch im Test – Tastatur und Monitor mit mehreren PCs teilen",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "f6d107133a0db2ea",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-29T18:37:00.000Z",
+   "originalTitle": "Spritpreisdeckel greift erstmals am 6. Januar",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "9182e2a0ed36925f",
+   "sourceId": "heise",
+   "url": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "publishedAt": "2026-12-29T18:12:00.000Z",
+   "originalTitle": "Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act",
+   "country": "DE",
+   "lang": "de",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "23cc1782141a0adf",
+   "sourceId": "ars",
+   "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+   "publishedAt": "2026-12-29T18:10:01.000Z",
+   "originalTitle": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "country": "US",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "c6ab56cb382fee46",
+   "sourceId": "hvg",
+   "url": "https://hvg.hu/tudomany/20261229_gyomorrak-megelozese-kiserleti-vakcina-sved-kutatok-bakterium-antitestek",
+   "publishedAt": "2026-12-29T18:03:00.000Z",
+   "originalTitle": "Ígéretes a gyomorráknak megálljt parancsoló kísérleti vakcina",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
   {
    "id": "60a8ee145b417f68",
    "sourceId": "heise",
@@ -496,6 +1526,16 @@
    "fetchedAt": "2026-12-29T17:57:47.355Z"
   },
   {
+   "id": "79d0f301b00aa984",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/29/karacsonykor-kibertamadas-erte-a-google-gemini-tesztkornyezetet-alphabet-forraskod-mistral-ai-hekker",
+   "publishedAt": "2026-12-29T16:40:37.000Z",
+   "originalTitle": "Karácsonykor kibertámadás érte a Google Gemini tesztkörnyezetét",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
    "id": "82d1f36800bd9521",
    "sourceId": "verge",
    "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
@@ -756,6 +1796,26 @@
    "fetchedAt": "2026-12-29T17:57:47.355Z"
   },
   {
+   "id": "deaf80d2c53bf073",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/29/egyesult-allamok-kuba-tamadas-kobalt-elektromos-autok-nikkel",
+   "publishedAt": "2026-12-29T14:54:43.000Z",
+   "originalTitle": "Az elektromos autókhoz és a csipgyártáshoz is jól jönne az amerikaiaknak a kubai kobalt – na de ezért katonai támadást indítani?",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
+   "id": "99f6048587aad8cc",
+   "sourceId": "telex",
+   "url": "https://telex.hu/techtud/2026/12/29/betortek-az-ibusz-informatikai-rendszerebe-az-utazok-szemelyes-adataihoz-is-hozzafertek",
+   "publishedAt": "2026-12-29T14:52:52.000Z",
+   "originalTitle": "Betörtek az IBUSZ informatikai rendszerébe, az utazók személyes adataihoz is hozzáfértek",
+   "country": "HU",
+   "lang": "hu",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
+  },
+  {
    "id": "dd0ed6b2da29b9dc",
    "sourceId": "heise",
    "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -764,6 +1824,16 @@
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-29T17:57:47.355Z"
+  },
+  {
+   "id": "1bb98759053e057a",
+   "sourceId": "hindu",
+   "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+   "publishedAt": "2026-12-29T14:03:07.000Z",
+   "originalTitle": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+   "country": "IN",
+   "lang": "en",
+   "fetchedAt": "2026-12-30T06:16:30.214Z"
   },
   {
    "id": "07d763abc20769d0",
@@ -1131,7 +2201,100 @@
    "originalTitle": "iFixit’s Workbench Is a Repair Shop on Your Phone",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-29T17:57:47.355Z"
+   "fetchedAt": "2026-12-29T17:57:47.355Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "devices",
+    "title": {
+     "en": "iFixit launches Workbench app for phone‑based repair tracking",
+     "hu": "Az iFixit bemutatja a Workbench alkalmazást a telefonos javítás nyomon követésére"
+    },
+    "lede": {
+     "en": "iFixit released Workbench, a mobile tool that logs needed parts and maintenance tasks for future repairs.",
+     "hu": "Az iFixit kiadta a Workbenchet, egy mobilalkalmazást, amely nyilvántartja a szükséges alkatrészeket és karbantartási feladatokat a jövőbeli javításokhoz."
+    },
+    "facts": {
+     "en": [
+      "iFixit introduced a new service called Workbench.",
+      "WorkBench runs on a phone and records parts users may need for repairs.",
+      "The app also tracks maintenance actions to keep devices in good condition."
+     ],
+     "hu": [
+      "Az iFixit új szolgáltatást, a Workbenchet mutatta be.",
+      "A Workbench telefonon fut, és rögzíti a javításhoz szükséges alkatrészeket.",
+      "Az alkalmazás nyomon követi a karbantartási feladatokat is, hogy a készülékek jó állapotban maradjanak."
+     ]
+    },
+    "brief": {
+     "en": [
+      "iFixit’s Workbench app lets users log future repair parts on their phone.",
+      "It also records routine maintenance to extend device lifespan.",
+      "The tool aims to simplify DIY repair planning for consumers."
+     ],
+     "hu": [
+      "Az iFixit Workbench alkalmazása lehetővé teszi a felhasználók számára, hogy a telefonjukon rögzítsék a jövőbeli javításhoz szükséges alkatrészeket.",
+      "Nyilvántartja a rendszeres karbantartást is, így meghosszabbítja a készülék élettartamát.",
+      "A cél, hogy egyszerűbbé tegye a DIY javítási tervezést a fogyasztók számára."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Having a personal inventory of needed parts helps users plan repairs proactively, reducing downtime and surprise costs.",
+       "hu": "A szükséges alkatrészek személyes nyilvántartása segíti a felhasználókat a javítások előre tervezésében, csökkentve a leállásokat és a váratlan költségeket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Repair industry",
+       "hu": "Javítóipar"
+      },
+      "text": {
+       "en": "If many adopt Workbench, demand for spare parts may become more predictable, aiding suppliers and repair shops.",
+       "hu": "Ha sokan használják a Workbenchet, a pótalkatrészek iránti kereslet előre jelezhetőbbé válhat, ami segíti a beszállítókat és a javító műhelyeket."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Environment",
+       "hu": "Környezet"
+      },
+      "text": {
+       "en": "Better maintenance tracking can extend device lifespans, potentially lowering electronic waste.",
+       "hu": "A jobb karbantartási nyomon követés meghosszabbíthatja a készülékek élettartamát, ami csökkentheti az elektronikai hulladékot."
+      },
+      "when": "long",
+      "confidence": "possible"
+     },
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Success of a repair‑focused app may encourage other manufacturers to embed similar tools, shifting product support models.",
+       "hu": "Egy javításra fókuszáló alkalmazás sikere arra ösztönözheti a gyártókat, hogy hasonló eszközöket építsenek be, ezáltal átalakítva a terméktámogatási modelleket."
+      },
+      "when": "months",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the Wired article describing iFixit’s new Workbench phone app for tracking repair parts and maintenance.",
+     "hu": "Az iFixit új Workbench telefonos alkalmazásáról szóló Wired cikk alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:20:09.868Z"
+   },
+   "hidden": false
   },
   {
    "id": "be538502a6f0ba97",
@@ -1477,7 +2640,102 @@
    "originalTitle": "Four predictions for cybersecurity in 2027",
    "country": "US",
    "lang": "en",
-   "fetchedAt": "2026-12-29T17:57:47.355Z"
+   "fetchedAt": "2026-12-29T17:57:47.355Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Four predictions for cybersecurity in 2027",
+     "hu": "Négy előrejelzés a 2027-es kibervédelemre"
+    },
+    "lede": {
+     "en": "Experts warn that AI‑driven attacks and rushed patches will cause more outages and threaten critical infrastructure in 2027.",
+     "hu": "A szakértők szerint az AI‑vezérelt támadások és a kapkodott javítások több leállást és a kritikus infrastruktúra veszélyeztetését hozhatják 2027‑ben."
+    },
+    "facts": {
+     "en": [
+      "In November 2026 software‑update outages hit major firms and agencies including Microsoft, AWS, JPMorgan, Apple, United Airlines, the NSA and the FAA.",
+      "AI‑assisted vulnerability discovery doubled the number of disclosed bugs from 2025 to 2026 and AI‑driven intrusions rose sharply.",
+      "Rushed patches caused failures such as the NSA outage (PHP patch) and FAA ground stop (router upgrade).",
+      "A quarter of organizations cut security staff in the past year, often after adopting AI."
+     ],
+     "hu": [
+      "2026 novemberében szoftverfrissítési leállások érintették a Microsoftot, az AWS‑t, a JPMorgan‑t, az Apple‑t, az United Airlines‑t, az NSA‑t és a FAA‑t.",
+      "Az AI‑segített sebezhetőség‑felfedezés duplájára növelte a 2025‑ös és 2026‑os év közötti hibajelentéseket, az AI‑támadások száma is jelentősen emelkedett.",
+      "A kapkodott javítások hibákat okoztak, például az NSA‑nél a PHP‑frissítés, a FAA‑nél egy router‑cserével.",
+      "Az iparági csoport szerint a szervezetek negyede csökkentette a biztonsági személyzetet az elmúlt évben, gyakran az AI‑bevezetés után."
+     ]
+    },
+    "brief": {
+     "en": [
+      "AI‑driven bug discovery has surged, leading to many rapid patches.",
+      "Rushed updates have caused high‑profile outages at tech giants and government agencies.",
+      "Reduced security staffing and legacy infrastructure increase risk for critical services."
+     ],
+     "hu": [
+      "Az AI‑alapú hibakeresés felgyorsult, sok gyors javításhoz vezetve.",
+      "A kapkodott frissítések nagyvállalatoknál és kormányzati szerveknél jelentős leállásokat okoztak.",
+      "A biztonsági személyzet csökkenése és az elavult infrastruktúra fokozza a kritikus szolgáltatások kockázatát."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Tech industry",
+       "hu": "Tech ipar"
+      },
+      "text": {
+       "en": "Frequent, rushed patches will increase operational costs and pressure vendors to improve testing pipelines, as outages damage reputation.",
+       "hu": "A gyakori, kapkodott javítások növelik a működési költségeket, és nyomást gyakorolnak a szállítókra a tesztelési folyamatok javítására, mivel a leállások rontják a hírnevüket."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Critical infrastructure operators",
+       "hu": "Kritikus infrastruktúra üzemeltetők"
+      },
+      "text": {
+       "en": "Legacy firmware and limited budgets will make utilities more vulnerable to AI‑assisted exploits, potentially causing service disruptions.",
+       "hu": "Az elavult firmware és a szűk költségvetés miatt a közművek sebezhetőbbek lesznek az AI‑segített kihasználásokra, ami szolgáltatáskieséseket okozhat."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Security workforce",
+       "hu": "Biztonsági munkaerő"
+      },
+      "text": {
+       "en": "Cuts in security staff combined with AI adoption may widen skill gaps, forcing firms to rely more on automated defenses.",
+       "hu": "A biztonsági személyzet csökkentése az AI‑bevezetés mellett szűkítheti a szakértelmet, így a vállalatoknak nagyobb mértékben kell automatizált védelmekre támaszkodniuk."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulators / Policy",
+       "hu": "Szabályozók / Politika"
+      },
+      "text": {
+       "en": "Repeated high‑profile outages may prompt stricter oversight of patch management and AI‑related security standards.",
+       "hu": "A többszörös, nagy nyilvánosságú leállások szigorúbb felügyeletet válthatnak ki a javításkezelés és az AI‑biztonsági szabványok terén."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article’s description of recent AI‑driven outages, patch rushes, staffing cuts and expert quotes.",
+     "hu": "Az cikkben leírt AI‑vezérelt leállások, kapkodott javítások, személyzicsökkentés és szakértői idézetek alapján."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:20:37.420Z"
+   },
+   "hidden": false
   },
   {
    "id": "2da11bd7f9c4d32a",
@@ -1527,7 +2785,98 @@
    "originalTitle": "A hackerek már azt is tudják, hol mosod a szennyest",
    "country": "HU",
    "lang": "hu",
-   "fetchedAt": "2026-12-29T17:57:47.355Z"
+   "fetchedAt": "2026-12-29T17:57:47.355Z",
+   "analysis": {
+    "isTech": true,
+    "topic": "security",
+    "title": {
+     "en": "Hackers breach former Bubbles laundry supplier",
+     "hu": "Hackerek feltörték a Bubbles régi beszállítóját"
+    },
+    "lede": {
+     "en": "A former supplier to the Bubbles laundry network was successfully attacked before Christmas.",
+     "hu": "A Bubbles mosodahálózat egyik régi beszállítóját karácsony előtt sikeresen megtámadták."
+    },
+    "facts": {
+     "en": [
+      "The attack targeted a former supplier of the Bubbles laundry chain.",
+      "The breach occurred before the Christmas holiday."
+     ],
+     "hu": [
+      "A Bubbles mosodahálózat egy korábbi beszállítóját támadták meg.",
+      "A feltörés karácsony előtt történt."
+     ]
+    },
+    "brief": {
+     "en": [
+      "Hackers accessed a former Bubbles laundry supplier's systems.",
+      "The intrusion happened just before the Christmas period.",
+      "Potential exposure of personal data is suggested."
+     ],
+     "hu": [
+      "Hackerek hozzáfértek egy Bubbles mosodahálózat régi beszállítójához.",
+      "A behatolás a karácsonyi időszak előtt történt.",
+      "Személyes adatok kiszivárgására utaló jelek vannak."
+     ]
+    },
+    "effects": [
+     {
+      "area": {
+       "en": "Security",
+       "hu": "Biztonság"
+      },
+      "text": {
+       "en": "The breach shows vulnerabilities in supply‑chain partners, prompting Bubbles and similar services to review third‑party security.",
+       "hu": "A feltörés a beszállítói lánc gyenge pontjait mutatja, így a Bubbles és hasonló szolgáltatók biztonsági ellenőrzéseket indíthatnak."
+      },
+      "when": "short",
+      "confidence": "very_likely"
+     },
+     {
+      "area": {
+       "en": "Users",
+       "hu": "Felhasználók"
+      },
+      "text": {
+       "en": "Customers of Bubbles may fear that their personal data was exposed, leading to increased concern and possible churn.",
+       "hu": "A Bubbles ügyfelei attól tarthatnak, hogy adataik kiszivárogtak, ami fokozott aggodalomhoz és esetleges lemorzsolódáshoz vezethet."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Business",
+       "hu": "Üzlet"
+      },
+      "text": {
+       "en": "The incident could pressure Bubbles to tighten contracts with suppliers and invest in stronger cybersecurity measures.",
+       "hu": "Az eset nyomást gyakorolhat a Bubbles-ra, hogy szigorúbb szerződéseket kössön a beszállítókkal és erősebb kiberbiztonsági intézkedéseket vezessen be."
+      },
+      "when": "months",
+      "confidence": "likely"
+     },
+     {
+      "area": {
+       "en": "Regulation",
+       "hu": "Szabályozás"
+      },
+      "text": {
+       "en": "Authorities may scrutinize supply‑chain data protection, potentially leading to tighter compliance requirements.",
+       "hu": "A hatóságok valószínűleg szigorúbban ellenőrzik a beszállítói adatvédelmet, ami szigorúbb megfelelőségi előírásokhoz vezethet."
+      },
+      "when": "long",
+      "confidence": "possible"
+     }
+    ],
+    "basis": {
+     "en": "Based on the article stating a successful hack of a former Bubbles laundry supplier before Christmas.",
+     "hu": "Az alapján, hogy a cikk szerint egy Bubbles mosodahálózat régi beszállítóját karácsony előtt sikeresen megtámadták."
+    },
+    "provider": "groq:openai/gpt-oss-120b",
+    "at": "2026-12-30T06:21:04.184Z"
+   },
+   "hidden": false
   },
   {
    "id": "24c34cebd7862c4d",
@@ -13217,638 +14566,6 @@
    "url": "https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "publishedAt": "2026-12-23T12:24:00.000Z",
    "originalTitle": "„Die elektronische Patientenakte muss für Patienten nutzbar sein“",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "b98f270bbebe031c",
-   "sourceId": "ieee",
-   "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-   "publishedAt": "2026-12-23T12:17:45.000Z",
-   "originalTitle": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Microfluidic Precision Boosts Direct‑to‑Chip Cooling",
-     "hu": "Mikrofluidikus pontosság javítja a közvetlen chip‑hűtést"
-    },
-    "lede": {
-     "en": "Engineers are exploring microfluidic components to improve liquid cooling directly on data‑center CPUs and GPUs.",
-     "hu": "A mérnökök mikrofluidikus elemekkel akarják fejleszteni a közvetlen chip‑hűtést az adatközponti CPU‑k és GPU‑k számára."
-    },
-    "facts": {
-     "en": [
-      "Cooling can consume up to 40 % of a data‑center’s energy and is rising with AI workloads.",
-      "Direct‑to‑chip (D2C) liquid cooling removes heat more efficiently than air systems.",
-      "Microfluidic flow‑control components can precisely meter coolant to the chip.",
-      "Single‑phase and two‑phase D2C systems are the main architectures in use."
-     ],
-     "hu": [
-      "A hűtés akár 40 % is lehet az adatközpont energiafelhasználásából, és az AI terhelés növekedésével nő.",
-      "A közvetlen chip‑hűtés (D2C) folyadékkal hatékonyabban vonja el a hőt, mint a légfűtés.",
-      "A mikrofluidikus elemek pontosan szabályozzák a hűtőfolyadék áramlását a chiphez.",
-      "Az egyfázisú és kétfázisú D2C rendszerek a legelterjedtebbek."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Cooling accounts for a large share of data‑center power and is worsening with AI demand.",
-      "D2C liquid cooling places cold plates directly on chips, improving heat removal.",
-      "Microfluidic components enable precise coolant distribution, boosting efficiency."
-     ],
-     "hu": [
-      "A hűtés jelentős energiafelhasználás, az AI igényekkel nő.",
-      "A D2C folyadékhűtés közvetlenül a chipre szerelt hideg lemezekkel javítja a hőelvonást.",
-      "A mikrofluidikus elemek pontos folyadékelosztást biztosítanak, növelve a hatékonyságot."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "More precise microfluidic control could make D2C cooling viable for higher‑density servers, accelerating adoption of liquid‑cooled racks.",
-       "hu": "A pontos mikrofluidikus szabályozás a D2C hűtést használhatóvá teheti nagyobb sűrűségű szervereknél, felgyorsítva a folyadékhűtéses rackek elterjedését."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Data‑center operators",
-       "hu": "Adatközpont üzemeltetők"
-      },
-      "text": {
-       "en": "Improved cooling efficiency lowers power‑usage effectiveness (PUE), reducing operating costs and carbon footprints.",
-       "hu": "A hűtés hatékonyságának javulása csökkenti a PUE‑t, ezáltal csökkenti az üzemeltetési költségeket és a szénlábnyomot."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Environment",
-       "hu": "Környezet"
-      },
-      "text": {
-       "en": "Microfluidic D2C systems can cut water‑intensive cooling methods, easing sustainability pressures.",
-       "hu": "A mikrofluidikus D2C rendszerek csökkenthetik a vízintenzív hűtési módszereket, enyhítve a fenntarthatósági nyomást."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "If liquid cooling becomes standard, component suppliers may see new demand for microfluidic chips and specialized coolants.",
-       "hu": "Ha a folyadékhűtés szabványossá válik, a beszállítók új keresletet kaphatnak mikrofluidikus chipek és speciális hűtőközegek iránt."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of cooling challenges, D2C liquid cooling, and the role of microfluidic flow‑control components.",
-     "hu": "Az elemzés az írásban leírt hűtési kihívásokon, a D2C folyadékhűtésen és a mikrofluidikus áramlásszabályozó elemek szerepén alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-24T10:20:39.280Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "5cc3941cabf1cb76",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261223_spacex-starship-raketa-elkapas-video",
-   "publishedAt": "2026-12-23T12:03:00.000Z",
-   "originalTitle": "Történelmi siker: elkapták a Starship másik rakétáját is – videó",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "9ed2b073dc91c457",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71350/wolt-hazhozszallitas-robot-terezvaros-pilot-elutasitas.html",
-   "publishedAt": "2026-12-23T12:01:15.000Z",
-   "originalTitle": "Terézváros beintett a Wolt robotjainak",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-23T16:35:47.527Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Terézváros rejects Wolt delivery robots",
-     "hu": "Terézváros elutasítja a Wolt robotfutárokat"
-    },
-    "lede": {
-     "en": "The district council voted to block Wolt's robot delivery pilot.",
-     "hu": "Az önkormányzat úgy döntött, hogy megakadályozza a Wolt robotfutárok tesztjét."
-    },
-    "facts": {
-     "en": [
-      "The municipal leader said robot couriers conflict with workers' interests and rights.",
-      "The Wolt robot delivery pilot was planned for Terézváros."
-     ],
-     "hu": [
-      "Az önkormányzat vezetője szerint a robotfutárok ellentétesek a munkavállalók érdekeivel és jogaival.",
-      "A Wolt robotfutáros házhozszállítási pilotját Terézvárosban szervezték."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Wolt proposed a robot delivery pilot in Budapest's Terézváros district.",
-      "Local officials argued the robots undermine employee rights.",
-      "The council voted to reject the pilot."
-     ],
-     "hu": [
-      "A Wolt robotfutáros házhozszállítási pilotot a budapesti Terézvárosban akarta bevezetni.",
-      "Az önkormányzat vezetője szerint a robotok sértik a munkavállalók érdekeit és jogaikat.",
-      "A tanács elutasította a projektet."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "Wolt may delay or redesign its robot delivery rollout in Hungary, affecting its innovation timeline.",
-       "hu": "A Wolt valószínűleg késlelteti vagy módosítja a robotfutáros szolgáltatás bevezetését Magyarországon, ami befolyásolja az innovációs ütemtervét."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Workers & labour groups",
-       "hu": "Munkavállalók és szakszervezetek"
-      },
-      "text": {
-       "en": "The rejection reinforces concerns about automation displacing jobs, possibly prompting more union scrutiny of similar projects.",
-       "hu": "Az elutasítás erősíti az automatizáció munkahelyekre gyakorolt hatásával kapcsolatos aggodalmakat, és valószínűleg több szakszervezeti ellenőrzést von maga után hasonló projektek esetén."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Local economy",
-       "hu": "Helyi gazdaság"
-      },
-      "text": {
-       "en": "Businesses expecting efficiency gains from robot deliveries may miss short‑term cost savings.",
-       "hu": "Azok a vállalkozások, amelyek a robotfutárok hatékonyságától várták a költségmegtakarítást, rövid távon nem részesülnek ebből."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Regulatory environment",
-       "hu": "Szabályozási környezet"
-      },
-      "text": {
-       "en": "Municipal pushback could lead to stricter city‑level rules for autonomous delivery devices.",
-       "hu": "Az önkormányzati ellenállás szigorúbb városi szabályozáshoz vezethet az autonóm szállítóeszközök tekintetében."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the council leader's statement and the pilot rejection reported in the article.",
-     "hu": "Az önkormányzati vezető nyilatkozatán és a pilot elutasításáról szóló cikken alapul."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-23T16:39:30.394Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "8dda392ff7c5563b",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-   "publishedAt": "2026-12-23T12:00:55.000Z",
-   "originalTitle": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "8d602c0e571c9dc5",
-   "sourceId": "ars",
-   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-   "publishedAt": "2026-12-23T12:00:48.000Z",
-   "originalTitle": "Ars Technica's top video games of 2026",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "27a712b109ad243f",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-   "publishedAt": "2026-12-23T12:00:00.000Z",
-   "originalTitle": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "devices",
-    "title": {
-     "en": "Craighill’s Swingtop Lighter Brings New Tactile Feel",
-     "hu": "A Craighill Swingtop gyújtó új tapintási élményt nyújt"
-    },
-    "lede": {
-     "en": "Brooklyn’s Craighill spent two years engineering a spring‑loaded swing arm for its lighter.",
-     "hu": "A brooklyni Craighill két évet töltött a gyújtó rugós karjának megtervezésével."
-    },
-    "facts": {
-     "en": [
-      "The product is a pocket lighter that has existed for a century.",
-      "Craighill is an industrial design company based in Brooklyn.",
-      "It took two years to develop a spring‑loaded swing arm mechanism."
-     ],
-     "hu": [
-      "A termék egy száz éve létező zseblámpa.",
-      "A Craighill egy brooklyni ipari tervezőcég.",
-      "Két év alatt fejlesztették ki a rugós lengőkar mechanikáját."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Craighill, a Brooklyn design studio, re‑engineered a classic lighter.",
-      "A spring‑loaded swing arm adds a fresh, tactile experience.",
-      "Development took two years of engineering work."
-     ],
-     "hu": [
-      "A Craighill, egy brooklyni tervezőstúdió, újratervezte a klasszikus gyújtót.",
-      "A rugós lengőkar friss, tapintási élményt nyújt.",
-      "A fejlesztés két évig tartott."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Consumers / Users",
-       "hu": "Fogyasztók / Felhasználók"
-      },
-      "text": {
-       "en": "The new tactile mechanism may attract users seeking a more engaging manual experience.",
-       "hu": "Az új tapintási mechanizmus vonzó lehet azoknak, akik élénkebb kézi élményt keresnek."
-      },
-      "when": "short",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Design industry",
-       "hu": "Tervezőipar"
-      },
-      "text": {
-       "en": "Shows that even simple, long‑standing products can be revitalized through mechanical innovation.",
-       "hu": "Megmutatja, hogy a régi, egyszerű termékek is új életre kelhetnek mechanikai újításokkal."
-      },
-      "when": "months",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Market for premium accessories",
-       "hu": "Prémium kiegészítők piaca"
-      },
-      "text": {
-       "en": "May stimulate niche demand for high‑design, mechanically‑focused accessories.",
-       "hu": "Növelheti a prémium, mechanikára fókuszáló kiegészítők iránti keresletet."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Sustainability / Longevity",
-       "hu": "Fenntarthatóság / Élettartam"
-      },
-      "text": {
-       "en": "A durable mechanical design could extend product lifespan, reducing waste.",
-       "hu": "A tartós mechanikus kialakítás meghosszabbíthatja a termék élettartamát, csökkentve a hulladékot."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article’s description of the design effort and product features.",
-     "hu": "Az cikkben leírt tervezési erőfeszítések és termékjellemzők alapján."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-23T16:39:57.202Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "544dbd742c349ed9",
-   "sourceId": "verge",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "publishedAt": "2026-12-23T12:00:00.000Z",
-   "originalTitle": "No human in the loop",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "fee958ce7d823cef",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/blog/Software-Testing-Driver-Navigator-Observer-45-Minuten-exploratives-Testen-11570371.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T11:56:00.000Z",
-   "originalTitle": "Software Testing: Driver, Navigator, Observer – 45 Minuten exploratives Testen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "476c7502731dbbe2",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T11:53:00.000Z",
-   "originalTitle": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "5bbb29f18217ece9",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T11:48:00.000Z",
-   "originalTitle": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "b693132752795947",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
-   "publishedAt": "2026-12-23T11:45:00.000Z",
-   "originalTitle": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "4d14f060f4895d8a",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T11:43:00.000Z",
-   "originalTitle": "Autonomes Fahren: Robotaxis rollen bald durch Berlin",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "f36a4d2443a2605e",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/best-unlimited-phone-plans/",
-   "publishedAt": "2026-12-23T11:30:00.000Z",
-   "originalTitle": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "e900f923db40813f",
-   "sourceId": "hvg",
-   "url": "https://hvg.hu/tudomany/20261223_nemzetkozi-urallomas-iss-hutokor-meghibasodas-javitas-urseta",
-   "publishedAt": "2026-12-23T11:03:00.000Z",
-   "originalTitle": "Baj van a Nemzetközi Űrállomás hűtésével, űrsétára is szükség lehet a javításhoz",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "0bb70d7b4e1a0de6",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
-   "publishedAt": "2026-12-23T11:00:00.000Z",
-   "originalTitle": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "97dd9c40afc8638e",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-   "publishedAt": "2026-12-23T11:00:00.000Z",
-   "originalTitle": "The Waymo Wars Are Just Beginning",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "56f97448a70e43fc",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T11:00:00.000Z",
-   "originalTitle": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "88220e0556786801",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/hintergrund/Fragen-und-Antworten-zur-elektronischen-Patientenakte-10216222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T10:59:00.000Z",
-   "originalTitle": "Fragen und Antworten zur elektronischen Patientenakte",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "008bbd1a16c8ea26",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Kartellamt-Tesla-darf-Teile-des-Maschinenbauers-EMAG-uebernehmen-11570591.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T10:57:00.000Z",
-   "originalTitle": "Bundeskartellamt gibt Teslas Erwerb von EMAG-Vermögenswerten frei",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "dfecb7626e56ec4e",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/iPad-mini-8-im-Teardown-Leichter-zu-reparieren-11568738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T10:46:00.000Z",
-   "originalTitle": "Apples erstes iPad mini mit OLED: Interessantes aus dem Teardown",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "92707bd5d50ffca4",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
-   "publishedAt": "2026-12-23T10:45:00.000Z",
-   "originalTitle": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "b361d6005d479004",
-   "sourceId": "hwsw",
-   "url": "https://www.hwsw.hu/hirek/71349/roblox-ftc-pennsylvania-utah-per-szuloi-felugyelet-gyermekvedelem-fiatalkoru-felhasznalo.html",
-   "publishedAt": "2026-12-23T10:40:48.000Z",
-   "originalTitle": "A szülők félrevezetése miatt akasztottak pert a Roblox nyakába",
-   "country": "HU",
-   "lang": "hu",
-   "fetchedAt": "2026-12-23T16:35:47.527Z",
-   "analysis": {
-    "isTech": true,
-    "topic": "policy",
-    "title": {
-     "en": "Parents sue Roblox over alleged child safety failures",
-     "hu": "Szülők pert indítanak a Roblox ellen gyermekvédelmi hiányok miatt"
-    },
-    "lede": {
-     "en": "A new lawsuit accuses Roblox of endangering minors.",
-     "hu": "Egy új perrel a Robloxot vádolják a fiatalkorúak veszélyeztetésével."
-    },
-    "facts": {
-     "en": [
-      "A lawsuit has been filed against Roblox.",
-      "The claim concerns alleged endangerment of under‑age users.",
-      "It is the latest legal action of this type."
-     ],
-     "hu": [
-      "Pert indítottak a Roblox ellen.",
-      "A vád a fiatalkorú felhasználók veszélyeztetésére vonatkozik.",
-      "Ez a legújabb hasonló ügy."
-     ]
-    },
-    "brief": {
-     "en": [
-      "Parents allege Roblox failed to protect minors.",
-      "The case adds to a series of child‑safety lawsuits.",
-      "Potential outcomes could affect platform policies."
-     ],
-     "hu": [
-      "A szülők szerint a Roblox nem védte meg a kiskorúakat.",
-      "Az ügy a gyermekvédelmi peres ügyek sorába illeszkedik.",
-      "A kimenetel hatással lehet a platform szabályaira."
-     ]
-    },
-    "effects": [
-     {
-      "area": {
-       "en": "Tech industry",
-       "hu": "Tech ipar"
-      },
-      "text": {
-       "en": "If the suit succeeds, other gaming platforms may face tighter scrutiny over child‑safety measures.",
-       "hu": "Ha a per nyer, más játékplatformok is szigorúbb felügyelet alá kerülhetnek a gyermekvédelem terén."
-      },
-      "when": "months",
-      "confidence": "likely"
-     },
-     {
-      "area": {
-       "en": "Users",
-       "hu": "Felhasználók"
-      },
-      "text": {
-       "en": "Roblox could introduce stricter age verification, affecting how young users access the service.",
-       "hu": "A Roblox szigorúbb életkor‑ellenőrzést vezethet be, ami megváltoztatja a fiatal felhasználók hozzáférését."
-      },
-      "when": "short",
-      "confidence": "very_likely"
-     },
-     {
-      "area": {
-       "en": "Regulators",
-       "hu": "Szabályozók"
-      },
-      "text": {
-       "en": "The case may prompt state or federal agencies to propose new child‑protection rules for online platforms.",
-       "hu": "Az ügy arra ösztönözheti az állami vagy szövetségi hatóságokat, hogy új gyermekvédelmi szabályokat javasoljanak az online platformok számára."
-      },
-      "when": "months",
-      "confidence": "possible"
-     },
-     {
-      "area": {
-       "en": "Economy & markets",
-       "hu": "Gazdaság és piacok"
-      },
-      "text": {
-       "en": "Legal costs and potential settlements could impact Roblox's financial performance.",
-       "hu": "A jogi költségek és esetleges kártérítések befolyásolhatják a Roblox pénzügyi eredményeit."
-      },
-      "when": "long",
-      "confidence": "possible"
-     }
-    ],
-    "basis": {
-     "en": "Based on the article stating a new lawsuit against Roblox for endangering minors.",
-     "hu": "Az alapján, hogy a cikk egy új pert említ a Roblox ellen a fiatalkorúak veszélyeztetése miatt."
-    },
-    "provider": "groq:openai/gpt-oss-120b",
-    "at": "2026-12-24T10:21:05.919Z"
-   },
-   "hidden": false
-  },
-  {
-   "id": "6aba22ecbec4ed74",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T10:40:00.000Z",
-   "originalTitle": "Verkor im Verzug: Renault muss weiter Akkus von LG aus Polen kaufen",
-   "country": "DE",
-   "lang": "de",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "5d3aae5006e70b4e",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
-   "publishedAt": "2026-12-23T10:31:00.000Z",
-   "originalTitle": "Best Dell Laptops and Monitors (2026)",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "2c8fb06d7db23e0a",
-   "sourceId": "wired",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "publishedAt": "2026-12-23T10:30:00.000Z",
-   "originalTitle": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-   "country": "US",
-   "lang": "en",
-   "fetchedAt": "2026-12-23T16:35:47.527Z"
-  },
-  {
-   "id": "e2b22181f3f3d0e8",
-   "sourceId": "heise",
-   "url": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "publishedAt": "2026-12-23T10:22:00.000Z",
-   "originalTitle": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
    "country": "DE",
    "lang": "de",
    "fetchedAt": "2026-12-23T16:35:47.527Z"
